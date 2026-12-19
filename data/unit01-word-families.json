@@ -24,14 +24,32 @@
           "meaningVi": "chính trị, hoạt động chính trị",
           "definitionEn": "The activities, institutions, and power relations involved in governing a state or society.",
           "grammarExplanationVi": "Danh từ thường chia theo động từ số ít khi chỉ lĩnh vực/khoa học ('politics is...'); có thể dùng với động từ số nhiều khi chỉ quan điểm hoặc thực tiễn cụ thể ('their politics are...').",
-          "patterns": ["comparative politics", "domestic/global politics", "in politics"],
-          "examples": [
-            { "en": "Comparative **politics** examines how electoral rules shape party systems.", "vi": "Chính trị học so sánh xem xét cách quy tắc bầu cử định hình hệ thống đảng phái." },
-            { "en": "Public budgeting is never purely technical; it is deeply embedded in **politics**.", "vi": "Lập ngân sách công không bao giờ thuần túy kỹ thuật mà gắn chặt với chính trị." }
+          "patterns": [
+            "comparative politics",
+            "domestic/global politics",
+            "in politics"
           ],
-          "collocations": ["domestic politics", "power politics", "partisan politics"],
+          "examples": [
+            {
+              "en": "Comparative **politics** examines how electoral rules shape party systems.",
+              "vi": "Chính trị học so sánh xem xét cách quy tắc bầu cử định hình hệ thống đảng phái."
+            },
+            {
+              "en": "Public budgeting is never purely technical; it is deeply embedded in **politics**.",
+              "vi": "Lập ngân sách công không bao giờ thuần túy kỹ thuật mà gắn chặt với chính trị."
+            }
+          ],
+          "collocations": [
+            "domestic politics",
+            "power politics",
+            "partisan politics"
+          ],
           "mistakesVi": "Không viết 'a politic' để chỉ ngành chính trị.",
-          "relatedForms": ["politician (n)", "political (adj)", "politicize (v)"]
+          "relatedForms": [
+            "politician (n)",
+            "political (adj)",
+            "politicize (v)"
+          ]
         },
         {
           "id": "wf-01-politician",
@@ -44,14 +62,31 @@
           "meaningVi": "chính trị gia, nhà hoạt động chính trị",
           "definitionEn": "A person professionally engaged in party politics, elections, or public office.",
           "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'politicians'). Thường đứng làm chủ ngữ hoặc tân ngữ chỉ cá nhân hoạt động chính trị.",
-          "patterns": ["career politician", "elected politicians", "appeal to voters"],
-          "examples": [
-            { "en": "Seasoned **politicians** often frame reforms around coalition survival.", "vi": "Các chính trị gia dày dạn thường đặt cải cách quanh sự tồn tại của liên minh." },
-            { "en": "Local **politicians** face immediate pressure over municipal service quality.", "vi": "Chính trị gia địa phương chịu sức ép trực tiếp về chất lượng dịch vụ đô thị." }
+          "patterns": [
+            "career politician",
+            "elected politicians",
+            "appeal to voters"
           ],
-          "collocations": ["career politician", "senior politicians", "veteran politician"],
+          "examples": [
+            {
+              "en": "Seasoned **politicians** often frame reforms around coalition survival.",
+              "vi": "Các chính trị gia dày dạn thường đặt cải cách quanh sự tồn tại của liên minh."
+            },
+            {
+              "en": "Local **politicians** face immediate pressure over municipal service quality.",
+              "vi": "Chính trị gia địa phương chịu sức ép trực tiếp về chất lượng dịch vụ đô thị."
+            }
+          ],
+          "collocations": [
+            "career politician",
+            "senior politicians",
+            "veteran politician"
+          ],
           "mistakesVi": "Phân biệt 'politician' (người làm chính trị) với 'statesman/stateswoman' (chính khách có tầm vóc quốc gia).",
-          "relatedForms": ["politics (n)", "political (adj)"]
+          "relatedForms": [
+            "politics (n)",
+            "political (adj)"
+          ]
         },
         {
           "id": "wf-01-politicize",
@@ -64,14 +99,31 @@
           "meaningVi": "chính trị hóa",
           "definitionEn": "To give a political character or partisan significance to an issue, institution, or decision.",
           "grammarExplanationVi": "Ngoại động từ (transitive), thường dùng ở dạng bị động ('be politicized') trong phân tích thể chế.",
-          "patterns": ["politicize [an issue/agency]", "become politicized", "over-politicization"],
-          "examples": [
-            { "en": "Experts warn against efforts to **politicize** central bank appointments.", "vi": "Các chuyên gia cảnh báo nỗ lực chính trị hóa việc bổ nhiệm ngân hàng trung ương." },
-            { "en": "Technical standards lose credibility when **politicized** during campaigns.", "vi": "Các chuẩn mực kỹ thuật mất uy tín khi bị chính trị hóa trong vận động tranh cử." }
+          "patterns": [
+            "politicize [an issue/agency]",
+            "become politicized",
+            "over-politicization"
           ],
-          "collocations": ["politicize appointments", "politicized debate", "politicization of aid"],
+          "examples": [
+            {
+              "en": "Experts warn against efforts to **politicize** central bank appointments.",
+              "vi": "Các chuyên gia cảnh báo nỗ lực chính trị hóa việc bổ nhiệm ngân hàng trung ương."
+            },
+            {
+              "en": "Technical standards lose credibility when **politicized** during campaigns.",
+              "vi": "Các chuẩn mực kỹ thuật mất uy tín khi bị chính trị hóa trong vận động tranh cử."
+            }
+          ],
+          "collocations": [
+            "politicize appointments",
+            "politicized debate",
+            "politicization of aid"
+          ],
           "mistakesVi": "Tránh nhầm với 'policy' (chính sách).",
-          "relatedForms": ["politicization (n)", "political (adj)"]
+          "relatedForms": [
+            "politicization (n)",
+            "political (adj)"
+          ]
         },
         {
           "id": "wf-01-political",
@@ -84,14 +136,31 @@
           "meaningVi": "thuộc về chính trị, có tính chính trị",
           "definitionEn": "Relating to the state, government, public affairs, or power relations.",
           "grammarExplanationVi": "Tính từ định ngữ (đứng trước danh từ như 'system', 'will', 'economy', 'legitimacy').",
-          "patterns": ["political will", "political economy", "political institution"],
-          "examples": [
-            { "en": "Administrative reform requires sustained **political** will across ministries.", "vi": "Cải cách hành chính đòi hỏi quyết tâm chính trị bền bỉ giữa các bộ ngành." },
-            { "en": "The report maps **political** risk before sovereign bond issuance.", "vi": "Báo cáo lập bản đồ rủi ro chính trị trước khi phát hành trái phiếu chính phủ." }
+          "patterns": [
+            "political will",
+            "political economy",
+            "political institution"
           ],
-          "collocations": ["political will", "political legitimacy", "political stability"],
+          "examples": [
+            {
+              "en": "Administrative reform requires sustained **political** will across ministries.",
+              "vi": "Cải cách hành chính đòi hỏi quyết tâm chính trị bền bỉ giữa các bộ ngành."
+            },
+            {
+              "en": "The report maps **political** risk before sovereign bond issuance.",
+              "vi": "Báo cáo lập bản đồ rủi ro chính trị trước khi phát hành trái phiếu chính phủ."
+            }
+          ],
+          "collocations": [
+            "political will",
+            "political legitimacy",
+            "political stability"
+          ],
           "mistakesVi": "Không dùng 'politic' thay cho 'political' trong ngữ cảnh học thuật thông thường.",
-          "relatedForms": ["politically (adv)", "politics (n)"]
+          "relatedForms": [
+            "politically (adv)",
+            "politics (n)"
+          ]
         },
         {
           "id": "wf-01-politically",
@@ -104,22 +173,94 @@
           "meaningVi": "về mặt chính trị",
           "definitionEn": "From a political perspective or in a manner affecting political power.",
           "grammarExplanationVi": "Trạng từ bổ nghĩa cho tính từ, phân từ hoặc cả mệnh đề ('politically feasible', 'politically sensitive').",
-          "patterns": ["politically feasible/sensitive", "politically motivated"],
-          "examples": [
-            { "en": "Subsidy cuts are economically sound yet **politically** sensitive.", "vi": "Cắt giảm trợ cấp hợp lý về kinh tế nhưng nhạy cảm về chính trị." },
-            { "en": "The draft was revised to remain **politically** viable in committee.", "vi": "Dự thảo được sửa để giữ tính khả thi về chính trị trong ủy ban." }
+          "patterns": [
+            "politically feasible/sensitive",
+            "politically motivated"
           ],
-          "collocations": ["politically sensitive", "politically feasible", "politically independent"],
+          "examples": [
+            {
+              "en": "Subsidy cuts are economically sound yet **politically** sensitive.",
+              "vi": "Cắt giảm trợ cấp hợp lý về kinh tế nhưng nhạy cảm về chính trị."
+            },
+            {
+              "en": "The draft was revised to remain **politically** viable in committee.",
+              "vi": "Dự thảo được sửa để giữ tính khả thi về chính trị trong ủy ban."
+            }
+          ],
+          "collocations": [
+            "politically sensitive",
+            "politically feasible",
+            "politically independent"
+          ],
           "mistakesVi": "Đặt trước tính từ/phân từ được bổ nghĩa.",
-          "relatedForms": ["political (adj)", "politics (n)"]
+          "relatedForms": [
+            "political (adj)",
+            "politics (n)"
+          ]
         }
       ],
       "quizzes": [
-        { "id": "q-wf01-1", "prompt": "Comparative ______ examines how institutions mediate conflict.", "hint": "POLITICS", "targetPos": "noun", "answer": "politics", "accepted": ["politics"], "translationVi": "Chính trị học so sánh xem xét cách các thiết chế điều tiết xung đột.", "explanationVi": "Cần danh từ chỉ lĩnh vực làm chủ ngữ số ít ('politics')." },
-        { "id": "q-wf01-2", "prompt": "Elected ______ must explain fiscal trade-offs to constituents.", "hint": "POLITICS", "targetPos": "noun", "answer": "politicians", "accepted": ["politicians"], "translationVi": "Các chính trị gia dân cử phải giải thích đánh đổi tài khóa cho cử tri.", "explanationVi": "Cần danh từ đếm được số nhiều chỉ con người ('politicians')." },
-        { "id": "q-wf01-3", "prompt": "Auditors warn against trying to ______ statistical agencies.", "hint": "POLITICS", "targetPos": "verb", "answer": "politicize", "accepted": ["politicize", "politicise"], "translationVi": "Kiểm toán viên cảnh báo việc cố gắng chính trị hóa các cơ quan thống kê.", "explanationVi": "Sau 'to' cần động từ nguyên mẫu ('politicize')." },
-        { "id": "q-wf01-4", "prompt": "Strong ______ commitment is vital for anti-corruption enforcement.", "hint": "POLITICS", "targetPos": "adjective", "answer": "political", "accepted": ["political"], "translationVi": "Cam kết chính trị mạnh mẽ rất quan trọng cho thực thi chống tham nhũng.", "explanationVi": "Tính từ định ngữ bổ nghĩa cho danh từ 'commitment'." },
-        { "id": "q-wf01-5", "prompt": "The mandate proved ______ costly during the mid-term review.", "hint": "POLITICS", "targetPos": "adverb", "answer": "politically", "accepted": ["politically"], "translationVi": "Nhiệm vụ đó tỏ ra tốn kém về mặt chính trị trong đợt rà soát giữa kỳ.", "explanationVi": "Trạng từ bổ nghĩa cho tính từ 'costly'." }
+        {
+          "id": "q-wf01-1",
+          "prompt": "Comparative ______ examines how institutions mediate conflict.",
+          "hint": "POLITICS",
+          "targetPos": "noun",
+          "answer": "politics",
+          "accepted": [
+            "politics"
+          ],
+          "translationVi": "Chính trị học so sánh xem xét cách các thiết chế điều tiết xung đột.",
+          "explanationVi": "Cần danh từ chỉ lĩnh vực làm chủ ngữ số ít ('politics')."
+        },
+        {
+          "id": "q-wf01-2",
+          "prompt": "Elected ______ must explain fiscal trade-offs to constituents.",
+          "hint": "POLITICS",
+          "targetPos": "noun",
+          "answer": "politicians",
+          "accepted": [
+            "politicians"
+          ],
+          "translationVi": "Các chính trị gia dân cử phải giải thích đánh đổi tài khóa cho cử tri.",
+          "explanationVi": "Cần danh từ đếm được số nhiều chỉ con người ('politicians')."
+        },
+        {
+          "id": "q-wf01-3",
+          "prompt": "Auditors warn against trying to ______ statistical agencies.",
+          "hint": "POLITICS",
+          "targetPos": "verb",
+          "answer": "politicize",
+          "accepted": [
+            "politicize",
+            "politicise"
+          ],
+          "translationVi": "Kiểm toán viên cảnh báo việc cố gắng chính trị hóa các cơ quan thống kê.",
+          "explanationVi": "Sau 'to' cần động từ nguyên mẫu ('politicize')."
+        },
+        {
+          "id": "q-wf01-4",
+          "prompt": "Strong ______ commitment is vital for anti-corruption enforcement.",
+          "hint": "POLITICS",
+          "targetPos": "adjective",
+          "answer": "political",
+          "accepted": [
+            "political"
+          ],
+          "translationVi": "Cam kết chính trị mạnh mẽ rất quan trọng cho thực thi chống tham nhũng.",
+          "explanationVi": "Tính từ định ngữ bổ nghĩa cho danh từ 'commitment'."
+        },
+        {
+          "id": "q-wf01-5",
+          "prompt": "The mandate proved ______ costly during the mid-term review.",
+          "hint": "POLITICS",
+          "targetPos": "adverb",
+          "answer": "politically",
+          "accepted": [
+            "politically"
+          ],
+          "translationVi": "Nhiệm vụ đó tỏ ra tốn kém về mặt chính trị trong đợt rà soát giữa kỳ.",
+          "explanationVi": "Trạng từ bổ nghĩa cho tính từ 'costly'."
+        }
       ]
     },
     {
@@ -129,17 +270,212 @@
       "overviewVi": "Họ từ cốt lõi về điều hành, quản trị, cơ quan nhà nước và phạm vi chi phối pháp lý.",
       "comparisonNoteVi": "'Govern' là động từ; 'government' là bộ máy/chính phủ; 'governance' nhấn mạnh cơ chế phối hợp và quy tắc.",
       "forms": [
-        { "id": "u01-v18-govern", "sharedVocabId": "u01-v18-govern", "word": "govern", "ipaUk": "/ˈɡʌv.ən/", "ipaUs": "/ˈɡʌv.ɚn/", "pos": "verb", "cefr": "B2", "meaningVi": "cai quản, điều hành, chi phối", "definitionEn": "To conduct public administration or regulate behavior through binding rules.", "grammarExplanationVi": "Ngoại động từ/nội động từ; hay dùng bị động 'be governed by' trong văn bản pháp lý.", "patterns": ["govern [a state/sector]", "be governed by [law/norms]"], "examples": [{ "en": "Procurement contracts are **governed** by public tendering statutes.", "vi": "Hợp đồng mua sắm được chi phối bởi luật đấu thầu công." }, { "en": "Coalitions must **govern** cohesively to retain confidence.", "vi": "Các liên minh phải điều hành thống nhất để giữ tín nhiệm." }], "collocations": ["governed by law", "right to govern", "governing coalition"], "mistakesVi": "Không dùng 'govern' thay cho 'rule out'.", "relatedForms": ["governance (n)", "government (n)"] },
-        { "id": "wf-02-government", "sharedVocabId": null, "word": "government", "ipaUk": "/ˈɡʌv.ən.mənt/", "ipaUs": "/ˈɡʌv.ɚn.mənt/", "pos": "noun", "cefr": "B2", "meaningVi": "chính phủ, bộ máy nhà nước", "definitionEn": "The formal institutions and officials exercising executive and statutory authority.", "grammarExplanationVi": "Danh từ đếm được (chỉ nội các/nhiệm kỳ) hoặc không đếm được (chỉ hệ thống nhà nước).", "patterns": ["central/local government", "form/dissolve a government"], "examples": [{ "en": "The **government** published a white paper on civil service reform.", "vi": "Chính phủ công bố sách trắng về cải cách công vụ." }, { "en": "Coordination across tiers of **government** determines policy reach.", "vi": "Phối hợp giữa các cấp chính quyền quyết định độ phủ chính sách." }], "collocations": ["local government", "coalition government", "government agency"], "mistakesVi": "Chú ý phát âm /ˈɡʌv.ən.mənt/.", "relatedForms": ["govern (v)", "governmental (adj)"] },
-        { "id": "u01-v01-governance", "sharedVocabId": "u01-v01-governance", "word": "governance", "ipaUk": "/ˈɡʌv.ən.əns/", "ipaUs": "/ˈɡʌv.ɚ.nəns/", "pos": "noun", "cefr": "B2", "meaningVi": "quản trị, cơ chế điều hành", "definitionEn": "Processes, norms, and institutional arrangements by which public affairs are steered.", "grammarExplanationVi": "Danh từ thường không đếm được trong nghiên cứu quản trị công.", "patterns": ["multi-level governance", "corporate/global governance"], "examples": [{ "en": "Effective **governance** aligns statutory mandates with local capacity.", "vi": "Quản trị hiệu quả gắn thẩm quyền luật định với năng lực địa phương." }, { "en": "Digital **governance** lowers transaction costs in licensing.", "vi": "Quản trị số hạ thấp chi phí giao dịch trong cấp phép." }], "collocations": ["good governance", "governance framework", "governance reform"], "mistakesVi": "Không đồng nhất hoàn toàn với 'government'.", "relatedForms": ["govern (v)", "governmental (adj)"] },
-        { "id": "wf-02-governmental", "sharedVocabId": null, "word": "governmental", "ipaUk": "/ˌɡʌv.ənˈmen.təl/", "ipaUs": "/ˌɡʌv.ɚnˈmen.təl/", "pos": "adjective", "cefr": "B2", "meaningVi": "thuộc chính phủ, liên quan đến nhà nước", "definitionEn": "Pertaining to government bodies, ministries, or state-level coordination.", "grammarExplanationVi": "Tính từ định ngữ, thường gặp trong 'intergovernmental' hoặc 'non-governmental'.", "patterns": ["intergovernmental relations", "non-governmental organization"], "examples": [{ "en": "**Governmental** agencies shared audited datasets for the inquiry.", "vi": "Các cơ quan chính phủ đã chia sẻ bộ dữ liệu kiểm toán cho cuộc điều tra." }, { "en": "Inter**governmental** transfers offset regional revenue gaps.", "vi": "Chuyển giao liên chính phủ bù đắp chênh lệch thu ngân sách vùng." }], "collocations": ["intergovernmental cooperation", "governmental body", "non-governmental"], "mistakesVi": "Ít dùng ở vị trí vị ngữ.", "relatedForms": ["government (n)", "govern (v)"] }
+        {
+          "id": "u01-v18-govern",
+          "sharedVocabId": "u01-v18-govern",
+          "word": "govern",
+          "ipaUk": "/ˈɡʌv.ən/",
+          "ipaUs": "/ˈɡʌv.ɚn/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "cai quản, điều hành, chi phối",
+          "definitionEn": "To conduct public administration or regulate behavior through binding rules.",
+          "grammarExplanationVi": "Ngoại động từ/nội động từ; hay dùng bị động 'be governed by' trong văn bản pháp lý.",
+          "patterns": [
+            "govern [a state/sector]",
+            "be governed by [law/norms]"
+          ],
+          "examples": [
+            {
+              "en": "Procurement contracts are **governed** by public tendering statutes.",
+              "vi": "Hợp đồng mua sắm được chi phối bởi luật đấu thầu công."
+            },
+            {
+              "en": "Coalitions must **govern** cohesively to retain confidence.",
+              "vi": "Các liên minh phải điều hành thống nhất để giữ tín nhiệm."
+            }
+          ],
+          "collocations": [
+            "governed by law",
+            "right to govern",
+            "governing coalition"
+          ],
+          "mistakesVi": "Không dùng 'govern' thay cho 'rule out'.",
+          "relatedForms": [
+            "governance (n)",
+            "government (n)"
+          ]
+        },
+        {
+          "id": "wf-02-government",
+          "sharedVocabId": null,
+          "word": "government",
+          "ipaUk": "/ˈɡʌv.ən.mənt/",
+          "ipaUs": "/ˈɡʌv.ɚn.mənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "chính phủ, bộ máy nhà nước",
+          "definitionEn": "The formal institutions and officials exercising executive and statutory authority.",
+          "grammarExplanationVi": "Danh từ đếm được (chỉ nội các/nhiệm kỳ) hoặc không đếm được (chỉ hệ thống nhà nước).",
+          "patterns": [
+            "central/local government",
+            "form/dissolve a government"
+          ],
+          "examples": [
+            {
+              "en": "The **government** published a white paper on civil service reform.",
+              "vi": "Chính phủ công bố sách trắng về cải cách công vụ."
+            },
+            {
+              "en": "Coordination across tiers of **government** determines policy reach.",
+              "vi": "Phối hợp giữa các cấp chính quyền quyết định độ phủ chính sách."
+            }
+          ],
+          "collocations": [
+            "local government",
+            "coalition government",
+            "government agency"
+          ],
+          "mistakesVi": "Chú ý phát âm /ˈɡʌv.ən.mənt/.",
+          "relatedForms": [
+            "govern (v)",
+            "governmental (adj)"
+          ]
+        },
+        {
+          "id": "u01-v01-governance",
+          "sharedVocabId": "u01-v01-governance",
+          "word": "governance",
+          "ipaUk": "/ˈɡʌv.ən.əns/",
+          "ipaUs": "/ˈɡʌv.ɚ.nəns/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "quản trị, cơ chế điều hành",
+          "definitionEn": "Processes, norms, and institutional arrangements by which public affairs are steered.",
+          "grammarExplanationVi": "Danh từ thường không đếm được trong nghiên cứu quản trị công.",
+          "patterns": [
+            "multi-level governance",
+            "corporate/global governance"
+          ],
+          "examples": [
+            {
+              "en": "Effective **governance** aligns statutory mandates with local capacity.",
+              "vi": "Quản trị hiệu quả gắn thẩm quyền luật định với năng lực địa phương."
+            },
+            {
+              "en": "Digital **governance** lowers transaction costs in licensing.",
+              "vi": "Quản trị số hạ thấp chi phí giao dịch trong cấp phép."
+            }
+          ],
+          "collocations": [
+            "good governance",
+            "governance framework",
+            "governance reform"
+          ],
+          "mistakesVi": "Không đồng nhất hoàn toàn với 'government'.",
+          "relatedForms": [
+            "govern (v)",
+            "governmental (adj)"
+          ]
+        },
+        {
+          "id": "wf-02-governmental",
+          "sharedVocabId": null,
+          "word": "governmental",
+          "ipaUk": "/ˌɡʌv.ənˈmen.təl/",
+          "ipaUs": "/ˌɡʌv.ɚnˈmen.təl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "thuộc chính phủ, liên quan đến nhà nước",
+          "definitionEn": "Pertaining to government bodies, ministries, or state-level coordination.",
+          "grammarExplanationVi": "Tính từ định ngữ, thường gặp trong 'intergovernmental' hoặc 'non-governmental'.",
+          "patterns": [
+            "intergovernmental relations",
+            "non-governmental organization"
+          ],
+          "examples": [
+            {
+              "en": "**Governmental** agencies shared audited datasets for the inquiry.",
+              "vi": "Các cơ quan chính phủ đã chia sẻ bộ dữ liệu kiểm toán cho cuộc điều tra."
+            },
+            {
+              "en": "Inter**governmental** transfers offset regional revenue gaps.",
+              "vi": "Chuyển giao liên chính phủ bù đắp chênh lệch thu ngân sách vùng."
+            }
+          ],
+          "collocations": [
+            "intergovernmental cooperation",
+            "governmental body",
+            "non-governmental"
+          ],
+          "mistakesVi": "Ít dùng ở vị trí vị ngữ.",
+          "relatedForms": [
+            "government (n)",
+            "govern (v)"
+          ]
+        }
       ],
       "quizzes": [
-        { "id": "q-wf02-1", "prompt": "Cross-border data flows are ______ by bilateral agreements.", "hint": "GOVERN", "targetPos": "verb", "answer": "governed", "accepted": ["governed"], "translationVi": "Dòng dữ liệu xuyên biên giới được chi phối bởi các thỏa thuận song phương.", "explanationVi": "Cấu trúc bị động 'are + V3/ed'." },
-        { "id": "q-wf02-2", "prompt": "Municipal ______ manages urban transit and waste contracts.", "hint": "GOVERN", "targetPos": "noun", "answer": "government", "accepted": ["government"], "translationVi": "Chính quyền đô thị quản lý giao thông và hợp đồng rác thải.", "explanationVi": "Danh từ chỉ cơ quan hành chính." },
-        { "id": "q-wf02-3", "prompt": "Global ______ requires multilateral rulemaking.", "hint": "GOVERN", "targetPos": "noun", "answer": "governance", "accepted": ["governance"], "translationVi": "Quản trị toàn cầu đòi hỏi ban hành quy tắc đa phương.", "explanationVi": "Danh từ chỉ cơ chế/hệ thống điều hành." },
-        { "id": "q-wf02-4", "prompt": "Non-______ observers monitored the drafting process.", "hint": "GOVERN", "targetPos": "adjective", "answer": "governmental", "accepted": ["governmental"], "translationVi": "Các quan sát viên phi chính phủ giám sát quá trình soạn thảo.", "explanationVi": "Tính từ định ngữ trước 'observers'." },
-        { "id": "q-wf02-5", "prompt": "Multi-level ______ bridges central ministries and communes.", "hint": "GOVERN", "targetPos": "noun", "answer": "governance", "accepted": ["governance"], "translationVi": "Quản trị đa cấp kết nối các bộ trung ương với cấp xã.", "explanationVi": "Cụm danh từ học thuật 'multi-level governance'." }
+        {
+          "id": "q-wf02-1",
+          "prompt": "Cross-border data flows are ______ by bilateral agreements.",
+          "hint": "GOVERN",
+          "targetPos": "verb",
+          "answer": "governed",
+          "accepted": [
+            "governed"
+          ],
+          "translationVi": "Dòng dữ liệu xuyên biên giới được chi phối bởi các thỏa thuận song phương.",
+          "explanationVi": "Cấu trúc bị động 'are + V3/ed'."
+        },
+        {
+          "id": "q-wf02-2",
+          "prompt": "Municipal ______ manages urban transit and waste contracts.",
+          "hint": "GOVERN",
+          "targetPos": "noun",
+          "answer": "government",
+          "accepted": [
+            "government"
+          ],
+          "translationVi": "Chính quyền đô thị quản lý giao thông và hợp đồng rác thải.",
+          "explanationVi": "Danh từ chỉ cơ quan hành chính."
+        },
+        {
+          "id": "q-wf02-3",
+          "prompt": "Global ______ requires multilateral rulemaking.",
+          "hint": "GOVERN",
+          "targetPos": "noun",
+          "answer": "governance",
+          "accepted": [
+            "governance"
+          ],
+          "translationVi": "Quản trị toàn cầu đòi hỏi ban hành quy tắc đa phương.",
+          "explanationVi": "Danh từ chỉ cơ chế/hệ thống điều hành."
+        },
+        {
+          "id": "q-wf02-4",
+          "prompt": "Non-______ observers monitored the drafting process.",
+          "hint": "GOVERN",
+          "targetPos": "adjective",
+          "answer": "governmental",
+          "accepted": [
+            "governmental"
+          ],
+          "translationVi": "Các quan sát viên phi chính phủ giám sát quá trình soạn thảo.",
+          "explanationVi": "Tính từ định ngữ trước 'observers'."
+        },
+        {
+          "id": "q-wf02-5",
+          "prompt": "Multi-level ______ bridges central ministries and communes.",
+          "hint": "GOVERN",
+          "targetPos": "noun",
+          "answer": "governance",
+          "accepted": [
+            "governance"
+          ],
+          "translationVi": "Quản trị đa cấp kết nối các bộ trung ương với cấp xã.",
+          "explanationVi": "Cụm danh từ học thuật 'multi-level governance'."
+        }
       ]
     },
     {
@@ -149,17 +485,208 @@
       "overviewVi": "Họ từ về dân chủ, chủ thể dân chủ, tính chất dân chủ và dân chủ hóa.",
       "comparisonNoteVi": "'Democratization' chỉ quá trình chuyển đổi; 'democratic' là tính từ mô tả thể chế/quy trình.",
       "forms": [
-        { "id": "wf-03-democracy", "sharedVocabId": null, "word": "democracy", "ipaUk": "/dɪˈmɒk.rə.si/", "ipaUs": "/dɪˈmɑː.krə.si/", "pos": "noun", "cefr": "B2", "meaningVi": "nền dân chủ, chế độ dân chủ", "definitionEn": "A system of rule in which ultimate authority rests with citizens directly or through representatives.", "grammarExplanationVi": "Danh từ đếm được/không đếm được.", "patterns": ["representative/deliberative democracy", "democratic backsliding"], "examples": [{ "en": "Constitutional courts safeguard **democracy** against executive overreach.", "vi": "Tòa hiến pháp bảo vệ nền dân chủ trước sự lấn quyền của hành pháp." }, { "en": "Local **democracy** thrives when citizens attend council hearings.", "vi": "Dân chủ cơ sở phát triển khi người dân dự điều trần hội đồng." }], "collocations": ["parliamentary democracy", "functioning democracy", "quality of democracy"], "mistakesVi": "Tránh đồng nhất 'democracy' chỉ với một cuộc bỏ phiếu duy nhất.", "relatedForms": ["democratic (adj)", "democratize (v)"] },
-        { "id": "wf-03-democratize", "sharedVocabId": null, "word": "democratize", "ipaUk": "/dɪˈmɒk.rə.taɪz/", "ipaUs": "/dɪˈmɑː.krə.taɪz/", "pos": "verb", "cefr": "C1", "meaningVi": "dân chủ hóa", "definitionEn": "To introduce more inclusive, participatory, or accountable political mechanisms.", "grammarExplanationVi": "Ngoại động từ/nội động từ; Anh-Anh dùng '-ise'.", "patterns": ["democratize [access/decision-making]"], "examples": [{ "en": "Participatory budgeting seeks to **democratize** municipal spending.", "vi": "Ngân sách có sự tham gia tìm cách dân chủ hóa chi tiêu đô thị." }, { "en": "Institutions **democratize** unevenly across regions.", "vi": "Các thiết chế dân chủ hóa không đồng đều giữa các vùng." }], "collocations": ["democratize access", "democratization wave"], "mistakesVi": "Không nhầm với 'democrat' (người theo đảng/trào lưu dân chủ).", "relatedForms": ["democratization (n)", "democratic (adj)"] },
-        { "id": "wf-03-democratic", "sharedVocabId": null, "word": "democratic", "ipaUk": "/ˌdem.əˈkræt.ɪk/", "ipaUs": "/ˌdem.əˈkræt.ɪk/", "pos": "adjective", "cefr": "B2", "meaningVi": "thuộc dân chủ, có tính dân chủ", "definitionEn": "Characterized by citizen participation, representation, or institutional accountability.", "grammarExplanationVi": "Tính từ định ngữ và vị ngữ.", "patterns": ["democratic legitimacy/norms", "democratically elected"], "examples": [{ "en": "**Democratic** norms require peaceful transfer of office.", "vi": "Chuẩn mực dân chủ đòi hỏi chuyển giao chức vụ hòa bình." }, { "en": "Consultative forums can be more **democratic** when outreach is broad.", "vi": "Diễn đàn tham vấn có thể dân chủ hơn khi tiếp cận rộng rãi." }], "collocations": ["democratic accountability", "democratic process", "democratically elected"], "mistakesVi": "Chú ý trọng âm rơi vào '-crat-'.", "relatedForms": ["democratically (adv)", "democracy (n)"] },
-        { "id": "wf-03-democratically", "sharedVocabId": null, "word": "democratically", "ipaUk": "/ˌdem.əˈkræt.ɪ.kli/", "ipaUs": "/ˌdem.əˈkræt.ɪ.kli/", "pos": "adverb", "cefr": "C1", "meaningVi": "một cách dân chủ", "definitionEn": "In accordance with democratic procedures or popular mandate.", "grammarExplanationVi": "Trạng từ bổ nghĩa cho phân từ/tính từ ('democratically elected/accountable').", "patterns": ["democratically elected/legitimate"], "examples": [{ "en": "Executives remain **democratically** accountable between elections.", "vi": "Hành pháp vẫn chịu trách nhiệm giải trình dân chủ giữa các kỳ bầu cử." }, { "en": "The charter was **democratically** ratified by assembly delegates.", "vi": "Hiến chương được các đại biểu hội đồng phê chuẩn dân chủ." }], "collocations": ["democratically accountable", "democratically mandated"], "mistakesVi": "Dùng trước phân từ quá khứ.", "relatedForms": ["democratic (adj)"] }
+        {
+          "id": "wf-03-democracy",
+          "sharedVocabId": null,
+          "word": "democracy",
+          "ipaUk": "/dɪˈmɒk.rə.si/",
+          "ipaUs": "/dɪˈmɑː.krə.si/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "nền dân chủ, chế độ dân chủ",
+          "definitionEn": "A system of rule in which ultimate authority rests with citizens directly or through representatives.",
+          "grammarExplanationVi": "Danh từ đếm được/không đếm được.",
+          "patterns": [
+            "representative/deliberative democracy",
+            "democratic backsliding"
+          ],
+          "examples": [
+            {
+              "en": "Constitutional courts safeguard **democracy** against executive overreach.",
+              "vi": "Tòa hiến pháp bảo vệ nền dân chủ trước sự lấn quyền của hành pháp."
+            },
+            {
+              "en": "Local **democracy** thrives when citizens attend council hearings.",
+              "vi": "Dân chủ cơ sở phát triển khi người dân dự điều trần hội đồng."
+            }
+          ],
+          "collocations": [
+            "parliamentary democracy",
+            "functioning democracy",
+            "quality of democracy"
+          ],
+          "mistakesVi": "Tránh đồng nhất 'democracy' chỉ với một cuộc bỏ phiếu duy nhất.",
+          "relatedForms": [
+            "democratic (adj)",
+            "democratize (v)"
+          ]
+        },
+        {
+          "id": "wf-03-democratize",
+          "sharedVocabId": null,
+          "word": "democratize",
+          "ipaUk": "/dɪˈmɒk.rə.taɪz/",
+          "ipaUs": "/dɪˈmɑː.krə.taɪz/",
+          "pos": "verb",
+          "cefr": "C1",
+          "meaningVi": "dân chủ hóa",
+          "definitionEn": "To introduce more inclusive, participatory, or accountable political mechanisms.",
+          "grammarExplanationVi": "Ngoại động từ/nội động từ; Anh-Anh dùng '-ise'.",
+          "patterns": [
+            "democratize [access/decision-making]"
+          ],
+          "examples": [
+            {
+              "en": "Participatory budgeting seeks to **democratize** municipal spending.",
+              "vi": "Ngân sách có sự tham gia tìm cách dân chủ hóa chi tiêu đô thị."
+            },
+            {
+              "en": "Institutions **democratize** unevenly across regions.",
+              "vi": "Các thiết chế dân chủ hóa không đồng đều giữa các vùng."
+            }
+          ],
+          "collocations": [
+            "democratize access",
+            "democratization wave"
+          ],
+          "mistakesVi": "Không nhầm với 'democrat' (người theo đảng/trào lưu dân chủ).",
+          "relatedForms": [
+            "democratization (n)",
+            "democratic (adj)"
+          ]
+        },
+        {
+          "id": "wf-03-democratic",
+          "sharedVocabId": null,
+          "word": "democratic",
+          "ipaUk": "/ˌdem.əˈkræt.ɪk/",
+          "ipaUs": "/ˌdem.əˈkræt.ɪk/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "thuộc dân chủ, có tính dân chủ",
+          "definitionEn": "Characterized by citizen participation, representation, or institutional accountability.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ.",
+          "patterns": [
+            "democratic legitimacy/norms",
+            "democratically elected"
+          ],
+          "examples": [
+            {
+              "en": "**Democratic** norms require peaceful transfer of office.",
+              "vi": "Chuẩn mực dân chủ đòi hỏi chuyển giao chức vụ hòa bình."
+            },
+            {
+              "en": "Consultative forums can be more **democratic** when outreach is broad.",
+              "vi": "Diễn đàn tham vấn có thể dân chủ hơn khi tiếp cận rộng rãi."
+            }
+          ],
+          "collocations": [
+            "democratic accountability",
+            "democratic process",
+            "democratically elected"
+          ],
+          "mistakesVi": "Chú ý trọng âm rơi vào '-crat-'.",
+          "relatedForms": [
+            "democratically (adv)",
+            "democracy (n)"
+          ]
+        },
+        {
+          "id": "wf-03-democratically",
+          "sharedVocabId": null,
+          "word": "democratically",
+          "ipaUk": "/ˌdem.əˈkræt.ɪ.kli/",
+          "ipaUs": "/ˌdem.əˈkræt.ɪ.kli/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "một cách dân chủ",
+          "definitionEn": "In accordance with democratic procedures or popular mandate.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho phân từ/tính từ ('democratically elected/accountable').",
+          "patterns": [
+            "democratically elected/legitimate"
+          ],
+          "examples": [
+            {
+              "en": "Executives remain **democratically** accountable between elections.",
+              "vi": "Hành pháp vẫn chịu trách nhiệm giải trình dân chủ giữa các kỳ bầu cử."
+            },
+            {
+              "en": "The charter was **democratically** ratified by assembly delegates.",
+              "vi": "Hiến chương được các đại biểu hội đồng phê chuẩn dân chủ."
+            }
+          ],
+          "collocations": [
+            "democratically accountable",
+            "democratically mandated"
+          ],
+          "mistakesVi": "Dùng trước phân từ quá khứ.",
+          "relatedForms": [
+            "democratic (adj)"
+          ]
+        }
       ],
       "quizzes": [
-        { "id": "q-wf03-1", "prompt": "Deliberative ______ complements electoral representation.", "hint": "DEMOCRACY", "targetPos": "noun", "answer": "democracy", "accepted": ["democracy"], "translationVi": "Dân chủ thảo luận bổ sung cho đại diện bầu cử.", "explanationVi": "Danh từ chính làm chủ ngữ." },
-        { "id": "q-wf03-2", "prompt": "Open-data portals can ______ policy oversight.", "hint": "DEMOCRACY", "targetPos": "verb", "answer": "democratize", "accepted": ["democratize", "democratise"], "translationVi": "Cổng dữ liệu mở có thể dân chủ hóa giám sát chính sách.", "explanationVi": "Sau động từ khuyết thiếu 'can' dùng nguyên mẫu." },
-        { "id": "q-wf03-3", "prompt": "______ institutions depend on public trust.", "hint": "DEMOCRACY", "targetPos": "adjective", "answer": "democratic", "accepted": ["democratic"], "translationVi": "Các thiết chế dân chủ phụ thuộc vào niềm tin công chúng.", "explanationVi": "Tính từ định ngữ trước 'institutions'." },
-        { "id": "q-wf03-4", "prompt": "The cabinet is ______ accountable to parliament.", "hint": "DEMOCRACY", "targetPos": "adverb", "answer": "democratically", "accepted": ["democratically"], "translationVi": "Nội các chịu trách nhiệm giải trình dân chủ trước nghị viện.", "explanationVi": "Trạng từ bổ nghĩa cho 'accountable'." },
-        { "id": "q-wf03-5", "prompt": "Observers assessed the ______ resilience of the assembly.", "hint": "DEMOCRACY", "targetPos": "adjective", "answer": "democratic", "accepted": ["democratic"], "translationVi": "Quan sát viên đánh giá sức chống chịu dân chủ của hội đồng.", "explanationVi": "Tính từ định ngữ trước 'resilience'." }
+        {
+          "id": "q-wf03-1",
+          "prompt": "Deliberative ______ complements electoral representation.",
+          "hint": "DEMOCRACY",
+          "targetPos": "noun",
+          "answer": "democracy",
+          "accepted": [
+            "democracy"
+          ],
+          "translationVi": "Dân chủ thảo luận bổ sung cho đại diện bầu cử.",
+          "explanationVi": "Danh từ chính làm chủ ngữ."
+        },
+        {
+          "id": "q-wf03-2",
+          "prompt": "Open-data portals can ______ policy oversight.",
+          "hint": "DEMOCRACY",
+          "targetPos": "verb",
+          "answer": "democratize",
+          "accepted": [
+            "democratize",
+            "democratise"
+          ],
+          "translationVi": "Cổng dữ liệu mở có thể dân chủ hóa giám sát chính sách.",
+          "explanationVi": "Sau động từ khuyết thiếu 'can' dùng nguyên mẫu."
+        },
+        {
+          "id": "q-wf03-3",
+          "prompt": "______ institutions depend on public trust.",
+          "hint": "DEMOCRACY",
+          "targetPos": "adjective",
+          "answer": "democratic",
+          "accepted": [
+            "democratic"
+          ],
+          "translationVi": "Các thiết chế dân chủ phụ thuộc vào niềm tin công chúng.",
+          "explanationVi": "Tính từ định ngữ trước 'institutions'."
+        },
+        {
+          "id": "q-wf03-4",
+          "prompt": "The cabinet is ______ accountable to parliament.",
+          "hint": "DEMOCRACY",
+          "targetPos": "adverb",
+          "answer": "democratically",
+          "accepted": [
+            "democratically"
+          ],
+          "translationVi": "Nội các chịu trách nhiệm giải trình dân chủ trước nghị viện.",
+          "explanationVi": "Trạng từ bổ nghĩa cho 'accountable'."
+        },
+        {
+          "id": "q-wf03-5",
+          "prompt": "Observers assessed the ______ resilience of the assembly.",
+          "hint": "DEMOCRACY",
+          "targetPos": "adjective",
+          "answer": "democratic",
+          "accepted": [
+            "democratic"
+          ],
+          "translationVi": "Quan sát viên đánh giá sức chống chịu dân chủ của hội đồng.",
+          "explanationVi": "Tính từ định ngữ trước 'resilience'."
+        }
       ]
     },
     {
@@ -169,17 +696,3567 @@
       "overviewVi": "Họ từ về tính chính danh, hợp thức hóa và sự phù hợp chuẩn mực.",
       "comparisonNoteVi": "'Legitimate' là tính từ; 'legitimacy' là danh từ phổ biến nhất trong khoa học chính trị.",
       "forms": [
-        { "id": "u01-v02-legitimacy", "sharedVocabId": "u01-v02-legitimacy", "word": "legitimacy", "ipaUk": "/ləˈdʒɪt.ə.mə.si/", "ipaUs": "/ləˈdʒɪt.ə.mə.si/", "pos": "noun", "cefr": "C1", "meaningVi": "tính chính danh", "definitionEn": "Accepted right of an authority or rule to govern.", "grammarExplanationVi": "Danh từ không đếm được.", "patterns": ["political/output legitimacy", "erode legitimacy"], "examples": [{ "en": "Corruption erodes institutional **legitimacy**.", "vi": "Tham nhũng làm xói mòn tính chính danh thiết chế." }, { "en": "Procedural fairness strengthens **legitimacy**.", "vi": "Công bằng thủ tục củng cố tính chính danh." }], "collocations": ["claim legitimacy", "legitimacy deficit"], "mistakesVi": "Không nhầm với 'legality' (tính hợp pháp theo văn bản).", "relatedForms": ["legitimate (adj/v)", "legitimize (v)"] },
-        { "id": "wf-04-legitimize", "sharedVocabId": null, "word": "legitimize", "ipaUk": "/ləˈdʒɪt.ɪ.maɪz/", "ipaUs": "/ləˈdʒɪt.ə.maɪz/", "pos": "verb", "cefr": "C1", "meaningVi": "hợp thức hóa, trao tính chính danh", "definitionEn": "To make a policy, claim, or institution appear acceptable or lawful.", "grammarExplanationVi": "Ngoại động từ.", "patterns": ["legitimize [a reform/claim]"], "examples": [{ "en": "Consultations help **legitimize** difficult fiscal adjustments.", "vi": "Tham vấn giúp hợp thức hóa các điều chỉnh tài khóa khó khăn." }, { "en": "Courts may **legitimize** or strike down decrees.", "vi": "Tòa án có thể hợp thức hóa hoặc bãi bỏ sắc lệnh." }], "collocations": ["legitimize authority", "legitimation process"], "mistakesVi": "Anh-Anh dùng 'legitimise'.", "relatedForms": ["legitimacy (n)", "legitimate (adj)"] },
-        { "id": "wf-04-legitimate-adj", "sharedVocabId": null, "word": "legitimate", "ipaUk": "/ləˈdʒɪt.ɪ.mət/", "ipaUs": "/ləˈdʒɪt.ə.mət/", "pos": "adjective", "cefr": "B2", "meaningVi": "chính đáng, hợp pháp, hợp lý", "definitionEn": "Conforming to recognized standards, law, or reasonable grounds.", "grammarExplanationVi": "Tính từ định ngữ và vị ngữ; phủ định 'illegitimate'.", "patterns": ["legitimate grievances/interest"], "examples": [{ "en": "States must address **legitimate** public grievances early.", "vi": "Nhà nước cần giải quyết sớm các bức xúc chính đáng của công chúng." }, { "en": "The claim is legally **legitimate**.", "vi": "Yêu cầu này chính đáng về mặt pháp lý." }], "collocations": ["legitimate expectation", "legitimate concern"], "mistakesVi": "Đọc tính từ là /-mət/, khác động từ /-meɪt/.", "relatedForms": ["legitimately (adv)", "legitimacy (n)"] },
-        { "id": "wf-04-legitimately", "sharedVocabId": null, "word": "legitimately", "ipaUk": "/ləˈdʒɪt.ɪ.mət.li/", "ipaUs": "/ləˈdʒɪt.ə.mət.li/", "pos": "adverb", "cefr": "C1", "meaningVi": "một cách chính đáng, hợp pháp", "definitionEn": "In a lawful, justified, or acceptable manner.", "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ hoặc tính từ.", "patterns": ["legitimately exercise/claim"], "examples": [{ "en": "Agencies may only act within powers **legitimately** delegated.", "vi": "Các cơ quan chỉ được hành động trong thẩm quyền được ủy quyền hợp pháp." }, { "en": "Can a minority cabinet **legitimately** pass budgets?", "vi": "Nội các thiểu số có thể thông qua ngân sách một cách chính đáng không?" }], "collocations": ["legitimately expect", "legitimately exercised"], "mistakesVi": "Tránh đặt sai vị trí so với 'only'.", "relatedForms": ["legitimate (adj)"] }
+        {
+          "id": "u01-v02-legitimacy",
+          "sharedVocabId": "u01-v02-legitimacy",
+          "word": "legitimacy",
+          "ipaUk": "/ləˈdʒɪt.ə.mə.si/",
+          "ipaUs": "/ləˈdʒɪt.ə.mə.si/",
+          "pos": "noun",
+          "cefr": "C1",
+          "meaningVi": "tính chính danh",
+          "definitionEn": "Accepted right of an authority or rule to govern.",
+          "grammarExplanationVi": "Danh từ không đếm được.",
+          "patterns": [
+            "political/output legitimacy",
+            "erode legitimacy"
+          ],
+          "examples": [
+            {
+              "en": "Corruption erodes institutional **legitimacy**.",
+              "vi": "Tham nhũng làm xói mòn tính chính danh thiết chế."
+            },
+            {
+              "en": "Procedural fairness strengthens **legitimacy**.",
+              "vi": "Công bằng thủ tục củng cố tính chính danh."
+            }
+          ],
+          "collocations": [
+            "claim legitimacy",
+            "legitimacy deficit"
+          ],
+          "mistakesVi": "Không nhầm với 'legality' (tính hợp pháp theo văn bản).",
+          "relatedForms": [
+            "legitimate (adj/v)",
+            "legitimize (v)"
+          ]
+        },
+        {
+          "id": "wf-04-legitimize",
+          "sharedVocabId": null,
+          "word": "legitimize",
+          "ipaUk": "/ləˈdʒɪt.ɪ.maɪz/",
+          "ipaUs": "/ləˈdʒɪt.ə.maɪz/",
+          "pos": "verb",
+          "cefr": "C1",
+          "meaningVi": "hợp thức hóa, trao tính chính danh",
+          "definitionEn": "To make a policy, claim, or institution appear acceptable or lawful.",
+          "grammarExplanationVi": "Ngoại động từ.",
+          "patterns": [
+            "legitimize [a reform/claim]"
+          ],
+          "examples": [
+            {
+              "en": "Consultations help **legitimize** difficult fiscal adjustments.",
+              "vi": "Tham vấn giúp hợp thức hóa các điều chỉnh tài khóa khó khăn."
+            },
+            {
+              "en": "Courts may **legitimize** or strike down decrees.",
+              "vi": "Tòa án có thể hợp thức hóa hoặc bãi bỏ sắc lệnh."
+            }
+          ],
+          "collocations": [
+            "legitimize authority",
+            "legitimation process"
+          ],
+          "mistakesVi": "Anh-Anh dùng 'legitimise'.",
+          "relatedForms": [
+            "legitimacy (n)",
+            "legitimate (adj)"
+          ]
+        },
+        {
+          "id": "wf-04-legitimate-adj",
+          "sharedVocabId": null,
+          "word": "legitimate",
+          "ipaUk": "/ləˈdʒɪt.ɪ.mət/",
+          "ipaUs": "/ləˈdʒɪt.ə.mət/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "chính đáng, hợp pháp, hợp lý",
+          "definitionEn": "Conforming to recognized standards, law, or reasonable grounds.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ; phủ định 'illegitimate'.",
+          "patterns": [
+            "legitimate grievances/interest"
+          ],
+          "examples": [
+            {
+              "en": "States must address **legitimate** public grievances early.",
+              "vi": "Nhà nước cần giải quyết sớm các bức xúc chính đáng của công chúng."
+            },
+            {
+              "en": "The claim is legally **legitimate**.",
+              "vi": "Yêu cầu này chính đáng về mặt pháp lý."
+            }
+          ],
+          "collocations": [
+            "legitimate expectation",
+            "legitimate concern"
+          ],
+          "mistakesVi": "Đọc tính từ là /-mət/, khác động từ /-meɪt/.",
+          "relatedForms": [
+            "legitimately (adv)",
+            "legitimacy (n)"
+          ]
+        },
+        {
+          "id": "wf-04-legitimately",
+          "sharedVocabId": null,
+          "word": "legitimately",
+          "ipaUk": "/ləˈdʒɪt.ɪ.mət.li/",
+          "ipaUs": "/ləˈdʒɪt.ə.mət.li/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "một cách chính đáng, hợp pháp",
+          "definitionEn": "In a lawful, justified, or acceptable manner.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ hoặc tính từ.",
+          "patterns": [
+            "legitimately exercise/claim"
+          ],
+          "examples": [
+            {
+              "en": "Agencies may only act within powers **legitimately** delegated.",
+              "vi": "Các cơ quan chỉ được hành động trong thẩm quyền được ủy quyền hợp pháp."
+            },
+            {
+              "en": "Can a minority cabinet **legitimately** pass budgets?",
+              "vi": "Nội các thiểu số có thể thông qua ngân sách một cách chính đáng không?"
+            }
+          ],
+          "collocations": [
+            "legitimately expect",
+            "legitimately exercised"
+          ],
+          "mistakesVi": "Tránh đặt sai vị trí so với 'only'.",
+          "relatedForms": [
+            "legitimate (adj)"
+          ]
+        }
       ],
       "quizzes": [
-        { "id": "q-wf04-1", "prompt": "Institutional ______ relies on predictable rule enforcement.", "hint": "LEGITIMATE", "targetPos": "noun", "answer": "legitimacy", "accepted": ["legitimacy"], "translationVi": "Tính chính danh thiết chế dựa vào thực thi quy tắc có thể dự đoán.", "explanationVi": "Danh từ sau tính từ 'Institutional'." },
-        { "id": "q-wf04-2", "prompt": "Parliamentary review can ______ emergency measures.", "hint": "LEGITIMATE", "targetPos": "verb", "answer": "legitimize", "accepted": ["legitimize", "legitimise"], "translationVi": "Rà soát của nghị viện có thể hợp thức hóa các biện pháp khẩn cấp.", "explanationVi": "Sau 'can' cần động từ nguyên mẫu." },
-        { "id": "q-wf04-3", "prompt": "Citizens raised ______ concerns over zoning changes.", "hint": "LEGITIMATE", "targetPos": "adjective", "answer": "legitimate", "accepted": ["legitimate"], "translationVi": "Người dân nêu các lo ngại chính đáng về thay đổi quy hoạch.", "explanationVi": "Tính từ định ngữ trước 'concerns'." },
-        { "id": "q-wf04-4", "prompt": "The mandate was ______ renewed by the assembly.", "hint": "LEGITIMATE", "targetPos": "adverb", "answer": "leg legitimately".replace(" ", ""), "accepted": ["legitimately"], "translationVi": "Nhiệm kỳ được hội đồng gia hạn hợp pháp.", "explanationVi": "Trạng từ bổ nghĩa cho 'renewed'." },
-        { "id": "q-wf04-5", "prompt": "Unchecked decrees risk damaging electoral ______.", "hint": "LEGITIMATE", "targetPos": "noun", "answer": "legitimacy", "accepted": ["legitimacy"], "translationVi": "Sắc lệnh không kiểm soát có nguy cơ làm hại tính chính danh bầu cử.", "explanationVi": "Danh từ làm tân ngữ cho 'electoral'." }
+        {
+          "id": "q-wf04-1",
+          "prompt": "Institutional ______ relies on predictable rule enforcement.",
+          "hint": "LEGITIMATE",
+          "targetPos": "noun",
+          "answer": "legitimacy",
+          "accepted": [
+            "legitimacy"
+          ],
+          "translationVi": "Tính chính danh thiết chế dựa vào thực thi quy tắc có thể dự đoán.",
+          "explanationVi": "Danh từ sau tính từ 'Institutional'."
+        },
+        {
+          "id": "q-wf04-2",
+          "prompt": "Parliamentary review can ______ emergency measures.",
+          "hint": "LEGITIMATE",
+          "targetPos": "verb",
+          "answer": "legitimize",
+          "accepted": [
+            "legitimize",
+            "legitimise"
+          ],
+          "translationVi": "Rà soát của nghị viện có thể hợp thức hóa các biện pháp khẩn cấp.",
+          "explanationVi": "Sau 'can' cần động từ nguyên mẫu."
+        },
+        {
+          "id": "q-wf04-3",
+          "prompt": "Citizens raised ______ concerns over zoning changes.",
+          "hint": "LEGITIMATE",
+          "targetPos": "adjective",
+          "answer": "legitimate",
+          "accepted": [
+            "legitimate"
+          ],
+          "translationVi": "Người dân nêu các lo ngại chính đáng về thay đổi quy hoạch.",
+          "explanationVi": "Tính từ định ngữ trước 'concerns'."
+        },
+        {
+          "id": "q-wf04-4",
+          "prompt": "The mandate was ______ renewed by the assembly.",
+          "hint": "LEGITIMATE",
+          "targetPos": "adverb",
+          "answer": "legitimately",
+          "accepted": [
+            "legitimately"
+          ],
+          "translationVi": "Nhiệm kỳ được hội đồng gia hạn hợp pháp.",
+          "explanationVi": "Trạng từ bổ nghĩa cho 'renewed'."
+        },
+        {
+          "id": "q-wf04-5",
+          "prompt": "Unchecked decrees risk damaging electoral ______.",
+          "hint": "LEGITIMATE",
+          "targetPos": "noun",
+          "answer": "legitimacy",
+          "accepted": [
+            "legitimacy"
+          ],
+          "translationVi": "Sắc lệnh không kiểm soát có nguy cơ làm hại tính chính danh bầu cử.",
+          "explanationVi": "Danh từ làm tân ngữ cho 'electoral'."
+        }
+      ]
+    },
+    {
+      "id": "wf-05-accountable",
+      "rootWord": "Accountable",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về trách nhiệm giải trình công và nghĩa vụ báo cáo minh bạch của quan chức/cơ quan.",
+      "comparisonNoteVi": "'Accountable' không có dạng động từ phái sinh trực tiếp; dùng cấu trúc 'hold [someone] accountable' hoặc 'account for'.",
+      "forms": [
+        {
+          "id": "u01-v03-accountability",
+          "sharedVocabId": "u01-v03-accountability",
+          "word": "accountability",
+          "ipaUk": "/əˌkaʊn.təˈbɪl.ə.ti/",
+          "ipaUs": "/əˌkaʊn.təˈbɪl.ə.ti/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "trách nhiệm giải trình",
+          "definitionEn": "The obligation of public officials and agencies to justify actions and accept sanctions.",
+          "grammarExplanationVi": "Danh từ không đếm được; đi với giới từ 'to' (chủ thể giám sát) và 'for' (nội dung giải trình).",
+          "patterns": [
+            "accountability to [voters/parliament]",
+            "accountability for [outcomes]"
+          ],
+          "examples": [
+            {
+              "en": "Audit committees strengthen fiscal **accountability** across ministries.",
+              "vi": "Các ủy ban kiểm toán củng cố trách nhiệm giải trình tài khóa giữa các bộ."
+            },
+            {
+              "en": "Without sanctions, public **accountability** remains weak.",
+              "vi": "Thiếu chế tài, trách nhiệm giải trình công vẫn yếu."
+            }
+          ],
+          "collocations": [
+            "democratic accountability",
+            "financial accountability",
+            "ensure accountability"
+          ],
+          "mistakesVi": "Không dùng dạng số nhiều 'accountabilities' trong văn phong chuẩn.",
+          "relatedForms": [
+            "accountable (adj)",
+            "account (v/n)"
+          ]
+        },
+        {
+          "id": "u01-v29-accountable",
+          "sharedVocabId": "u01-v29-accountable",
+          "word": "accountable",
+          "ipaUk": "/əˈkaʊn.tə.bəl/",
+          "ipaUs": "/əˈkaʊn.tə.bəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "chịu trách nhiệm giải trình",
+          "definitionEn": "Required to explain decisions and bear consequences before an authority or the public.",
+          "grammarExplanationVi": "Tính từ vị ngữ ('be/remain/hold accountable to X for Y') và định ngữ.",
+          "patterns": [
+            "hold [officials] accountable for [action]",
+            "accountable to [the public]"
+          ],
+          "examples": [
+            {
+              "en": "Ministers are **accountable** to parliament for agency performance.",
+              "vi": "Các bộ trưởng chịu trách nhiệm giải trình trước nghị viện về hiệu quả cơ quan."
+            },
+            {
+              "en": "Clear targets help hold contractors **accountable**.",
+              "vi": "Mục tiêu rõ ràng giúp ràng buộc trách nhiệm giải trình của nhà thầu."
+            }
+          ],
+          "collocations": [
+            "hold accountable",
+            "democratically accountable",
+            "legally accountable"
+          ],
+          "mistakesVi": "Dùng 'accountable to X', không dùng 'accountable with X'.",
+          "relatedForms": [
+            "accountability (n)",
+            "unaccountable (adj)"
+          ]
+        },
+        {
+          "id": "wf-05-accountably",
+          "sharedVocabId": null,
+          "word": "accountably",
+          "ipaUk": "/əˈkaʊn.tə.bli/",
+          "ipaUs": "/əˈkaʊn.tə.bli/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "một cách có trách nhiệm giải trình",
+          "definitionEn": "In a manner open to oversight, justification, and review.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ quản trị ('govern/manage/spend accountably').",
+          "patterns": [
+            "manage public funds accountably"
+          ],
+          "examples": [
+            {
+              "en": "Decentralized agencies must manage grants **accountably**.",
+              "vi": "Các cơ quan phân cấp phải quản lý khoản tài trợ một cách có trách nhiệm giải trình."
+            },
+            {
+              "en": "Regulators act more **accountably** when minutes are published.",
+              "vi": "Cơ quan điều tiết hành động có trách nhiệm giải trình hơn khi biên bản được công bố."
+            }
+          ],
+          "collocations": [
+            "govern accountably",
+            "spend accountably"
+          ],
+          "mistakesVi": "Ít gặp hơn cụm 'in an accountable manner'.",
+          "relatedForms": [
+            "accountable (adj)",
+            "accountability (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf05-1",
+          "prompt": "Parliamentary oversight reinforces executive ______.",
+          "hint": "ACCOUNTABLE",
+          "targetPos": "noun",
+          "answer": "accountability",
+          "accepted": [
+            "accountability"
+          ],
+          "translationVi": "Giám sát nghị viện củng cố trách nhiệm giải trình của hành pháp.",
+          "explanationVi": "Danh từ làm tân ngữ cho động từ 'reinforces'."
+        },
+        {
+          "id": "q-wf05-2",
+          "prompt": "Public agencies must remain ______ to the electorate.",
+          "hint": "ACCOUNTABLE",
+          "targetPos": "adjective",
+          "answer": "accountable",
+          "accepted": [
+            "accountable"
+          ],
+          "translationVi": "Các cơ quan công phải duy trì trách nhiệm giải trình trước cử tri.",
+          "explanationVi": "Sau động từ nối 'remain' cần tính từ."
+        },
+        {
+          "id": "q-wf05-3",
+          "prompt": "Voters can hold representatives ______ at the ballot box.",
+          "hint": "ACCOUNTABLE",
+          "targetPos": "adjective",
+          "answer": "accountable",
+          "accepted": [
+            "accountable"
+          ],
+          "translationVi": "Cử tri có thể buộc đại biểu chịu trách nhiệm giải trình qua lá phiếu.",
+          "explanationVi": "Cấu trúc 'hold + O + adjective'."
+        },
+        {
+          "id": "q-wf05-4",
+          "prompt": "Municipal funds were administered ______ throughout the project.",
+          "hint": "ACCOUNTABLE",
+          "targetPos": "adverb",
+          "answer": "accountably",
+          "accepted": [
+            "accountably"
+          ],
+          "translationVi": "Ngân sách đô thị được quản lý có trách nhiệm giải trình trong suốt dự án.",
+          "explanationVi": "Trạng từ bổ nghĩa cho động từ 'administered'."
+        },
+        {
+          "id": "q-wf05-5",
+          "prompt": "Horizontal ______ relies on independent courts and auditors.",
+          "hint": "ACCOUNTABLE",
+          "targetPos": "noun",
+          "answer": "accountability",
+          "accepted": [
+            "accountability"
+          ],
+          "translationVi": "Trách nhiệm giải trình ngang dựa vào tòa án và kiểm toán độc lập.",
+          "explanationVi": "Danh từ chính sau tính từ 'Horizontal'."
+        }
+      ]
+    },
+    {
+      "id": "wf-06-transparent",
+      "rootWord": "Transparent",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về tính minh bạch, công khai thông tin và quy trình ra quyết định.",
+      "comparisonNoteVi": "'Transparent' không có động từ trực tiếp; dùng 'make [something] transparent' hoặc 'increase transparency'.",
+      "forms": [
+        {
+          "id": "u01-v04-transparency",
+          "sharedVocabId": "u01-v04-transparency",
+          "word": "transparency",
+          "ipaUk": "/trænˈspær.ən.si/",
+          "ipaUs": "/trænˈsper.ən.si/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "tính minh bạch, sự công khai",
+          "definitionEn": "Openness of public rules, budgets, and decisions to external scrutiny.",
+          "grammarExplanationVi": "Danh từ không đếm được.",
+          "patterns": [
+            "fiscal/budgetary transparency",
+            "transparency in procurement"
+          ],
+          "examples": [
+            {
+              "en": "Open contracting portals enhance **transparency** in public tenders.",
+              "vi": "Cổng đấu thầu mở nâng cao tính minh bạch trong đấu thầu công."
+            },
+            {
+              "en": "Lack of **transparency** breeds distrust in licensing.",
+              "vi": "Thiếu minh bạch làm nảy sinh mất lòng tin trong cấp phép."
+            }
+          ],
+          "collocations": [
+            "fiscal transparency",
+            "greater transparency",
+            "transparency standards"
+          ],
+          "mistakesVi": "Tránh nhầm với 'opacity' (tính mù mờ, thiếu minh bạch).",
+          "relatedForms": [
+            "transparent (adj)",
+            "transparently (adv)"
+          ]
+        },
+        {
+          "id": "wf-06-transparent",
+          "sharedVocabId": null,
+          "word": "transparent",
+          "ipaUk": "/trænˈspær.ənt/",
+          "ipaUs": "/trænˈsper.ənt/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "minh bạch, công khai, rõ ràng",
+          "definitionEn": "Operated openly without hidden criteria or concealment.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ.",
+          "patterns": [
+            "transparent criteria/process",
+            "make decisions transparent"
+          ],
+          "examples": [
+            {
+              "en": "Grant allocation requires **transparent** scoring rubrics.",
+              "vi": "Phân bổ tài trợ đòi hỏi thang điểm minh bạch."
+            },
+            {
+              "en": "Procurement rules are now fully **transparent** online.",
+              "vi": "Quy định mua sắm nay hoàn toàn minh bạch trên mạng."
+            }
+          ],
+          "collocations": [
+            "transparent process",
+            "transparent governance",
+            "open and transparent"
+          ],
+          "mistakesVi": "Phân biệt nghĩa đen (trong suốt) với nghĩa học thuật (minh bạch).",
+          "relatedForms": [
+            "transparency (n)",
+            "transparently (adv)"
+          ]
+        },
+        {
+          "id": "u01-v38-transparently",
+          "sharedVocabId": "u01-v38-transparently",
+          "word": "transparently",
+          "ipaUk": "/trænˈspær.ənt.li/",
+          "ipaUs": "/trænˈsper.ənt.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "meaningVi": "một cách minh bạch",
+          "definitionEn": "In an open, verifiable manner.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ ('operate/report/allocate transparently').",
+          "patterns": [
+            "report/manage transparently"
+          ],
+          "examples": [
+            {
+              "en": "Sovereign funds should report holdings **transparently**.",
+              "vi": "Quỹ đầu tư quốc gia nên báo cáo danh mục một cách minh bạch."
+            },
+            {
+              "en": "Criteria were **transparently** published prior to bidding.",
+              "vi": "Tiêu chí được công bố minh bạch trước khi đấu thầu."
+            }
+          ],
+          "collocations": [
+            "operate transparently",
+            "manage transparently"
+          ],
+          "mistakesVi": "Không dùng thay cho 'obviously' trong lập luận phản bác.",
+          "relatedForms": [
+            "transparent (adj)",
+            "transparency (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf06-1",
+          "prompt": "Budgetary ______ enables citizens to track public spending.",
+          "hint": "TRANSPARENT",
+          "targetPos": "noun",
+          "answer": "transparency",
+          "accepted": [
+            "transparency"
+          ],
+          "translationVi": "Tính minh bạch ngân sách giúp người dân theo dõi chi tiêu công.",
+          "explanationVi": "Danh từ làm chủ ngữ sau tính từ 'Budgetary'."
+        },
+        {
+          "id": "q-wf06-2",
+          "prompt": "Agencies must follow ______ recruitment procedures.",
+          "hint": "TRANSPARENT",
+          "targetPos": "adjective",
+          "answer": "transparent",
+          "accepted": [
+            "transparent"
+          ],
+          "translationVi": "Các cơ quan phải tuân theo quy trình tuyển dụng minh bạch.",
+          "explanationVi": "Tính từ định ngữ trước 'recruitment procedures'."
+        },
+        {
+          "id": "q-wf06-3",
+          "prompt": "Emergency contracts were not always awarded ______.",
+          "hint": "TRANSPARENT",
+          "targetPos": "adverb",
+          "answer": "transparently",
+          "accepted": [
+            "transparently"
+          ],
+          "translationVi": "Các hợp đồng khẩn cấp không phải lúc nào cũng được trao minh bạch.",
+          "explanationVi": "Trạng từ bổ nghĩa cho động từ 'awarded'."
+        },
+        {
+          "id": "q-wf06-4",
+          "prompt": "International donors demand greater ______ in aid delivery.",
+          "hint": "TRANSPARENT",
+          "targetPos": "noun",
+          "answer": "transparency",
+          "accepted": [
+            "transparency"
+          ],
+          "translationVi": "Nhà tài trợ quốc tế yêu cầu minh bạch hơn trong giải ngân viện trợ.",
+          "explanationVi": "Danh từ sau 'greater'."
+        },
+        {
+          "id": "q-wf06-5",
+          "prompt": "Clear rules make regulatory enforcement more ______.",
+          "hint": "TRANSPARENT",
+          "targetPos": "adjective",
+          "answer": "transparent",
+          "accepted": [
+            "transparent"
+          ],
+          "translationVi": "Quy tắc rõ ràng làm việc thực thi điều tiết minh bạch hơn.",
+          "explanationVi": "Cấu trúc 'make + O + more + adjective'."
+        }
+      ]
+    },
+    {
+      "id": "wf-07-corrupt",
+      "rootWord": "Corrupt",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về tham nhũng, hành vi làm tha hóa thiết chế và tính chất tham nhũng.",
+      "comparisonNoteVi": "'Corrupt' vừa là tính từ vừa là ngoại động từ; 'corruption' là danh từ chỉ hiện tượng tham nhũng.",
+      "forms": [
+        {
+          "id": "u01-v09-corruption",
+          "sharedVocabId": "u01-v09-corruption",
+          "word": "corruption",
+          "ipaUk": "/kəˈrʌp.ʃən/",
+          "ipaUs": "/kəˈrʌp.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "tham nhũng, sự tha hóa",
+          "definitionEn": "The abuse of entrusted public power for private gain.",
+          "grammarExplanationVi": "Danh từ không đếm được.",
+          "patterns": [
+            "petty/grand/systemic corruption",
+            "combat corruption"
+          ],
+          "examples": [
+            {
+              "en": "Independent audits help curb systemic **corruption**.",
+              "vi": "Kiểm toán độc lập giúp kiềm chế tham nhũng hệ thống."
+            },
+            {
+              "en": "Asset declarations deter **corruption** among senior officials.",
+              "vi": "Kê khai tài sản răn đe tham nhũng ở quan chức cấp cao."
+            }
+          ],
+          "collocations": [
+            "anti-corruption",
+            "systemic corruption",
+            "curb corruption"
+          ],
+          "mistakesVi": "Không dùng số nhiều 'corruptions' trong văn bản chính sách.",
+          "relatedForms": [
+            "corrupt (adj/v)",
+            "corruptible (adj)",
+            "incorruptible (adj)"
+          ]
+        },
+        {
+          "id": "wf-07-corrupt-v",
+          "sharedVocabId": null,
+          "word": "corrupt",
+          "ipaUk": "/kəˈrʌpt/",
+          "ipaUs": "/kəˈrʌpt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "meaningVi": "làm tha hóa, mua chuộc",
+          "definitionEn": "To undermine the integrity of an official or institution through bribery or abuse.",
+          "grammarExplanationVi": "Ngoại động từ.",
+          "patterns": [
+            "corrupt [officials/institutions]"
+          ],
+          "examples": [
+            {
+              "en": "Unregulated lobbying can **corrupt** legislative priorities.",
+              "vi": "Vận động hành lang thiếu kiểm soát có thể làm tha hóa ưu tiên lập pháp."
+            },
+            {
+              "en": "Patronage networks **corrupt** merit-based promotion.",
+              "vi": "Mạng lưới bảo trợ làm biến chất thăng tiến theo năng lực."
+            }
+          ],
+          "collocations": [
+            "corrupt officials",
+            "corrupt the process"
+          ],
+          "mistakesVi": "Động từ và tính từ viết giống nhau.",
+          "relatedForms": [
+            "corruption (n)",
+            "corrupt (adj)"
+          ]
+        },
+        {
+          "id": "wf-07-corrupt-adj",
+          "sharedVocabId": null,
+          "word": "corrupt",
+          "ipaUk": "/kəˈrʌpt/",
+          "ipaUs": "/kəˈrʌpt/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "tham nhũng, biến chất",
+          "definitionEn": "Engaged in bribery, fraud, or dishonest abuse of authority.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ.",
+          "patterns": [
+            "corrupt practices/officials"
+          ],
+          "examples": [
+            {
+              "en": "Whistleblower laws protect staff who expose **corrupt** practices.",
+              "vi": "Luật bảo vệ người tố giác che chở nhân viên vạch trần hành vi tham nhũng."
+            },
+            {
+              "en": "The tribunal sanctioned **corrupt** procurement officers.",
+              "vi": "Tòa xử phạt các cán bộ mua sắm tham nhũng."
+            }
+          ],
+          "collocations": [
+            "corrupt practices",
+            "corrupt regime"
+          ],
+          "mistakesVi": "Tránh nhầm với 'bankrupt' (phá sản).",
+          "relatedForms": [
+            "corruption (n)",
+            "corruptly (adv)"
+          ]
+        },
+        {
+          "id": "wf-07-corruptly",
+          "sharedVocabId": null,
+          "word": "corruptly",
+          "ipaUk": "/kəˈrʌpt.li/",
+          "ipaUs": "/kəˈrʌpt.li/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "một cách tham nhũng, gian lận",
+          "definitionEn": "In a dishonest manner involving bribery or abuse of office.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ ('obtain/award/act corruptly').",
+          "patterns": [
+            "corruptly obtained/awarded"
+          ],
+          "examples": [
+            {
+              "en": "Courts may void permits that were **corruptly** obtained.",
+              "vi": "Tòa án có thể hủy giấy phép có được do tham nhũng."
+            },
+            {
+              "en": "The audit investigated funds **corruptly** diverted from relief.",
+              "vi": "Cuộc kiểm toán điều tra khoản tiền bị biển thủ khỏi cứu trợ."
+            }
+          ],
+          "collocations": [
+            "corruptly acquired",
+            "act corruptly"
+          ],
+          "mistakesVi": "Thường đứng trước phân từ bị động.",
+          "relatedForms": [
+            "corrupt (adj)",
+            "corruption (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf07-1",
+          "prompt": "Stronger internal controls help prevent ______ in licensing.",
+          "hint": "CORRUPT",
+          "targetPos": "noun",
+          "answer": "corruption",
+          "accepted": [
+            "corruption"
+          ],
+          "translationVi": "Kiểm soát nội bộ chặt hơn giúp ngăn tham nhũng trong cấp phép.",
+          "explanationVi": "Danh từ làm tân ngữ của 'prevent'."
+        },
+        {
+          "id": "q-wf07-2",
+          "prompt": "Illicit financing can ______ electoral competition.",
+          "hint": "CORRUPT",
+          "targetPos": "verb",
+          "answer": "corrupt",
+          "accepted": [
+            "corrupt"
+          ],
+          "translationVi": "Tài trợ bất hợp pháp có thể làm biến chất cạnh tranh bầu cử.",
+          "explanationVi": "Sau 'can' dùng động từ nguyên mẫu."
+        },
+        {
+          "id": "q-wf07-3",
+          "prompt": "Asset recovery targets proceeds from ______ practices.",
+          "hint": "CORRUPT",
+          "targetPos": "adjective",
+          "answer": "corrupt",
+          "accepted": [
+            "corrupt"
+          ],
+          "translationVi": "Thu hồi tài sản nhắm vào tiền thu được từ hành vi tham nhũng.",
+          "explanationVi": "Tính từ định ngữ trước 'practices'."
+        },
+        {
+          "id": "q-wf07-4",
+          "prompt": "The contract was annulled after being ______ awarded.",
+          "hint": "CORRUPT",
+          "targetPos": "adverb",
+          "answer": "corruptly",
+          "accepted": [
+            "corruptly"
+          ],
+          "translationVi": "Hợp đồng bị hủy sau khi được trao một cách tham nhũng.",
+          "explanationVi": "Trạng từ bổ nghĩa cho phân từ 'awarded'."
+        },
+        {
+          "id": "q-wf07-5",
+          "prompt": "Grand ______ undermines public trust in state institutions.",
+          "hint": "CORRUPT",
+          "targetPos": "noun",
+          "answer": "corruption",
+          "accepted": [
+            "corruption"
+          ],
+          "translationVi": "Tham nhũng lớn làm suy yếu niềm tin công chúng vào thiết chế nhà nước.",
+          "explanationVi": "Cụm danh từ 'grand corruption'."
+        }
+      ]
+    },
+    {
+      "id": "wf-08-regulate",
+      "rootWord": "Regulate",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về điều tiết nhà nước, cơ quan điều tiết và khung pháp quy.",
+      "comparisonNoteVi": "'Regulator' là cơ quan/cá nhân điều tiết; 'regulation' là quá trình hoặc quy định; 'regulatory' là tính từ.",
+      "forms": [
+        {
+          "id": "wf-08-regulate",
+          "sharedVocabId": null,
+          "word": "regulate",
+          "ipaUk": "/ˈreɡ.jə.leɪt/",
+          "ipaUs": "/ˈreɡ.jə.leɪt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "điều tiết, quản lý bằng quy định",
+          "definitionEn": "To control or supervise an industry, activity, or process by statutory rules.",
+          "grammarExplanationVi": "Ngoại động từ.",
+          "patterns": [
+            "regulate [markets/emissions/platforms]"
+          ],
+          "examples": [
+            {
+              "en": "Independent commissions **regulate** telecommunications tariffs.",
+              "vi": "Các ủy ban độc lập điều tiết biểu giá viễn thông."
+            },
+            {
+              "en": "States increasingly **regulate** algorithmic transparency.",
+              "vi": "Các nhà nước ngày càng điều tiết tính minh bạch thuật toán."
+            }
+          ],
+          "collocations": [
+            "strictly regulate",
+            "regulate markets",
+            "self-regulate"
+          ],
+          "mistakesVi": "Tránh nhầm với 'relegate' (giáng cấp/đẩy xuống).",
+          "relatedForms": [
+            "regulation (n)",
+            "regulator (n)",
+            "regulatory (adj)"
+          ]
+        },
+        {
+          "id": "u01-v10-regulation",
+          "sharedVocabId": "u01-v10-regulation",
+          "word": "regulation",
+          "ipaUk": "/ˌreɡ.jəˈleɪ.ʃən/",
+          "ipaUs": "/ˌreɡ.jəˈleɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự điều tiết, quy định pháp quy",
+          "definitionEn": "Authoritative rule or the systemic supervision of conduct.",
+          "grammarExplanationVi": "Không đếm được (quá trình điều tiết) và đếm được ('regulations' = các quy định cụ thể).",
+          "patterns": [
+            "comply with regulations",
+            "prudential regulation"
+          ],
+          "examples": [
+            {
+              "en": "Proportionate **regulation** balances safety and innovation.",
+              "vi": "Điều tiết tương xứng cân bằng an toàn và đổi mới."
+            },
+            {
+              "en": "New environmental **regulations** take effect next quarter.",
+              "vi": "Các quy định môi trường mới có hiệu lực quý tới."
+            }
+          ],
+          "collocations": [
+            "statutory regulation",
+            "deregulation",
+            "compliance with regulations"
+          ],
+          "mistakesVi": "Dùng số nhiều khi nói về các điều khoản cụ thể.",
+          "relatedForms": [
+            "regulate (v)",
+            "regulatory (adj)"
+          ]
+        },
+        {
+          "id": "wf-08-regulator",
+          "sharedVocabId": null,
+          "word": "regulator",
+          "ipaUk": "/ˈreɡ.jə.leɪ.tər/",
+          "ipaUs": "/ˈreɡ.jə.leɪ.t̬ɚ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "cơ quan điều tiết, nhà quản lý ngành",
+          "definitionEn": "A public authority or official responsible for supervising a sector.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'regulators').",
+          "patterns": [
+            "financial/sectoral regulator"
+          ],
+          "examples": [
+            {
+              "en": "Financial **regulators** stress-tested systemic banks.",
+              "vi": "Các cơ quan điều tiết tài chính kiểm tra sức chịu đựng ngân hàng hệ thống."
+            },
+            {
+              "en": "The **regulator** imposed fines for disclosure breaches.",
+              "vi": "Cơ quan điều tiết phạt tiền vì vi phạm công bố thông tin."
+            }
+          ],
+          "collocations": [
+            "independent regulator",
+            "banking regulator"
+          ],
+          "mistakesVi": "Không nhầm với 'regulation'.",
+          "relatedForms": [
+            "regulate (v)",
+            "regulatory (adj)"
+          ]
+        },
+        {
+          "id": "wf-08-regulatory",
+          "sharedVocabId": null,
+          "word": "regulatory",
+          "ipaUk": "/ˌreɡ.jəˈleɪ.tər.i/",
+          "ipaUs": "/ˈreɡ.jə.lə.tɔːr.i/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "thuộc điều tiết, mang tính pháp quy",
+          "definitionEn": "Relating to rules, oversight agencies, or compliance regimes.",
+          "grammarExplanationVi": "Tính từ định ngữ trước danh từ ('framework', 'capture', 'sandbox', 'burden').",
+          "patterns": [
+            "regulatory framework/capture/oversight"
+          ],
+          "examples": [
+            {
+              "en": "**Regulatory** capture occurs when agencies favor incumbent firms.",
+              "vi": "Thao túng điều tiết xảy ra khi cơ quan ưu ái doanh nghiệp đương nhiệm."
+            },
+            {
+              "en": "A predictable **regulatory** environment attracts long-term investment.",
+              "vi": "Môi trường pháp quy có thể dự đoán thu hút đầu tư dài hạn."
+            }
+          ],
+          "collocations": [
+            "regulatory framework",
+            "regulatory agency",
+            "regulatory compliance"
+          ],
+          "mistakesVi": "Không có trạng từ phổ biến 'regulatorily' trong văn phong chuẩn.",
+          "relatedForms": [
+            "regulate (v)",
+            "regulation (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf08-1",
+          "prompt": "Public utilities are ______ to prevent monopoly pricing.",
+          "hint": "REGULATE",
+          "targetPos": "verb",
+          "answer": "regulated",
+          "accepted": [
+            "regulated"
+          ],
+          "translationVi": "Các dịch vụ công ích được điều tiết để ngăn định giá độc quyền.",
+          "explanationVi": "Dạng bị động 'are + V3/ed'."
+        },
+        {
+          "id": "q-wf08-2",
+          "prompt": "Firms must comply with updated safety ______.",
+          "hint": "REGULATE",
+          "targetPos": "noun",
+          "answer": "regulations",
+          "accepted": [
+            "regulations",
+            "regulation"
+          ],
+          "translationVi": "Doanh nghiệp phải tuân thủ các quy định an toàn cập nhật.",
+          "explanationVi": "Danh từ chỉ các quy định pháp quy."
+        },
+        {
+          "id": "q-wf08-3",
+          "prompt": "The energy ______ approved revised grid tariffs.",
+          "hint": "REGULATE",
+          "targetPos": "noun",
+          "answer": "regulator",
+          "accepted": [
+            "regulator",
+            "regulators"
+          ],
+          "translationVi": "Cơ quan điều tiết năng lượng phê duyệt biểu giá lưới điện sửa đổi.",
+          "explanationVi": "Danh từ chỉ cơ quan quản lý chuyên ngành."
+        },
+        {
+          "id": "q-wf08-4",
+          "prompt": "Streamlining ______ procedures lowers compliance costs.",
+          "hint": "REGULATE",
+          "targetPos": "adjective",
+          "answer": "regulatory",
+          "accepted": [
+            "regulatory"
+          ],
+          "translationVi": "Tinh gọn thủ tục pháp quy giúp giảm chi phí tuân thủ.",
+          "explanationVi": "Tính từ định ngữ trước 'procedures'."
+        },
+        {
+          "id": "q-wf08-5",
+          "prompt": "Prudential ______ protects depositors during market stress.",
+          "hint": "REGULATE",
+          "targetPos": "noun",
+          "answer": "regulation",
+          "accepted": [
+            "regulation"
+          ],
+          "translationVi": "Điều tiết thận trọng bảo vệ người gửi tiền khi thị trường căng thẳng.",
+          "explanationVi": "Danh từ không đếm được chỉ cơ chế điều tiết."
+        }
+      ]
+    },
+    {
+      "id": "wf-09-implement",
+      "rootWord": "Implement",
+      "cefr": "B2",
+      "overviewVi": "Họ từ trọng tâm của chu trình chính sách công: triển khai, thực thi chương trình và văn bản hướng dẫn thi hành.",
+      "comparisonNoteVi": "'Implement' là động từ; 'implementation' là danh từ chỉ quá trình tổ chức thực hiện; 'implementing' thường đứng trước danh từ như 'decree', 'agency', 'rules'.",
+      "forms": [
+        {
+          "id": "wf-09-implement",
+          "sharedVocabId": null,
+          "word": "implement",
+          "ipaUk": "/ˈɪm.plɪ.ment/",
+          "ipaUs": "/ˈɪm.plə.ment/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "triển khai, thực hiện (chính sách/kế hoạch)",
+          "definitionEn": "To put a policy, decision, or statutory program into practical operation.",
+          "grammarExplanationVi": "Ngoại động từ (transitive), đi trực tiếp với tân ngữ như policy, reform, decree, strategy; thường dùng ở dạng bị động trong văn bản hành chính.",
+          "patterns": [
+            "implement [a policy/reform/decree]",
+            "be implemented across [ministries/provinces]"
+          ],
+          "examples": [
+            {
+              "en": "Local departments **implement** national health directives.",
+              "vi": "Các sở địa phương triển khai chỉ thị y tế quốc gia."
+            },
+            {
+              "en": "Without funding, reforms are difficult to **implement**.",
+              "vi": "Thiếu kinh phí, các cải cách khó triển khai."
+            }
+          ],
+          "collocations": [
+            "implement reforms",
+            "fully implement",
+            "implement a strategy"
+          ],
+          "mistakesVi": "Khi là danh từ ('implements' = công cụ), trọng âm cũng ở âm tiết 1 nhưng nghĩa khác.",
+          "relatedForms": [
+            "implementation (n)",
+            "implementer (n)",
+            "implementing (adj)"
+          ]
+        },
+        {
+          "id": "wf-09-implementation",
+          "sharedVocabId": null,
+          "word": "implementation",
+          "ipaUk": "/ˌɪm.plɪ.menˈteɪ.ʃən/",
+          "ipaUs": "/ˌɪm.plə.menˈteɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự triển khai, tổ chức thực hiện",
+          "definitionEn": "The execution phase of turning enacted policy into administrative action.",
+          "grammarExplanationVi": "Danh từ không đếm được; thường đứng sau danh từ/tính từ chỉ lĩnh vực ('policy implementation') hoặc làm thành phần đầu trong 'implementation gap/capacity'.",
+          "patterns": [
+            "policy implementation",
+            "implementation gap",
+            "effective implementation"
+          ],
+          "examples": [
+            {
+              "en": "Scholars analyze the **implementation** gap between law and practice.",
+              "vi": "Các học giả phân tích khoảng cách thực thi giữa luật và thực tiễn."
+            },
+            {
+              "en": "Phased **implementation** allowed agencies to train staff.",
+              "vi": "Triển khai theo giai đoạn cho phép cơ quan đào tạo nhân sự."
+            }
+          ],
+          "collocations": [
+            "effective implementation",
+            "implementation phase",
+            "implementation capacity"
+          ],
+          "mistakesVi": "Cụm rất chuẩn trong hành chính công: 'policy implementation'.",
+          "relatedForms": [
+            "implement (v)",
+            "implementing (adj)"
+          ]
+        },
+        {
+          "id": "wf-09-implementing",
+          "sharedVocabId": null,
+          "word": "implementing",
+          "ipaUk": "/ˈɪm.plɪ.men.tɪŋ/",
+          "ipaUs": "/ˈɪm.plə.men.tɪŋ/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "hướng dẫn thi hành, trực tiếp triển khai",
+          "definitionEn": "Serving to execute or operationalize primary legislation or programs.",
+          "grammarExplanationVi": "Phân từ hiện tại dùng như tính từ định ngữ (đứng trước danh từ như 'decree', 'regulations', 'agency', 'partner').",
+          "patterns": [
+            "implementing decree/regulations/agency",
+            "implementing guidelines"
+          ],
+          "examples": [
+            {
+              "en": "The ministry issued **implementing** decrees within sixty days.",
+              "vi": "Bộ đã ban hành các nghị định hướng dẫn thi hành trong vòng sáu mươi ngày."
+            },
+            {
+              "en": "Each **implementing** agency reports quarterly milestones.",
+              "vi": "Mỗi cơ quan trực tiếp triển khai báo cáo mốc tiến độ hằng quý."
+            }
+          ],
+          "collocations": [
+            "implementing decree",
+            "implementing partner",
+            "implementing rules"
+          ],
+          "mistakesVi": "Rất hữu ích khi dịch 'văn bản hướng dẫn thi hành'.",
+          "relatedForms": [
+            "implement (v)",
+            "implementation (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf09-1",
+          "prompt": "Provincial authorities must ______ the revised zoning code.",
+          "hint": "IMPLEMENT",
+          "targetPos": "verb",
+          "answer": "implement",
+          "accepted": [
+            "implement"
+          ],
+          "translationVi": "Chính quyền tỉnh phải triển khai bộ quy tắc quy hoạch sửa đổi.",
+          "explanationVi": "Sau 'must' dùng động từ nguyên mẫu."
+        },
+        {
+          "id": "q-wf09-2",
+          "prompt": "Weak administrative capacity slows policy ______.",
+          "hint": "IMPLEMENT",
+          "targetPos": "noun",
+          "answer": "implementation",
+          "accepted": [
+            "implementation"
+          ],
+          "translationVi": "Năng lực hành chính yếu làm chậm việc triển khai chính sách.",
+          "explanationVi": "Danh từ làm tân ngữ sau 'policy'."
+        },
+        {
+          "id": "q-wf09-3",
+          "prompt": "Parliament reviewed the ______ guidelines for the tax statute.",
+          "hint": "IMPLEMENT",
+          "targetPos": "adjective",
+          "answer": "implementing",
+          "accepted": [
+            "implementing"
+          ],
+          "translationVi": "Nghị viện rà soát hướng dẫn thi hành đạo luật thuế.",
+          "explanationVi": "Tính từ định ngữ trước 'guidelines'."
+        },
+        {
+          "id": "q-wf09-4",
+          "prompt": "The ______ gap remains a central puzzle in public policy.",
+          "hint": "IMPLEMENT",
+          "targetPos": "noun",
+          "answer": "implementation",
+          "accepted": [
+            "implementation"
+          ],
+          "translationVi": "Khoảng cách thực thi vẫn là câu hỏi trung tâm của chính sách công.",
+          "explanationVi": "Danh từ bổ nghĩa trong cụm 'implementation gap'."
+        },
+        {
+          "id": "q-wf09-5",
+          "prompt": "Digital tools helped agencies ______ subsidies faster.",
+          "hint": "IMPLEMENT",
+          "targetPos": "verb",
+          "answer": "implement",
+          "accepted": [
+            "implement"
+          ],
+          "translationVi": "Công cụ số giúp các cơ quan triển khai trợ cấp nhanh hơn.",
+          "explanationVi": "Cấu trúc 'help + O + V (nguyên mẫu)'."
+        }
+      ]
+    },
+    {
+      "id": "wf-10-reform",
+      "rootWord": "Reform",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về cải cách thể chế, nhà cải cách và tư duy cải cách trong hệ thống chính trị.",
+      "comparisonNoteVi": "'Reform' vừa là danh từ vừa là động từ; 'reformer' chỉ người thúc đẩy cải cách; 'reformist' mang sắc thái định hướng cải cách.",
+      "forms": [
+        {
+          "id": "wf-10-reform-n",
+          "sharedVocabId": null,
+          "word": "reform",
+          "ipaUk": "/rɪˈfɔːm/",
+          "ipaUs": "/rɪˈfɔːrm/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "cuộc cải cách, sự đổi mới thể chế",
+          "definitionEn": "Planned structural improvement of laws, administration, or public institutions.",
+          "grammarExplanationVi": "Đếm được ('reforms' = các đợt/biện pháp cải cách) và không đếm được (tiến trình cải cách nói chung).",
+          "patterns": [
+            "institutional/civil service/fiscal reform",
+            "push through reforms"
+          ],
+          "examples": [
+            {
+              "en": "Civil service **reform** linked pay grades to performance.",
+              "vi": "Cải cách công vụ gắn ngạch lương với hiệu quả công việc."
+            },
+            {
+              "en": "Incremental **reforms** faced less bureaucratic resistance.",
+              "vi": "Các cải cách tiệm tiến gặp ít kháng cự hành chính hơn."
+            }
+          ],
+          "collocations": [
+            "structural reform",
+            "push through reforms",
+            "reform agenda"
+          ],
+          "mistakesVi": "Tránh nhầm với 're-form' (tái lập hình dạng).",
+          "relatedForms": [
+            "reform (v)",
+            "reformer (n)",
+            "reformist (adj/n)"
+          ]
+        },
+        {
+          "id": "wf-10-reform-v",
+          "sharedVocabId": null,
+          "word": "reform",
+          "ipaUk": "/rɪˈfɔːm/",
+          "ipaUs": "/rɪˈfɔːrm/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "cải cách, sửa đổi theo hướng tiến bộ",
+          "definitionEn": "To improve an institution, law, or practice by removing flaws.",
+          "grammarExplanationVi": "Ngoại động từ và nội động từ; thường đứng sau 'pledge to', 'seek to', 'effort to'.",
+          "patterns": [
+            "reform [the judiciary/tax code/procurement]",
+            "pledge to reform"
+          ],
+          "examples": [
+            {
+              "en": "The coalition pledged to **reform** campaign finance rules.",
+              "vi": "Liên minh cam kết cải cách quy định tài chính tranh cử."
+            },
+            {
+              "en": "State enterprises had to **reform** before listing.",
+              "vi": "Doanh nghiệp nhà nước phải cải cách trước khi niêm yết."
+            }
+          ],
+          "collocations": [
+            "reform institutions",
+            "effort to reform",
+            "deeply reform"
+          ],
+          "mistakesVi": "Không dùng giới từ thừa ('reform of' chỉ dùng sau danh từ, không dùng sau động từ).",
+          "relatedForms": [
+            "reform (n)",
+            "reformer (n)"
+          ]
+        },
+        {
+          "id": "wf-10-reformer",
+          "sharedVocabId": null,
+          "word": "reformer",
+          "ipaUk": "/rɪˈfɔː.mər/",
+          "ipaUs": "/rɪˈfɔːr.mɚ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "nhà cải cách",
+          "definitionEn": "An official, scholar, or political actor advocating institutional improvement.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'reformers'). Thường đứng làm chủ ngữ hoặc tân ngữ chỉ tác nhân cải cách.",
+          "patterns": [
+            "policy/administrative reformers",
+            "technocratic reformers"
+          ],
+          "examples": [
+            {
+              "en": "**Reformers** built cross-ministry coalitions to pass the bill.",
+              "vi": "Các nhà cải cách xây dựng liên minh liên bộ để thông qua dự luật."
+            },
+            {
+              "en": "Technocratic **reformers** prioritized budget transparency.",
+              "vi": "Các nhà cải cách kỹ trị ưu tiên minh bạch ngân sách."
+            }
+          ],
+          "collocations": [
+            "bold reformers",
+            "pro-market reformers",
+            "institutional reformers"
+          ],
+          "mistakesVi": "Phân biệt 'reformer' (cải cách trong khung thể chế) với 'revolutionary' (cách mạng lật đổ).",
+          "relatedForms": [
+            "reform (n/v)",
+            "reformist (adj)"
+          ]
+        },
+        {
+          "id": "wf-10-reformist",
+          "sharedVocabId": null,
+          "word": "reformist",
+          "ipaUk": "/rɪˈfɔː.mɪst/",
+          "ipaUs": "/rɪˈfɔːr.mɪst/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "mang xu hướng cải cách",
+          "definitionEn": "Advocating gradual change within existing constitutional or institutional structures.",
+          "grammarExplanationVi": "Tính từ định ngữ (đứng trước 'agenda', 'coalition', 'wing', 'platform'); cũng dùng làm danh từ đếm được.",
+          "patterns": [
+            "reformist agenda/coalition/wing",
+            "reformist leadership"
+          ],
+          "examples": [
+            {
+              "en": "A **reformist** cabinet prioritized administrative simplification.",
+              "vi": "Một nội các theo xu hướng cải cách ưu tiên đơn giản hóa hành chính."
+            },
+            {
+              "en": "The party's **reformist** wing favored fiscal decentralization.",
+              "vi": "Cánh cải cách của đảng ủng hộ phân cấp tài khóa."
+            }
+          ],
+          "collocations": [
+            "reformist platform",
+            "reformist leadership",
+            "reformist faction"
+          ],
+          "mistakesVi": "Có thể mang sắc thái trung tính hoặc tranh luận tùy ngữ cảnh.",
+          "relatedForms": [
+            "reform (n/v)",
+            "reformer (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf10-1",
+          "prompt": "Administrative ______ reduced licensing turnaround times.",
+          "hint": "REFORM",
+          "targetPos": "noun",
+          "answer": "reform",
+          "accepted": [
+            "reform",
+            "reforms"
+          ],
+          "translationVi": "Cải cách hành chính đã rút ngắn thời gian cấp phép.",
+          "explanationVi": "Danh từ làm chủ ngữ sau tính từ 'Administrative'."
+        },
+        {
+          "id": "q-wf10-2",
+          "prompt": "Lawmakers debated how to ______ pension obligations.",
+          "hint": "REFORM",
+          "targetPos": "verb",
+          "answer": "reform",
+          "accepted": [
+            "reform"
+          ],
+          "translationVi": "Các nhà lập pháp tranh luận cách cải cách nghĩa vụ lương hưu.",
+          "explanationVi": "Sau 'to' dùng động từ nguyên mẫu."
+        },
+        {
+          "id": "q-wf10-3",
+          "prompt": "Institutional ______ urged stronger audit independence.",
+          "hint": "REFORM",
+          "targetPos": "noun",
+          "answer": "reformers",
+          "accepted": [
+            "reformers"
+          ],
+          "translationVi": "Các nhà cải cách thể chế thúc giục tăng tính độc lập kiểm toán.",
+          "explanationVi": "Danh từ đếm được số nhiều chỉ chủ thể hành động."
+        },
+        {
+          "id": "q-wf10-4",
+          "prompt": "The ______ coalition won broad urban support.",
+          "hint": "REFORM",
+          "targetPos": "adjective",
+          "answer": "reformist",
+          "accepted": [
+            "reformist"
+          ],
+          "translationVi": "Liên minh cải cách giành được sự ủng hộ rộng rãi ở đô thị.",
+          "explanationVi": "Tính từ định ngữ trước 'coalition'."
+        },
+        {
+          "id": "q-wf10-5",
+          "prompt": "Sequencing ______ carefully prevents administrative bottlenecks.",
+          "hint": "REFORM",
+          "targetPos": "noun",
+          "answer": "reforms",
+          "accepted": [
+            "reforms",
+            "reform"
+          ],
+          "translationVi": "Sắp xếp trình tự cải cách cẩn thận giúp tránh nghẽn mạch hành chính.",
+          "explanationVi": "Danh từ làm tân ngữ cho 'Sequencing'."
+        }
+      ]
+    },
+    {
+      "id": "wf-11-stable",
+      "rootWord": "Stable",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về tính ổn định thể chế, làm ổn định và tính bền vững của trật tự chính trị.",
+      "comparisonNoteVi": "'Stabilize' là ngoại/nội động từ; 'stability' là danh từ (liên kết `u01-v13-stability`); tiền tố phủ định là 'instability' / 'unstable'.",
+      "forms": [
+        {
+          "id": "u01-v13-stability",
+          "sharedVocabId": "u01-v13-stability",
+          "word": "stability",
+          "ipaUk": "/stəˈbɪl.ə.ti/",
+          "ipaUs": "/stəˈbɪl.ə.ti/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự ổn định",
+          "definitionEn": "Durability of institutional order and predictable governance.",
+          "grammarExplanationVi": "Danh từ không đếm được; trái nghĩa: 'instability'.",
+          "patterns": [
+            "political/institutional/macroeconomic stability",
+            "anchor/preserve stability"
+          ],
+          "examples": [
+            {
+              "en": "Political **stability** underpins long-term infrastructure planning.",
+              "vi": "Ổn định chính trị làm nền tảng cho quy hoạch hạ tầng dài hạn."
+            },
+            {
+              "en": "Fiscal rules reinforce macroeconomic **stability**.",
+              "vi": "Quy tắc tài khóa củng cố ổn định kinh tế vĩ mô."
+            }
+          ],
+          "collocations": [
+            "maintain stability",
+            "political stability",
+            "threaten stability"
+          ],
+          "mistakesVi": "Danh từ trái nghĩa là 'instability', không phải 'unstability'.",
+          "relatedForms": [
+            "stable (adj)",
+            "stabilize (v)",
+            "instability (n)"
+          ]
+        },
+        {
+          "id": "wf-11-stabilize",
+          "sharedVocabId": null,
+          "word": "stabilize",
+          "ipaUk": "/ˈsteɪ.bə.laɪz/",
+          "ipaUs": "/ˈsteɪ.bə.laɪz/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "làm ổn định, đi vào ổn định",
+          "definitionEn": "To make or become steady, resilient, and less prone to disruption.",
+          "grammarExplanationVi": "Ngoại động từ và nội động từ; trái nghĩa: 'destabilize'.",
+          "patterns": [
+            "stabilize [institutions/currency/coalition]",
+            "help stabilize"
+          ],
+          "examples": [
+            {
+              "en": "Power-sharing agreements helped **stabilize** the post-election cabinet.",
+              "vi": "Thỏa thuận chia sẻ quyền lực giúp ổn định nội các sau bầu cử."
+            },
+            {
+              "en": "Markets **stabilized** once the budget passed.",
+              "vi": "Thị trường ổn định lại khi ngân sách được thông qua."
+            }
+          ],
+          "collocations": [
+            "stabilize governance",
+            "stabilization package",
+            "destabilize (v)"
+          ],
+          "mistakesVi": "Anh-Anh dùng 'stabilise'.",
+          "relatedForms": [
+            "stabilization (n)",
+            "stable (adj)",
+            "destabilize (v)"
+          ]
+        },
+        {
+          "id": "wf-11-stable",
+          "sharedVocabId": null,
+          "word": "stable",
+          "ipaUk": "/ˈsteɪ.bəl/",
+          "ipaUs": "/ˈsteɪ.bəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "ổn định, vững vàng",
+          "definitionEn": "Firmly established and unlikely to suffer sudden breakdown.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ; trái nghĩa: 'unstable'.",
+          "patterns": [
+            "stable coalition/institutions/majority",
+            "remain stable"
+          ],
+          "examples": [
+            {
+              "en": "A **stable** legislative majority enables multi-year budgeting.",
+              "vi": "Đa số lập pháp ổn định cho phép lập ngân sách nhiều năm."
+            },
+            {
+              "en": "Regulatory expectations remained **stable** across terms.",
+              "vi": "Kỳ vọng pháp quy duy trì ổn định qua các nhiệm kỳ."
+            }
+          ],
+          "collocations": [
+            "stable democracy",
+            "politically stable",
+            "stable environment"
+          ],
+          "mistakesVi": "Dạng so sánh hơn: 'more stable' hoặc 'stabler'.",
+          "relatedForms": [
+            "stably (adv)",
+            "stability (n)",
+            "unstable (adj)"
+          ]
+        },
+        {
+          "id": "wf-11-stably",
+          "sharedVocabId": null,
+          "word": "stably",
+          "ipaUk": "/ˈsteɪ.bli/",
+          "ipaUs": "/ˈsteɪ.bli/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "một cách ổn định",
+          "definitionEn": "In a steady, enduring, and non-volatile manner.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ ('govern/grow/operate stably'), thường đặt sau động từ hoặc trợ động từ.",
+          "patterns": [
+            "govern/function stably",
+            "operate more stably"
+          ],
+          "examples": [
+            {
+              "en": "Institutions function more **stably** when succession rules are clear.",
+              "vi": "Các thiết chế vận hành ổn định hơn khi quy tắc kế nhiệm rõ ràng."
+            },
+            {
+              "en": "The coalition governed **stably** for four years.",
+              "vi": "Liên minh điều hành ổn định suốt bốn năm."
+            }
+          ],
+          "collocations": [
+            "operate stably",
+            "govern stably",
+            "develop stably"
+          ],
+          "mistakesVi": "Chú ý chính tả 'stably' (bỏ 'e').",
+          "relatedForms": [
+            "stable (adj)",
+            "stability (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf11-1",
+          "prompt": "Political ______ is essential for sustainable development.",
+          "hint": "STABLE",
+          "targetPos": "noun",
+          "answer": "stability",
+          "accepted": [
+            "stability"
+          ],
+          "translationVi": "Ổn định chính trị rất thiết yếu cho phát triển bền vững.",
+          "explanationVi": "Cần danh từ sau tính từ 'Political' làm chủ ngữ của câu."
+        },
+        {
+          "id": "q-wf11-2",
+          "prompt": "Emergency liquidity helped ______ municipal finances.",
+          "hint": "STABLE",
+          "targetPos": "verb",
+          "answer": "stabilize",
+          "accepted": [
+            "stabilize",
+            "stabilise"
+          ],
+          "translationVi": "Thanh khoản khẩn cấp giúp ổn định tài chính đô thị.",
+          "explanationVi": "Cấu trúc 'help + V (nguyên mẫu)'."
+        },
+        {
+          "id": "q-wf11-3",
+          "prompt": "Investors prefer jurisdictions with ______ legal frameworks.",
+          "hint": "STABLE",
+          "targetPos": "adjective",
+          "answer": "stable",
+          "accepted": [
+            "stable"
+          ],
+          "translationVi": "Nhà đầu tư ưa chuộng các khu vực pháp lý có khung luật ổn định.",
+          "explanationVi": "Tính từ định ngữ trước 'legal frameworks'."
+        },
+        {
+          "id": "q-wf11-4",
+          "prompt": "The coalition governed ______ despite a narrow majority.",
+          "hint": "STABLE",
+          "targetPos": "adverb",
+          "answer": "stably",
+          "accepted": [
+            "stably"
+          ],
+          "translationVi": "Liên minh điều hành ổn định dù đa số sít sao.",
+          "explanationVi": "Trạng từ bổ nghĩa cho động từ 'governed'."
+        },
+        {
+          "id": "q-wf11-5",
+          "prompt": "Frequent cabinet collapses signal chronic political ______.",
+          "hint": "STABLE",
+          "targetPos": "noun",
+          "answer": "instability",
+          "accepted": [
+            "instability"
+          ],
+          "translationVi": "Sụp đổ nội các liên tục báo hiệu bất ổn chính trị kéo dài.",
+          "explanationVi": "Danh từ chỉ trạng thái ổn định/bất ổn ('instability' sát nghĩa nhất với 'collapses')."
+        }
+      ]
+    },
+    {
+      "id": "wf-12-participate",
+      "rootWord": "Participate",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về sự tham gia chính trị, người tham gia và cơ chế có sự tham gia của công dân.",
+      "comparisonNoteVi": "'Participate' là nội động từ đi với 'in'; 'participatory' là tính từ quan trọng trong quản trị hiện đại; 'participation' liên kết `u01-v12-participation`.",
+      "forms": [
+        {
+          "id": "u01-v12-participation",
+          "sharedVocabId": "u01-v12-participation",
+          "word": "participation",
+          "ipaUk": "/pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+          "ipaUs": "/pɑːrˌtɪs.əˈpeɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự tham gia",
+          "definitionEn": "Active engagement of citizens or stakeholders in public decision-making.",
+          "grammarExplanationVi": "Danh từ không đếm được, đi với giới từ 'in'.",
+          "patterns": [
+            "civic/political participation in [process]",
+            "barriers to participation"
+          ],
+          "examples": [
+            {
+              "en": "Digital consultations widened youth **participation** in urban planning.",
+              "vi": "Tham vấn số mở rộng sự tham gia của thanh niên vào quy hoạch đô thị."
+            },
+            {
+              "en": "Legal barriers can depress voter **participation**.",
+              "vi": "Rào cản pháp lý có thể làm giảm tỷ lệ cử tri tham gia."
+            }
+          ],
+          "collocations": [
+            "citizen participation",
+            "broaden participation",
+            "political participation"
+          ],
+          "mistakesVi": "Dùng giới từ 'in', không dùng 'to'.",
+          "relatedForms": [
+            "participate (v)",
+            "participant (n)",
+            "participatory (adj)"
+          ]
+        },
+        {
+          "id": "wf-12-participant",
+          "sharedVocabId": null,
+          "word": "participant",
+          "ipaUk": "/pɑːˈtɪs.ɪ.pənt/",
+          "ipaUs": "/pɑːrˈtɪs.ə.pənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "người tham gia, chủ thể tham gia",
+          "definitionEn": "An individual or group taking part in a consultation, assembly, or study.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'participants').",
+          "patterns": [
+            "forum/survey participants",
+            "active participants"
+          ],
+          "examples": [
+            {
+              "en": "Town-hall **participants** debated local transit priorities.",
+              "vi": "Những người tham gia đối thoại cộng đồng tranh luận ưu tiên giao thông địa phương."
+            },
+            {
+              "en": "Researchers sampled 400 **participants** across six communes.",
+              "vi": "Nhóm nghiên cứu chọn mẫu 400 người tham gia tại sáu xã."
+            }
+          ],
+          "collocations": [
+            "active participants",
+            "eligible participants",
+            "consultation participants"
+          ],
+          "mistakesVi": "Không nhầm với 'participation' (quá trình/hành động).",
+          "relatedForms": [
+            "participate (v)",
+            "participation (n)"
+          ]
+        },
+        {
+          "id": "wf-12-participate",
+          "sharedVocabId": null,
+          "word": "participate",
+          "ipaUk": "/pɑːˈtɪs.ɪ.peɪt/",
+          "ipaUs": "/pɑːrˈtɪs.ə.peɪt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "tham gia",
+          "definitionEn": "To take part actively in elections, hearings, or policy deliberations.",
+          "grammarExplanationVi": "Nội động từ (intransitive), luôn đi kèm 'in + danh từ/V-ing'.",
+          "patterns": [
+            "participate in [elections/hearings/deliberations]"
+          ],
+          "examples": [
+            {
+              "en": "Stakeholders may **participate** in public hearings prior to votes.",
+              "vi": "Các bên liên quan có thể tham gia điều trần công khai trước khi biểu quyết."
+            },
+            {
+              "en": "Rural residents increasingly **participate** via mobile feedback apps.",
+              "vi": "Cư dân nông thôn ngày càng tham gia qua ứng dụng phản ánh di động."
+            }
+          ],
+          "collocations": [
+            "participate actively",
+            "participate in governance",
+            "participate in consultations"
+          ],
+          "mistakesVi": "Không dùng trực tiếp tân ngữ sau 'participate' (phải có 'in').",
+          "relatedForms": [
+            "participation (n)",
+            "participatory (adj)"
+          ]
+        },
+        {
+          "id": "wf-12-participatory",
+          "sharedVocabId": null,
+          "word": "participatory",
+          "ipaUk": "/pɑːˌtɪs.ɪˈpeɪ.tər.i/",
+          "ipaUs": "/pɑːrˌtɪs.əˈpə.tɔːr.i/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "có sự tham gia, mang tính đồng tham gia",
+          "definitionEn": "Involving direct citizen input into governance or budgeting.",
+          "grammarExplanationVi": "Tính từ định ngữ ('participatory budgeting/governance/democracy').",
+          "patterns": [
+            "participatory budgeting/governance",
+            "participatory model"
+          ],
+          "examples": [
+            {
+              "en": "**Participatory** budgeting lets residents vote on neighborhood projects.",
+              "vi": "Ngân sách có sự tham gia cho phép cư dân bỏ phiếu cho dự án khu dân cư."
+            },
+            {
+              "en": "The council adopted a more **participatory** drafting model.",
+              "vi": "Hội đồng áp dụng mô hình soạn thảo có tính tham gia cao hơn."
+            }
+          ],
+          "collocations": [
+            "participatory budgeting",
+            "participatory democracy",
+            "participatory governance"
+          ],
+          "mistakesVi": "Chuyên dùng trong quản trị công và phát triển cộng đồng.",
+          "relatedForms": [
+            "participate (v)",
+            "participation (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf12-1",
+          "prompt": "Civic ______ strengthens responsiveness in local councils.",
+          "hint": "PARTICIPATE",
+          "targetPos": "noun",
+          "answer": "participation",
+          "accepted": [
+            "participation"
+          ],
+          "translationVi": "Sự tham gia công dân củng cố khả năng phản hồi ở hội đồng địa phương.",
+          "explanationVi": "Danh từ làm chủ ngữ sau tính từ 'Civic'."
+        },
+        {
+          "id": "q-wf12-2",
+          "prompt": "Citizens have a constitutional right to ______ in elections.",
+          "hint": "PARTICIPATE",
+          "targetPos": "verb",
+          "answer": "participate",
+          "accepted": [
+            "participate"
+          ],
+          "translationVi": "Công dân có quyền hiến định tham gia bầu cử.",
+          "explanationVi": "Sau 'to' dùng động từ nguyên mẫu."
+        },
+        {
+          "id": "q-wf12-3",
+          "prompt": "______ budgeting has been piloted in several municipalities.",
+          "hint": "PARTICIPATE",
+          "targetPos": "adjective",
+          "answer": "participatory",
+          "accepted": [
+            "participatory"
+          ],
+          "translationVi": "Ngân sách có sự tham gia đã được thí điểm ở nhiều đô thị.",
+          "explanationVi": "Tính từ định ngữ trước 'budgeting'."
+        },
+        {
+          "id": "q-wf12-4",
+          "prompt": "Workshop ______ proposed clearer environmental indicators.",
+          "hint": "PARTICIPATE",
+          "targetPos": "noun",
+          "answer": "participants",
+          "accepted": [
+            "participants"
+          ],
+          "translationVi": "Những người tham gia hội thảo đề xuất chỉ số môi trường rõ hơn.",
+          "explanationVi": "Danh từ số nhiều chỉ người tham dự."
+        },
+        {
+          "id": "q-wf12-5",
+          "prompt": "Digital portals lowered barriers to public ______.",
+          "hint": "PARTICIPATE",
+          "targetPos": "noun",
+          "answer": "participation",
+          "accepted": [
+            "participation"
+          ],
+          "translationVi": "Cổng số hạ thấp rào cản đối với sự tham gia của công chúng.",
+          "explanationVi": "Danh từ sau tính từ 'public'."
+        }
+      ]
+    },
+    {
+      "id": "wf-13-institution",
+      "rootWord": "Institution",
+      "cefr": "B2",
+      "overviewVi": "Họ từ nền tảng của chủ nghĩa thể chế mới: thiết chế, thể chế hóa và năng lực thể chế.",
+      "comparisonNoteVi": "'Institution' là thiết chế/quy tắc; 'institutionalize' là động từ thể chế hóa (liên kết `u01-v21-institutionalize`); 'institutional' là tính từ; 'institutionally' là trạng từ.",
+      "forms": [
+        {
+          "id": "wf-13-institution",
+          "sharedVocabId": null,
+          "word": "institution",
+          "ipaUk": "/ˌɪn.stɪˈtʃuː.ʃən/",
+          "ipaUs": "/ˌɪn.stəˈtuː.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "thiết chế, định chế, cơ quan",
+          "definitionEn": "An established organization, legal body, or durable set of rules structuring political behavior.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'institutions'). Thường làm chủ ngữ hoặc tân ngữ sau tính từ chỉ lĩnh vực ('political/democratic/state institutions').",
+          "patterns": [
+            "political/democratic/financial institutions",
+            "trust in institutions",
+            "build strong institutions"
+          ],
+          "examples": [
+            {
+              "en": "Strong **institutions** constrain arbitrary exercise of power.",
+              "vi": "Các thiết chế vững mạnh kiềm chế việc thực thi quyền lực tùy tiện."
+            },
+            {
+              "en": "Bretton Woods **institutions** shape multilateral finance.",
+              "vi": "Các thiết chế Bretton Woods định hình tài chính đa phương."
+            }
+          ],
+          "collocations": [
+            "state institutions",
+            "institutional design",
+            "trust in institutions"
+          ],
+          "mistakesVi": "Trong khoa học chính trị, 'institution' bao gồm cả hệ thống quy tắc/chuẩn mực bền vững chứ không chỉ trụ sở cơ quan.",
+          "relatedForms": [
+            "institutional (adj)",
+            "institutionalize (v)",
+            "institutionally (adv)",
+            "institutionalization (n)"
+          ]
+        },
+        {
+          "id": "u01-v21-institutionalize",
+          "sharedVocabId": "u01-v21-institutionalize",
+          "word": "institutionalize",
+          "ipaUk": "/ˌɪn.stɪ.tʃuː.ʃən.əl.aɪz/",
+          "ipaUs": "/ˌɪn.stɪ.tuː.ʃən.əl.aɪz/",
+          "pos": "verb",
+          "cefr": "C1",
+          "meaningVi": "thể chế hóa",
+          "definitionEn": "To embed practices, norms, or consultative mechanisms into formal, enduring structures.",
+          "grammarExplanationVi": "Ngoại động từ (transitive); thường dùng ở dạng bị động ('be/become institutionalized') trong nghiên cứu hành chính công.",
+          "patterns": [
+            "institutionalize [dialogue/oversight/norms]",
+            "become institutionalized"
+          ],
+          "examples": [
+            {
+              "en": "The charter sought to **institutionalize** annual audit hearings.",
+              "vi": "Hiến chương tìm cách thể chế hóa các phiên điều trần kiểm toán hằng năm."
+            },
+            {
+              "en": "Merit recruitment became **institutionalized** across ministries.",
+              "vi": "Tuyển dụng theo năng lực đã được thể chế hóa ở các bộ."
+            }
+          ],
+          "collocations": [
+            "institutionalize reform",
+            "institutionalized norms",
+            "institutionalize oversight"
+          ],
+          "mistakesVi": "Anh-Anh thường viết 'institutionalise'; danh từ tương ứng là 'institutionalization'.",
+          "relatedForms": [
+            "institutionalization (n)",
+            "institutional (adj)",
+            "institution (n)"
+          ]
+        },
+        {
+          "id": "wf-13-institutional",
+          "sharedVocabId": null,
+          "word": "institutional",
+          "ipaUk": "/ˌɪn.stɪˈtʃuː.ʃən.əl/",
+          "ipaUs": "/ˌɪn.stəˈtuː.ʃən.əl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "thuộc thiết chế, mang tính thể chế",
+          "definitionEn": "Relating to formal organizations, governance rules, or systemic capacity.",
+          "grammarExplanationVi": "Tính từ định ngữ đứng trước danh từ ('institutional capacity/reform/autonomy/trust').",
+          "patterns": [
+            "institutional capacity/framework/reform",
+            "institutional autonomy"
+          ],
+          "examples": [
+            {
+              "en": "**Institutional** capacity determines whether laws are enforced.",
+              "vi": "Năng lực thể chế quyết định liệu luật có được thực thi hay không."
+            },
+            {
+              "en": "The paper maps **institutional** bottlenecks in procurement.",
+              "vi": "Bài viết lập bản đồ các điểm nghẽn thể chế trong mua sắm công."
+            }
+          ],
+          "collocations": [
+            "institutional capacity",
+            "institutional autonomy",
+            "institutional memory"
+          ],
+          "mistakesVi": "Cụm từ khóa C1 rất phổ biến: 'institutional capacity' (năng lực thể chế).",
+          "relatedForms": [
+            "institutionally (adv)",
+            "institution (n)",
+            "institutionalize (v)"
+          ]
+        },
+        {
+          "id": "wf-13-institutionally",
+          "sharedVocabId": null,
+          "word": "institutionally",
+          "ipaUk": "/ˌɪn.stɪˈtʃuː.ʃən.əl.i/",
+          "ipaUs": "/ˌɪn.stəˈtuː.ʃən.əl.i/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "về mặt thể chế",
+          "definitionEn": "With respect to organizational rules, structures, or formal mandate.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho tính từ hoặc phân từ ('institutionally independent/embedded/insulated').",
+          "patterns": [
+            "institutionally independent/grounded",
+            "institutionally insulated from [pressure]"
+          ],
+          "examples": [
+            {
+              "en": "The ombudsman is **institutionally** independent from the cabinet.",
+              "vi": "Thanh tra quốc hội độc lập về mặt thể chế với nội các."
+            },
+            {
+              "en": "Review panels are **institutionally** insulated from partisan pressure.",
+              "vi": "Hội đồng rà soát được cách ly về thể chế khỏi sức ép đảng phái."
+            }
+          ],
+          "collocations": [
+            "institutionally independent",
+            "institutionally embedded",
+            "institutionally autonomous"
+          ],
+          "mistakesVi": "Đặt trước tính từ hoặc phân từ được bổ nghĩa.",
+          "relatedForms": [
+            "institutional (adj)",
+            "institution (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf13-1",
+          "prompt": "Independent ______ protect constitutional checks and balances.",
+          "hint": "INSTITUTION",
+          "targetPos": "noun",
+          "answer": "institutions",
+          "accepted": [
+            "institutions"
+          ],
+          "translationVi": "Các thiết chế độc lập bảo vệ cơ chế kiểm soát và đối trọng hiến định.",
+          "explanationVi": "Danh từ đếm được số nhiều làm chủ ngữ phù hợp với động từ nguyên mẫu 'protect'."
+        },
+        {
+          "id": "q-wf13-2",
+          "prompt": "New guidelines aim to ______ citizen feedback channels.",
+          "hint": "INSTITUTION",
+          "targetPos": "verb",
+          "answer": "institutionalize",
+          "accepted": [
+            "institutionalize",
+            "institutionalise"
+          ],
+          "translationVi": "Hướng dẫn mới nhằm thể chế hóa các kênh phản hồi của người dân.",
+          "explanationVi": "Sau 'aim to' cần động từ nguyên mẫu ('institutionalize')."
+        },
+        {
+          "id": "q-wf13-3",
+          "prompt": "Weak ______ capacity hampers local service delivery.",
+          "hint": "INSTITUTION",
+          "targetPos": "adjective",
+          "answer": "institutional",
+          "accepted": [
+            "institutional"
+          ],
+          "translationVi": "Năng lực thể chế yếu cản trở cung ứng dịch vụ địa phương.",
+          "explanationVi": "Tính từ định ngữ đứng trước danh từ 'capacity'."
+        },
+        {
+          "id": "q-wf13-4",
+          "prompt": "Audit offices must remain ______ autonomous.",
+          "hint": "INSTITUTION",
+          "targetPos": "adverb",
+          "answer": "institutionally",
+          "accepted": [
+            "institutionally"
+          ],
+          "translationVi": "Cơ quan kiểm toán phải duy trì tự chủ về mặt thể chế.",
+          "explanationVi": "Trạng từ bổ nghĩa cho tính từ 'autonomous'."
+        },
+        {
+          "id": "q-wf13-5",
+          "prompt": "Rebuilding trust in public ______ takes consistent integrity.",
+          "hint": "INSTITUTION",
+          "targetPos": "noun",
+          "answer": "institutions",
+          "accepted": [
+            "institutions"
+          ],
+          "translationVi": "Xây dựng lại niềm tin vào thiết chế công đòi hỏi liêm chính nhất quán.",
+          "explanationVi": "Danh từ số nhiều đứng sau tính từ 'public'."
+        }
+      ]
+    },
+    {
+      "id": "wf-14-authority",
+      "rootWord": "Authority",
+      "cefr": "B2",
+      "overviewVi": "Họ từ phân biệt thẩm quyền hợp pháp ('authority'), ủy quyền ('authorize'), tính chất uy tín/chính thức ('authoritative') và tập quyền độc đoán ('authoritarian').",
+      "comparisonNoteVi": "Cần phân biệt rõ 'authoritative' (đáng tin cậy, có thẩm quyền học thuật/pháp lý) với 'authoritarian' (độc đoán, chuyên chế).",
+      "forms": [
+        {
+          "id": "u01-v06-authority",
+          "sharedVocabId": "u01-v06-authority",
+          "word": "authority",
+          "ipaUk": "/ɔːˈθɒr.ə.ti/",
+          "ipaUs": "/əˈθɔːr.ə.ti/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "thẩm quyền, quyền uy, cơ quan có thẩm quyền",
+          "definitionEn": "Legitimate power to rule or enforce statutes; in the plural, official regulatory bodies.",
+          "grammarExplanationVi": "Không đếm được khi chỉ thẩm quyền/quyền uy; đếm được số nhiều ('authorities') khi chỉ các cơ quan chức năng.",
+          "patterns": [
+            "exercise/delegate authority",
+            "local/regulatory authorities",
+            "statutory authority"
+          ],
+          "examples": [
+            {
+              "en": "The statute vests licensing **authority** in a national board.",
+              "vi": "Đạo luật trao thẩm quyền cấp phép cho một hội đồng quốc gia."
+            },
+            {
+              "en": "Municipal **authorities** coordinated flood-response shelters.",
+              "vi": "Chính quyền đô thị điều phối các điểm trú ẩn ứng phó lũ."
+            }
+          ],
+          "collocations": [
+            "competent authority",
+            "statutory authority",
+            "central authorities"
+          ],
+          "mistakesVi": "Dùng dạng số nhiều 'authorities' khi nói về các cơ quan quản lý nhà nước.",
+          "relatedForms": [
+            "authorize (v)",
+            "authoritative (adj)",
+            "authoritarian (adj)",
+            "authoritatively (adv)"
+          ]
+        },
+        {
+          "id": "wf-14-authorize",
+          "sharedVocabId": null,
+          "word": "authorize",
+          "ipaUk": "/ˈɔː.θər.aɪz/",
+          "ipaUs": "/ˈɑː.θə.raɪz/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "ủy quyền, phê duyệt, cho phép hợp pháp",
+          "definitionEn": "To grant official permission or statutory power for an action or expenditure.",
+          "grammarExplanationVi": "Ngoại động từ; thường dùng ở dạng bị động 'be authorized to + V'.",
+          "patterns": [
+            "authorize [spending/an agency] to [V]",
+            "duly authorized"
+          ],
+          "examples": [
+            {
+              "en": "Parliament must **authorize** supplemental budget appropriations.",
+              "vi": "Nghị viện phải phê chuẩn các khoản phân bổ ngân sách bổ sung."
+            },
+            {
+              "en": "Inspectors are **authorized** to audit procurement files.",
+              "vi": "Thanh tra viên được trao quyền kiểm toán hồ sơ mua sắm."
+            }
+          ],
+          "collocations": [
+            "duly authorized",
+            "authorize expenditure",
+            "parliamentary authorization"
+          ],
+          "mistakesVi": "Anh-Anh dùng 'authorise'; danh từ tương ứng là 'authorization'.",
+          "relatedForms": [
+            "authorization (n)",
+            "authority (n)"
+          ]
+        },
+        {
+          "id": "wf-14-authoritative",
+          "sharedVocabId": null,
+          "word": "authoritative",
+          "ipaUk": "/ɔːˈθɒr.ɪ.tə.tɪv/",
+          "ipaUs": "/əˈθɔːr.ə.teɪ.t̬ɪv/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "có thẩm quyền chính thức, đáng tin cậy (học thuật)",
+          "definitionEn": "Commanding respect because of official legal status or rigorous scholarship.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ mang sắc thái tích cực/trung tính học thuật.",
+          "patterns": [
+            "authoritative source/interpretation/ruling",
+            "authoritative reference"
+          ],
+          "examples": [
+            {
+              "en": "The Supreme Court issues **authoritative** constitutional interpretations.",
+              "vi": "Tòa án Tối cao đưa ra giải thích hiến pháp có thẩm quyền cao nhất."
+            },
+            {
+              "en": "The handbook serves as an **authoritative** reference on public law.",
+              "vi": "Cẩm nang đóng vai trò tài liệu tham chiếu uy tín về luật công."
+            }
+          ],
+          "collocations": [
+            "authoritative guide",
+            "authoritative ruling",
+            "authoritative source"
+          ],
+          "mistakesVi": "Tuyệt đối không nhầm 'authoritative' (uy tín/có thẩm quyền) với 'authoritarian' (độc đoán).",
+          "relatedForms": [
+            "authoritatively (adv)",
+            "authority (n)"
+          ]
+        },
+        {
+          "id": "u01-v30-authoritarian",
+          "sharedVocabId": "u01-v30-authoritarian",
+          "word": "authoritarian",
+          "ipaUk": "/ɔːˌθɒr.ɪˈteə.ri.ən/",
+          "ipaUs": "/əˌθɔːr.əˈter.i.ən/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "độc đoán, tập quyền chuyên chế",
+          "definitionEn": "Favoring concentrated executive power and restricted political pluralism.",
+          "grammarExplanationVi": "Tính từ định ngữ/vị ngữ mô tả chế độ hoặc xu hướng chính trị; cũng dùng làm danh từ đếm được.",
+          "patterns": [
+            "authoritarian regime/tendencies/rule",
+            "authoritarian concentration of power"
+          ],
+          "examples": [
+            {
+              "en": "Comparative politics studies **authoritarian** institutional resilience.",
+              "vi": "Chính trị so sánh nghiên cứu sức chống chịu thiết chế của chế độ độc đoán."
+            },
+            {
+              "en": "Checks and balances prevent **authoritarian** concentration of power.",
+              "vi": "Kiểm soát và đối trọng ngăn chặn tập trung quyền lực độc đoán."
+            }
+          ],
+          "collocations": [
+            "authoritarian rule",
+            "authoritarian governance",
+            "authoritarian tendencies"
+          ],
+          "mistakesVi": "Khác hoàn toàn về nghĩa với 'authoritative'; danh từ chỉ chủ nghĩa là 'authoritarianism'.",
+          "relatedForms": [
+            "authoritarianism (n)",
+            "authority (n)"
+          ]
+        },
+        {
+          "id": "wf-14-authoritatively",
+          "sharedVocabId": null,
+          "word": "authoritatively",
+          "ipaUk": "/ɔːˈθɒr.ɪ.tə.tɪv.li/",
+          "ipaUs": "/əˈθɔːr.ə.teɪ.t̬ɪv.li/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "một cách có thẩm quyền, đầy thuyết phục",
+          "definitionEn": "With recognized legal authority or scholarly command.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho động từ ('rule/speak/resolve/clarify authoritatively').",
+          "patterns": [
+            "resolve disputes authoritatively",
+            "speak authoritatively on [topic]"
+          ],
+          "examples": [
+            {
+              "en": "Constitutional tribunals **authoritatively** settle jurisdictional disputes.",
+              "vi": "Tòa hiến pháp giải quyết có thẩm quyền các tranh chấp thẩm quyền."
+            },
+            {
+              "en": "The commission spoke **authoritatively** on fiscal risk.",
+              "vi": "Ủy ban phát biểu đầy uy tín về rủi ro tài khóa."
+            }
+          ],
+          "collocations": [
+            "settle authoritatively",
+            "write authoritatively",
+            "clarify authoritatively"
+          ],
+          "mistakesVi": "Gắn với tính từ 'authoritative', không gắn với 'authoritarian'.",
+          "relatedForms": [
+            "authoritative (adj)",
+            "authority (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf14-1",
+          "prompt": "Only parliament may ______ sovereign debt issuance.",
+          "hint": "AUTHORITY",
+          "targetPos": "verb",
+          "answer": "authorize",
+          "accepted": [
+            "authorize",
+            "authorise"
+          ],
+          "translationVi": "Chỉ nghị viện mới có thể phê chuẩn phát hành nợ công.",
+          "explanationVi": "Sau động từ khuyết thiếu 'may' cần động từ nguyên mẫu ('authorize')."
+        },
+        {
+          "id": "q-wf14-2",
+          "prompt": "Local ______ coordinated emergency relief distribution.",
+          "hint": "AUTHORITY",
+          "targetPos": "noun",
+          "answer": "authorities",
+          "accepted": [
+            "authorities",
+            "authority"
+          ],
+          "translationVi": "Chính quyền địa phương điều phối phân phát cứu trợ khẩn cấp.",
+          "explanationVi": "Danh từ số nhiều 'authorities' chỉ các cơ quan chức năng địa phương."
+        },
+        {
+          "id": "q-wf14-3",
+          "prompt": "The journal published an ______ review of fiscal federalism.",
+          "hint": "AUTHORITY",
+          "targetPos": "adjective",
+          "answer": "authoritative",
+          "accepted": [
+            "authoritative"
+          ],
+          "translationVi": "Tạp chí công bố bài tổng quan uy tín về chủ nghĩa liên bang tài khóa.",
+          "explanationVi": "Tính từ 'authoritative' mang nghĩa có uy tín học thuật cao."
+        },
+        {
+          "id": "q-wf14-4",
+          "prompt": "Separation of powers curbs ______ concentration of authority.",
+          "hint": "AUTHORITY",
+          "targetPos": "adjective",
+          "answer": "authoritarian",
+          "accepted": [
+            "authoritarian"
+          ],
+          "translationVi": "Phân quyền kiềm chế tập trung quyền lực độc đoán.",
+          "explanationVi": "Tính từ 'authoritarian' mô tả sự tập quyền chuyên chế."
+        },
+        {
+          "id": "q-wf14-5",
+          "prompt": "The court ______ clarified the scope of administrative review.",
+          "hint": "AUTHORITY",
+          "targetPos": "adverb",
+          "answer": "authoritatively",
+          "accepted": [
+            "authoritatively"
+          ],
+          "translationVi": "Tòa án làm rõ có thẩm quyền phạm vi xem xét hành chính.",
+          "explanationVi": "Trạng từ bổ nghĩa cho động từ 'clarified'."
+        }
+      ]
+    },
+    {
+      "id": "wf-15-represent",
+      "rootWord": "Represent",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về đại diện chính trị, người đại biểu và tính đại diện trong thiết chế dân cử.",
+      "comparisonNoteVi": "'Representation' là cơ chế/sự đại diện; 'representative' vừa là danh từ (đại biểu) vừa là tính từ (có tính đại diện).",
+      "forms": [
+        {
+          "id": "wf-15-represent",
+          "sharedVocabId": null,
+          "word": "represent",
+          "ipaUk": "/ˌrep.rɪˈzent/",
+          "ipaUs": "/ˌrep.rɪˈzent/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "đại diện cho, phản ánh",
+          "definitionEn": "To act or speak on behalf of a constituency, state, or interest group.",
+          "grammarExplanationVi": "Ngoại động từ (transitive), đi trực tiếp với tân ngữ ('represent constituents/interests/a state'), không dùng giới từ 'for'.",
+          "patterns": [
+            "represent [constituents/interests/a state]",
+            "be elected to represent"
+          ],
+          "examples": [
+            {
+              "en": "Lawmakers are elected to **represent** both district and national interests.",
+              "vi": "Các nhà lập pháp được bầu để đại diện cho cả lợi ích địa phương và quốc gia."
+            },
+            {
+              "en": "Ambassadors **represent** their sovereign abroad.",
+              "vi": "Đại sứ đại diện cho quốc gia mình ở nước ngoài."
+            }
+          ],
+          "collocations": [
+            "represent constituents",
+            "represent national interests",
+            "under-represented"
+          ],
+          "mistakesVi": "Không viết 'represent for someone'; dùng trực tiếp tân ngữ.",
+          "relatedForms": [
+            "representation (n)",
+            "representative (n/adj)"
+          ]
+        },
+        {
+          "id": "wf-15-representation",
+          "sharedVocabId": null,
+          "word": "representation",
+          "ipaUk": "/ˌrep.rɪ.zenˈteɪ.ʃən/",
+          "ipaUs": "/ˌrep.rɪ.zenˈteɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự đại diện, cơ chế đại diện",
+          "definitionEn": "The institutional arrangement whereby citizens' voices and social groups are reflected in legislatures.",
+          "grammarExplanationVi": "Danh từ không đếm được; cụm thuật ngữ rất phổ biến: 'proportional representation'.",
+          "patterns": [
+            "proportional/descriptive/substantive representation",
+            "equal representation"
+          ],
+          "examples": [
+            {
+              "en": "Proportional **representation** allocates seats according to vote shares.",
+              "vi": "Đại diện tỷ lệ phân bổ ghế theo tỷ lệ phiếu bầu."
+            },
+            {
+              "en": "Gender quotas increased women's **representation** in parliament.",
+              "vi": "Hạn ngạch giới làm tăng tỷ lệ đại diện của phụ nữ trong nghị viện."
+            }
+          ],
+          "collocations": [
+            "proportional representation",
+            "equal representation",
+            "under-representation"
+          ],
+          "mistakesVi": "Phân biệt với 'presentation' (bài thuyết trình).",
+          "relatedForms": [
+            "represent (v)",
+            "representative (n/adj)"
+          ]
+        },
+        {
+          "id": "wf-15-representative-n",
+          "sharedVocabId": null,
+          "word": "representative",
+          "ipaUk": "/ˌrep.rɪˈzen.tə.tɪv/",
+          "ipaUs": "/ˌrep.rɪˈzen.t̬ə.t̬ɪv/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "đại biểu, người đại diện",
+          "definitionEn": "An elected legislator or accredited delegate acting on behalf of others.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'representatives').",
+          "patterns": [
+            "elected representatives",
+            "House of Representatives",
+            "trade representative"
+          ],
+          "examples": [
+            {
+              "en": "Elected **representatives** hold regular constituency surgeries.",
+              "vi": "Các đại biểu dân cử tổ chức tiếp xúc cử tri định kỳ."
+            },
+            {
+              "en": "Trade **representatives** negotiated tariff schedules.",
+              "vi": "Đại diện thương mại đàm phán biểu thuế."
+            }
+          ],
+          "collocations": [
+            "elected representative",
+            "diplomatic representative",
+            "parliamentary representative"
+          ],
+          "mistakesVi": "Từ này vừa là danh từ vừa là tính từ.",
+          "relatedForms": [
+            "represent (v)",
+            "representation (n)"
+          ]
+        },
+        {
+          "id": "wf-15-representative-adj",
+          "sharedVocabId": null,
+          "word": "representative",
+          "ipaUk": "/ˌrep.rɪˈzen.tə.tɪv/",
+          "ipaUs": "/ˌrep.rɪˈzen.t̬ə.t̬ɪv/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "mang tính đại diện, tiêu biểu",
+          "definitionEn": "Reflecting the composition, interests, or views of a wider population.",
+          "grammarExplanationVi": "Tính từ định ngữ ('representative democracy/institutions') và vị ngữ ('be representative of').",
+          "patterns": [
+            "representative democracy",
+            "representative of [the electorate/civil society]"
+          ],
+          "examples": [
+            {
+              "en": "In a **representative** democracy, legislatures check the executive.",
+              "vi": "Trong nền dân chủ đại diện, cơ quan lập pháp giám sát hành pháp."
+            },
+            {
+              "en": "The advisory panel was broadly **representative** of civil society.",
+              "vi": "Hội đồng cố vấn mang tính đại diện rộng rãi cho xã hội dân sự."
+            }
+          ],
+          "collocations": [
+            "representative democracy",
+            "statistically representative",
+            "broadly representative"
+          ],
+          "mistakesVi": "Đi với giới từ 'of' khi đứng ở vị trí vị ngữ.",
+          "relatedForms": [
+            "represent (v)",
+            "representation (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf15-1",
+          "prompt": "Proportional ______ often produces multi-party coalitions.",
+          "hint": "REPRESENT",
+          "targetPos": "noun",
+          "answer": "representation",
+          "accepted": [
+            "representation"
+          ],
+          "translationVi": "Đại diện tỷ lệ thường tạo ra các liên minh đa đảng.",
+          "explanationVi": "Cụm danh từ học thuật 'proportional representation' làm chủ ngữ."
+        },
+        {
+          "id": "q-wf15-2",
+          "prompt": "Elected ______ must disclose potential conflicts of interest.",
+          "hint": "REPRESENT",
+          "targetPos": "noun",
+          "answer": "representatives",
+          "accepted": [
+            "representatives"
+          ],
+          "translationVi": "Các đại biểu dân cử phải kê khai xung đột lợi ích tiềm ẩn.",
+          "explanationVi": "Danh từ đếm được số nhiều chỉ các đại biểu."
+        },
+        {
+          "id": "q-wf15-3",
+          "prompt": "Legislators ______ diverse rural and urban constituencies.",
+          "hint": "REPRESENT",
+          "targetPos": "verb",
+          "answer": "represent",
+          "accepted": [
+            "represent"
+          ],
+          "translationVi": "Các nhà lập pháp đại diện cho các đơn vị bầu cử nông thôn và đô thị đa dạng.",
+          "explanationVi": "Động từ chính chia theo chủ ngữ số nhiều 'Legislators'."
+        },
+        {
+          "id": "q-wf15-4",
+          "prompt": "______ institutions channel public preferences into statutes.",
+          "hint": "REPRESENT",
+          "targetPos": "adjective",
+          "answer": "representative",
+          "accepted": [
+            "representative"
+          ],
+          "translationVi": "Các thiết chế đại diện chuyển tải nguyện vọng công chúng thành luật.",
+          "explanationVi": "Tính từ định ngữ đứng trước danh từ 'institutions'."
+        },
+        {
+          "id": "q-wf15-5",
+          "prompt": "Equal ______ remains a benchmark for inclusive assemblies.",
+          "hint": "REPRESENT",
+          "targetPos": "noun",
+          "answer": "representation",
+          "accepted": [
+            "representation"
+          ],
+          "translationVi": "Đại diện bình đẳng vẫn là chuẩn mực cho các nghị trường bao trùm.",
+          "explanationVi": "Danh từ làm chủ ngữ sau tính từ 'Equal'."
+        }
+      ]
+    },
+    {
+      "id": "wf-16-administer",
+      "rootWord": "Administer",
+      "cefr": "B2",
+      "overviewVi": "Họ từ nền tảng của ngành Hành chính công: quản lý hành chính, bộ máy hành pháp và cán bộ quản lý.",
+      "comparisonNoteVi": "'Administer' (động từ) khác chính tả với 'minister' (bộ trưởng); 'administrative' là tính từ hành chính; 'administratively' là trạng từ.",
+      "forms": [
+        {
+          "id": "wf-16-administer",
+          "sharedVocabId": null,
+          "word": "administer",
+          "ipaUk": "/ədˈmɪn.ɪ.stər/",
+          "ipaUs": "/ədˈmɪn.ə.stɚ/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "quản lý hành chính, điều hành thực thi",
+          "definitionEn": "To manage public programs, budgets, elections, or legal procedures.",
+          "grammarExplanationVi": "Ngoại động từ (transitive), đi trực tiếp với tân ngữ ('administer funds/programs/elections/justice').",
+          "patterns": [
+            "administer [a program/grant/oath/justice]",
+            "be administered by [agency]"
+          ],
+          "examples": [
+            {
+              "en": "Provincial agencies **administer** targeted welfare transfers.",
+              "vi": "Các cơ quan cấp tỉnh quản lý các khoản trợ cấp phúc lợi có mục tiêu."
+            },
+            {
+              "en": "Electoral commissions **administer** balloting nationwide.",
+              "vi": "Ủy ban bầu cử tổ chức điều hành bỏ phiếu toàn quốc."
+            }
+          ],
+          "collocations": [
+            "administer funds",
+            "administer justice",
+            "administer elections"
+          ],
+          "mistakesVi": "Tránh viết nhầm thành 'administrate' trong văn phong học thuật chuẩn.",
+          "relatedForms": [
+            "administration (n)",
+            "administrator (n)",
+            "administrative (adj)",
+            "administratively (adv)"
+          ]
+        },
+        {
+          "id": "wf-16-administration",
+          "sharedVocabId": null,
+          "word": "administration",
+          "ipaUk": "/ədˌmɪn.ɪˈstreɪ.ʃən/",
+          "ipaUs": "/ədˌmɪn.əˈstreɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "hành chính, bộ máy hành pháp, nhiệm kỳ chính quyền",
+          "definitionEn": "Public management systems, or the executive leadership of a political term.",
+          "grammarExplanationVi": "Không đếm được khi chỉ ngành/hoạt động hành chính ('public administration') và đếm được khi chỉ nhiệm kỳ chính phủ ('the current administration').",
+          "patterns": [
+            "public administration",
+            "incoming/outgoing administration",
+            "tax administration"
+          ],
+          "examples": [
+            {
+              "en": "Public **administration** scholars study civil service efficiency.",
+              "vi": "Các học giả hành chính công nghiên cứu hiệu quả công vụ."
+            },
+            {
+              "en": "The new **administration** prioritized digital licensing.",
+              "vi": "Chính quyền mới ưu tiên cấp phép số."
+            }
+          ],
+          "collocations": [
+            "public administration",
+            "tax administration",
+            "streamline administration"
+          ],
+          "mistakesVi": "Chú ý ngữ cảnh để phân biệt 'nền hành chính' với 'nhiệm kỳ chính phủ'.",
+          "relatedForms": [
+            "administer (v)",
+            "administrative (adj)",
+            "administrator (n)"
+          ]
+        },
+        {
+          "id": "wf-16-administrator",
+          "sharedVocabId": null,
+          "word": "administrator",
+          "ipaUk": "/ədˈmɪn.ɪ.streɪ.tər/",
+          "ipaUs": "/ədˈmɪn.ə.streɪ.t̬ɚ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "nhà quản lý hành chính, công chức quản lý",
+          "definitionEn": "An official responsible for running public agencies, departments, or programs.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'administrators').",
+          "patterns": [
+            "public/senior/career administrators"
+          ],
+          "examples": [
+            {
+              "en": "Senior **administrators** coordinate inter-departmental workflows.",
+              "vi": "Các nhà quản lý cấp cao điều phối quy trình liên phòng ban."
+            },
+            {
+              "en": "Career **administrators** ensure continuity between elections.",
+              "vi": "Các công chức quản lý chuyên nghiệp bảo đảm tính liên tục giữa các kỳ bầu cử."
+            }
+          ],
+          "collocations": [
+            "public administrator",
+            "senior administrator",
+            "career administrator"
+          ],
+          "mistakesVi": "Phân biệt với 'politician' trong lý thuyết phân đôi chính trị – hành chính.",
+          "relatedForms": [
+            "administer (v)",
+            "administration (n)"
+          ]
+        },
+        {
+          "id": "wf-16-administrative",
+          "sharedVocabId": null,
+          "word": "administrative",
+          "ipaUk": "/ədˈmɪn.ɪ.strə.tɪv/",
+          "ipaUs": "/ədˈmɪn.ə.streɪ.t̬ɪv/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "thuộc hành chính",
+          "definitionEn": "Relating to bureaucratic procedures, public agencies, or regulatory execution.",
+          "grammarExplanationVi": "Tính từ định ngữ đứng trước danh từ ('administrative law/decentralization/reform/burden').",
+          "patterns": [
+            "administrative law/reform/capacity",
+            "administrative decentralization"
+          ],
+          "examples": [
+            {
+              "en": "**Administrative** courts review complaints against agency rulings.",
+              "vi": "Tòa hành chính xem xét khiếu nại đối với quyết định của cơ quan quản lý."
+            },
+            {
+              "en": "Cutting **administrative** red tape saves time for small firms.",
+              "vi": "Cắt giảm thủ tục hành chính rườm rà tiết kiệm thời gian cho doanh nghiệp nhỏ."
+            }
+          ],
+          "collocations": [
+            "administrative law",
+            "administrative reform",
+            "administrative burden"
+          ],
+          "mistakesVi": "Trạng từ tương ứng là 'administratively'.",
+          "relatedForms": [
+            "administratively (adv)",
+            "administration (n)"
+          ]
+        },
+        {
+          "id": "wf-16-administratively",
+          "sharedVocabId": null,
+          "word": "administratively",
+          "ipaUk": "/ədˈmɪn.ɪ.strə.tɪv.li/",
+          "ipaUs": "/ədˈmɪn.ə.streɪ.t̬ɪv.li/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "về mặt hành chính",
+          "definitionEn": "In terms of bureaucratic procedure or organizational management.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho tính từ hoặc phân từ ('administratively feasible/simpler/divided').",
+          "patterns": [
+            "administratively feasible/complex",
+            "administratively divided into [units]"
+          ],
+          "examples": [
+            {
+              "en": "Universal grants are **administratively** simpler than means-tested aid.",
+              "vi": "Trợ cấp phổ quát đơn giản hơn về mặt hành chính so với trợ cấp xét thu nhập."
+            },
+            {
+              "en": "The region is **administratively** divided into twelve districts.",
+              "vi": "Vùng này được phân chia về mặt hành chính thành mười hai quận/huyện."
+            }
+          ],
+          "collocations": [
+            "administratively feasible",
+            "administratively complex",
+            "administratively divided"
+          ],
+          "mistakesVi": "Đặt trước tính từ hoặc phân từ được bổ nghĩa.",
+          "relatedForms": [
+            "administrative (adj)",
+            "administration (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf16-1",
+          "prompt": "Public ______ modernizes how ministries deliver citizen services.",
+          "hint": "ADMINISTER",
+          "targetPos": "noun",
+          "answer": "administration",
+          "accepted": [
+            "administration"
+          ],
+          "translationVi": "Hành chính công hiện đại hóa cách các bộ cung ứng dịch vụ công dân.",
+          "explanationVi": "Cụm danh từ 'Public administration' làm chủ ngữ."
+        },
+        {
+          "id": "q-wf16-2",
+          "prompt": "Local offices ______ housing vouchers for low-income families.",
+          "hint": "ADMINISTER",
+          "targetPos": "verb",
+          "answer": "administer",
+          "accepted": [
+            "administer"
+          ],
+          "translationVi": "Các văn phòng địa phương quản lý phiếu hỗ trợ nhà ở cho hộ thu nhập thấp.",
+          "explanationVi": "Động từ chính chia theo chủ ngữ số nhiều 'Local offices'."
+        },
+        {
+          "id": "q-wf16-3",
+          "prompt": "______ decentralization shifts service duties to provinces.",
+          "hint": "ADMINISTER",
+          "targetPos": "adjective",
+          "answer": "administrative",
+          "accepted": [
+            "administrative"
+          ],
+          "translationVi": "Phân cấp hành chính chuyển nhiệm vụ dịch vụ về các tỉnh.",
+          "explanationVi": "Tính từ định ngữ đứng trước danh từ 'decentralization'."
+        },
+        {
+          "id": "q-wf16-4",
+          "prompt": "Career ______ require training in public finance and ethics.",
+          "hint": "ADMINISTER",
+          "targetPos": "noun",
+          "answer": "administrators",
+          "accepted": [
+            "administrators"
+          ],
+          "translationVi": "Các nhà quản lý hành chính chuyên nghiệp cần đào tạo về tài chính công và đạo đức.",
+          "explanationVi": "Danh từ đếm được số nhiều chỉ cán bộ quản lý."
+        },
+        {
+          "id": "q-wf16-5",
+          "prompt": "Flat-rate subsidies are ______ easier to audit.",
+          "hint": "ADMINISTER",
+          "targetPos": "adverb",
+          "answer": "administratively",
+          "accepted": [
+            "administratively"
+          ],
+          "translationVi": "Trợ cấp mức cố định dễ kiểm toán hơn về mặt hành chính.",
+          "explanationVi": "Trạng từ bổ nghĩa cho tính từ so sánh 'easier'."
+        }
+      ]
+    },
+    {
+      "id": "wf-17-constitution",
+      "rootWord": "Constitution",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về hiến pháp, tính hợp hiến, chủ nghĩa hợp hiến và tính phù hợp hiến định của đạo luật.",
+      "comparisonNoteVi": "'Constitution' là danh từ chỉ đạo luật tối cao; 'constitutional' là tính từ hợp hiến/thuộc hiến pháp; 'constitutionality' là danh từ chỉ tính hợp hiến; 'constitutionally' là trạng từ.",
+      "forms": [
+        {
+          "id": "wf-17-constitution",
+          "sharedVocabId": null,
+          "word": "constitution",
+          "ipaUk": "/ˌkɒn.stɪˈtʃuː.ʃən/",
+          "ipaUs": "/ˌkɑːn.stəˈtuː.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "hiến pháp",
+          "definitionEn": "The supreme foundational law defining state organs, powers, and citizen rights.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'constitutions'). Thường đi với các động từ như 'draft', 'adopt', 'ratify', 'amend', 'uphold'.",
+          "patterns": [
+            "written/codified constitution",
+            "amend/uphold the constitution",
+            "under the constitution"
+          ],
+          "examples": [
+            {
+              "en": "The **constitution** defines the separation of legislative and executive powers.",
+              "vi": "Hiến pháp xác định sự phân định quyền lập pháp và hành pháp."
+            },
+            {
+              "en": "Supermajorities are required to amend the **constitution**.",
+              "vi": "Cần đa số đặc biệt để sửa đổi hiến pháp."
+            }
+          ],
+          "collocations": [
+            "amend a constitution",
+            "under the constitution",
+            "constitutional court"
+          ],
+          "mistakesVi": "Không nhầm với 'constituency' (đơn vị bầu cử/cử tri).",
+          "relatedForms": [
+            "constitutional (adj)",
+            "constitutionality (n)",
+            "constitutionally (adv)",
+            "unconstitutional (adj)"
+          ]
+        },
+        {
+          "id": "wf-17-constitutional",
+          "sharedVocabId": null,
+          "word": "constitutional",
+          "ipaUk": "/ˌkɒn.stɪˈtʃuː.ʃən.əl/",
+          "ipaUs": "/ˌkɑːn.stəˈtuː.ʃən.əl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "thuộc hiến pháp, hợp hiến",
+          "definitionEn": "Authorized by or consistent with a constitution.",
+          "grammarExplanationVi": "Tính từ định ngữ ('constitutional court/review/amendment/rights') và vị ngữ; trái nghĩa trực tiếp là 'unconstitutional'.",
+          "patterns": [
+            "constitutional court/review/amendment/rights",
+            "constitutional order"
+          ],
+          "examples": [
+            {
+              "en": "**Constitutional** review allows courts to invalidate conflicting statutes.",
+              "vi": "Bảo hiến cho phép tòa án tuyên vô hiệu các đạo luật trái hiến pháp."
+            },
+            {
+              "en": "Freedom of petition is a **constitutional** right.",
+              "vi": "Quyền kiến nghị là một quyền hiến định."
+            }
+          ],
+          "collocations": [
+            "constitutional order",
+            "constitutional reform",
+            "constitutional guarantee"
+          ],
+          "mistakesVi": "Trái nghĩa là 'unconstitutional', không dùng 'inconstitutional'.",
+          "relatedForms": [
+            "constitutionally (adv)",
+            "constitution (n)",
+            "constitutionality (n)"
+          ]
+        },
+        {
+          "id": "wf-17-constitutionality",
+          "sharedVocabId": null,
+          "word": "constitutionality",
+          "ipaUk": "/ˌkɒn.stɪˌtʃuː.ʃəˈnæl.ə.ti/",
+          "ipaUs": "/ˌkɑːn.stəˌtuː.ʃəˈnæl.ə.t̬i/",
+          "pos": "noun",
+          "cefr": "C1",
+          "meaningVi": "tính hợp hiến",
+          "definitionEn": "Conformity of a statute, decree, or official act with the constitution.",
+          "grammarExplanationVi": "Danh từ không đếm được, chuyên dùng trong luật hiến pháp và tranh tụng tư pháp.",
+          "patterns": [
+            "assess/challenge the constitutionality of [a law]",
+            "uphold constitutionality"
+          ],
+          "examples": [
+            {
+              "en": "The tribunal reviewed the **constitutionality** of the emergency decree.",
+              "vi": "Tòa xem xét tính hợp hiến của sắc lệnh khẩn cấp."
+            },
+            {
+              "en": "Legal scholars debated the **constitutionality** of retroactive taxes.",
+              "vi": "Các học giả luật tranh luận tính hợp hiến của thuế hồi tố."
+            }
+          ],
+          "collocations": [
+            "test constitutionality",
+            "uphold constitutionality",
+            "challenge constitutionality"
+          ],
+          "mistakesVi": "Thuật ngữ chuẩn khi dịch 'tính hợp hiến'.",
+          "relatedForms": [
+            "constitutional (adj)",
+            "constitution (n)",
+            "constitutionally (adv)"
+          ]
+        },
+        {
+          "id": "wf-17-constitutionally",
+          "sharedVocabId": null,
+          "word": "constitutionally",
+          "ipaUk": "/ˌkɒn.stɪˈtʃuː.ʃən.əl.i/",
+          "ipaUs": "/ˌkɑːn.stəˈtuː.ʃən.əl.i/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "meaningVi": "về mặt hiến pháp, theo hiến định",
+          "definitionEn": "In accordance with constitutional provisions or limits.",
+          "grammarExplanationVi": "Trạng từ bổ nghĩa cho tính từ hoặc phân từ ('constitutionally protected/mandated/entrenched').",
+          "patterns": [
+            "constitutionally protected/entrenched",
+            "constitutionally valid"
+          ],
+          "examples": [
+            {
+              "en": "Judicial tenure is **constitutionally** protected against arbitrary dismissal.",
+              "vi": "Nhiệm kỳ thẩm phán được bảo vệ theo hiến pháp trước việc bãi nhiệm tùy tiện."
+            },
+            {
+              "en": "The assembly acted **constitutionally** when vetoing the decree.",
+              "vi": "Hội đồng hành động đúng hiến pháp khi phủ quyết sắc lệnh."
+            }
+          ],
+          "collocations": [
+            "constitutionally guaranteed",
+            "constitutionally valid",
+            "constitutionally mandated"
+          ],
+          "mistakesVi": "Thường đặt trước phân từ bị động hoặc tính từ được bổ nghĩa.",
+          "relatedForms": [
+            "constitutional (adj)",
+            "constitution (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf17-1",
+          "prompt": "Ratifying a new ______ requires broad national consensus.",
+          "hint": "CONSTITUTION",
+          "targetPos": "noun",
+          "answer": "constitution",
+          "accepted": [
+            "constitution"
+          ],
+          "translationVi": "Phê chuẩn một bản hiến pháp mới đòi hỏi đồng thuận quốc gia rộng rãi.",
+          "explanationVi": "Danh từ đếm được số ít sau 'a new'."
+        },
+        {
+          "id": "q-wf17-2",
+          "prompt": "______ courts adjudicate disputes between branches of state.",
+          "hint": "CONSTITUTION",
+          "targetPos": "adjective",
+          "answer": "constitutional",
+          "accepted": [
+            "constitutional"
+          ],
+          "translationVi": "Tòa án hiến pháp phân xử tranh chấp giữa các nhánh quyền lực nhà nước.",
+          "explanationVi": "Tính từ định ngữ trước 'courts'."
+        },
+        {
+          "id": "q-wf17-3",
+          "prompt": "Petitioners challenged the ______ of the surveillance statute.",
+          "hint": "CONSTITUTION",
+          "targetPos": "noun",
+          "answer": "constitutionality",
+          "accepted": [
+            "constitutionality"
+          ],
+          "translationVi": "Người kiến nghị thách thức tính hợp hiến của đạo luật giám sát.",
+          "explanationVi": "Danh từ làm tân ngữ của 'challenged'."
+        },
+        {
+          "id": "q-wf17-4",
+          "prompt": "Due process rights are ______ entrenched in the basic law.",
+          "hint": "CONSTITUTION",
+          "targetPos": "adverb",
+          "answer": "constitutionally",
+          "accepted": [
+            "constitutionally"
+          ],
+          "translationVi": "Quyền tố tụng công bằng được ghi nhận hiến định trong luật cơ bản.",
+          "explanationVi": "Trạng từ bổ nghĩa cho 'entrenched'."
+        },
+        {
+          "id": "q-wf17-5",
+          "prompt": "The court struck down the decree as ______.",
+          "hint": "CONSTITUTION",
+          "targetPos": "adjective",
+          "answer": "unconstitutional",
+          "accepted": [
+            "unconstitutional"
+          ],
+          "translationVi": "Tòa bãi bỏ sắc lệnh vì vi hiến.",
+          "explanationVi": "Sau 'as' cần tính từ ('unconstitutional' phù hợp ngữ cảnh 'struck down')."
+        }
+      ]
+    },
+    {
+      "id": "wf-18-legislate",
+      "rootWord": "Legislate",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về lập pháp: hoạt động làm luật, đạo luật được ban hành và cơ quan nghị viện.",
+      "comparisonNoteVi": "Phân biệt rõ: 'legislate' (động từ làm luật), 'legislation' (luật/văn bản luật - không đếm được), 'legislature' (cơ quan lập pháp), 'legislative' (thuộc lập pháp, liên kết `u01-v31-legislative`).",
+      "forms": [
+        {
+          "id": "wf-18-legislate",
+          "sharedVocabId": null,
+          "word": "legislate",
+          "ipaUk": "/ˈledʒ.ɪ.sleɪt/",
+          "ipaUs": "/ˈledʒ.ə.sleɪt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "meaningVi": "lập pháp, ban hành luật",
+          "definitionEn": "To make or enact laws through a parliamentary body.",
+          "grammarExplanationVi": "Nội động từ ('legislate on/for/against') và ngoại động từ; thường xuất hiện sau 'power to', 'authority to', 'move to'.",
+          "patterns": [
+            "legislate on [cybersecurity/taxation]",
+            "legislate against [monopolies]"
+          ],
+          "examples": [
+            {
+              "en": "Parliament moved to **legislate** on artificial intelligence liability.",
+              "vi": "Nghị viện tiến hành lập pháp về trách nhiệm pháp lý trí tuệ nhân tạo."
+            },
+            {
+              "en": "Only elected assemblies may **legislate** primary criminal penalties.",
+              "vi": "Chỉ cơ quan dân cử mới được ban hành chế tài hình sự gốc."
+            }
+          ],
+          "collocations": [
+            "legislate on",
+            "power to legislate",
+            "legislate against"
+          ],
+          "mistakesVi": "Khi nói về một lĩnh vực cụ thể, thường dùng 'legislate on + noun'.",
+          "relatedForms": [
+            "legislation (n)",
+            "legislature (n)",
+            "legislative (adj)"
+          ]
+        },
+        {
+          "id": "wf-18-legislation",
+          "sharedVocabId": null,
+          "word": "legislation",
+          "ipaUk": "/ˌledʒ.ɪˈsleɪ.ʃən/",
+          "ipaUs": "/ˌledʒ.əˈsleɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "luật pháp, hệ thống văn bản luật",
+          "definitionEn": "Laws collectively enacted by a legislature.",
+          "grammarExplanationVi": "Danh từ KHÔNG đếm được (không viết 'a legislation' hay 'legislations'; dùng 'a piece of legislation').",
+          "patterns": [
+            "enact/pass/draft legislation",
+            "primary/secondary legislation"
+          ],
+          "examples": [
+            {
+              "en": "Anti-monopoly **legislation** was strengthened after the inquiry.",
+              "vi": "Luật chống độc quyền được củng cố sau cuộc điều tra."
+            },
+            {
+              "en": "Draft **legislation** undergoes three readings in the assembly.",
+              "vi": "Dự thảo luật trải qua ba lần đọc tại nghị trường."
+            }
+          ],
+          "collocations": [
+            "primary legislation",
+            "enact legislation",
+            "existing legislation"
+          ],
+          "mistakesVi": "Lỗi phổ biến: thêm 's' vào 'legislation'.",
+          "relatedForms": [
+            "legislate (v)",
+            "legislative (adj)",
+            "legislature (n)"
+          ]
+        },
+        {
+          "id": "wf-18-legislature",
+          "sharedVocabId": null,
+          "word": "legislature",
+          "ipaUk": "/ˈledʒ.ɪ.slə.tʃər/",
+          "ipaUs": "/ˈledʒ.ə.sleɪ.tʃɚ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "cơ quan lập pháp, nghị viện",
+          "definitionEn": "The deliberative assembly empowered to pass laws and approve budgets.",
+          "grammarExplanationVi": "Danh từ đếm được (số nhiều: 'legislatures').",
+          "patterns": [
+            "unicameral/bicameral legislature",
+            "national legislature"
+          ],
+          "examples": [
+            {
+              "en": "A bicameral **legislature** divides lawmaking between two chambers.",
+              "vi": "Cơ quan lập pháp lưỡng viện chia việc làm luật giữa hai viện."
+            },
+            {
+              "en": "The **legislature** ratified the trade protocol.",
+              "vi": "Cơ quan lập pháp đã phê chuẩn nghị định thư thương mại."
+            }
+          ],
+          "collocations": [
+            "national legislature",
+            "unicameral legislature",
+            "bicameral legislature"
+          ],
+          "mistakesVi": "Phân biệt 'legislature' (cơ quan) với 'legislator' (cá nhân nghị sĩ).",
+          "relatedForms": [
+            "legislative (adj)",
+            "legislate (v)",
+            "legislation (n)"
+          ]
+        },
+        {
+          "id": "u01-v31-legislative",
+          "sharedVocabId": "u01-v31-legislative",
+          "word": "legislative",
+          "ipaUk": "/ˈledʒ.ɪ.slə.tɪv/",
+          "ipaUs": "/ˈledʒ.ə.slə.tɪv/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "meaningVi": "thuộc lập pháp",
+          "definitionEn": "Pertaining to lawmaking powers, bills, or parliamentary oversight.",
+          "grammarExplanationVi": "Tính từ định ngữ đứng trước danh từ ('legislative branch/oversight/agenda/session').",
+          "patterns": [
+            "legislative branch/scrutiny/session",
+            "legislative agenda"
+          ],
+          "examples": [
+            {
+              "en": "**Legislative** oversight prevents unchecked executive borrowing.",
+              "vi": "Giám sát lập pháp ngăn chặn việc hành pháp vay nợ không kiểm soát."
+            },
+            {
+              "en": "The coalition outlined its **legislative** agenda for autumn.",
+              "vi": "Liên minh nêu chương trình nghị sự lập pháp mùa thu."
+            }
+          ],
+          "collocations": [
+            "legislative branch",
+            "legislative oversight",
+            "legislative power"
+          ],
+          "mistakesVi": "Không có trạng từ phổ biến 'legislatively' ở trình độ B2–C1.",
+          "relatedForms": [
+            "legislate (v)",
+            "legislation (n)",
+            "legislature (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf18-1",
+          "prompt": "Parliament has exclusive authority to ______ on national taxation.",
+          "hint": "LEGISLATE",
+          "targetPos": "verb",
+          "answer": "legislate",
+          "accepted": [
+            "legislate"
+          ],
+          "translationVi": "Nghị viện có thẩm quyền riêng biệt lập pháp về thuế quốc gia.",
+          "explanationVi": "Sau 'to' cần động từ nguyên mẫu ('legislate')."
+        },
+        {
+          "id": "q-wf18-2",
+          "prompt": "Data-privacy ______ requires agencies to encrypt citizen records.",
+          "hint": "LEGISLATE",
+          "targetPos": "noun",
+          "answer": "legislation",
+          "accepted": [
+            "legislation"
+          ],
+          "translationVi": "Luật bảo vệ dữ liệu cá nhân yêu cầu cơ quan mã hóa hồ sơ công dân.",
+          "explanationVi": "Danh từ không đếm được chỉ văn bản luật làm chủ ngữ."
+        },
+        {
+          "id": "q-wf18-3",
+          "prompt": "In a presidential system, the ______ is elected separately from the executive.",
+          "hint": "LEGISLATE",
+          "targetPos": "noun",
+          "answer": "legislature",
+          "accepted": [
+            "legislature"
+          ],
+          "translationVi": "Trong chế độ tổng thống, cơ quan lập pháp được bầu tách biệt với hành pháp.",
+          "explanationVi": "Danh từ chỉ cơ quan nghị viện."
+        },
+        {
+          "id": "q-wf18-4",
+          "prompt": "______ committees scrutinize draft budgets line by line.",
+          "hint": "LEGISLATE",
+          "targetPos": "adjective",
+          "answer": "legislative",
+          "accepted": [
+            "legislative"
+          ],
+          "translationVi": "Các ủy ban lập pháp thẩm tra dự thảo ngân sách từng dòng.",
+          "explanationVi": "Tính từ định ngữ trước 'committees'."
+        },
+        {
+          "id": "q-wf18-5",
+          "prompt": "Lawmakers introduced secondary ______ to clarify compliance deadlines.",
+          "hint": "LEGISLATE",
+          "targetPos": "noun",
+          "answer": "legislation",
+          "accepted": [
+            "legislation"
+          ],
+          "translationVi": "Các nhà lập pháp ban hành văn bản dưới luật để làm rõ hạn chót tuân thủ.",
+          "explanationVi": "Cụm thuật ngữ pháp lý 'secondary legislation'."
+        }
+      ]
+    },
+    {
+      "id": "wf-19-enforce",
+      "rootWord": "Enforce",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về thực thi pháp luật, cưỡng chế thi hành và tính khả thi pháp lý của chế tài.",
+      "comparisonNoteVi": "'Enforce' là động từ (liên kết `u01-v25-enforce`); 'enforcement' là danh từ; 'enforceable' là tính từ (có thể thực thi bằng chế tài).",
+      "forms": [
+        {
+          "id": "u01-v25-enforce",
+          "sharedVocabId": "u01-v25-enforce",
+          "word": "enforce",
+          "ipaUk": "/ɪnˈfɔːs/",
+          "ipaUs": "/ɪnˈfɔːrs/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "thực thi, cưỡng chế thi hành",
+          "definitionEn": "To compel compliance with statutes, rules, or judicial rulings.",
+          "grammarExplanationVi": "Ngoại động từ (transitive), đi trực tiếp với tân ngữ ('enforce laws/sanctions/compliance').",
+          "patterns": [
+            "enforce [laws/sanctions/compliance]",
+            "strictly/impartially enforced"
+          ],
+          "examples": [
+            {
+              "en": "Inspectors **enforce** workplace safety rules impartially.",
+              "vi": "Thanh tra viên thực thi quy tắc an toàn lao động một cách công tâm."
+            },
+            {
+              "en": "Statutes fail when agencies lack resources to **enforce** them.",
+              "vi": "Đạo luật thất bại khi cơ quan thiếu nguồn lực để thực thi."
+            }
+          ],
+          "collocations": [
+            "strictly enforce",
+            "enforce compliance",
+            "enforce a ruling"
+          ],
+          "mistakesVi": "Phân biệt 'enact' (ban hành luật) với 'enforce' (thi hành luật).",
+          "relatedForms": [
+            "enforcement (n)",
+            "enforceable (adj)",
+            "unenforceable (adj)"
+          ]
+        },
+        {
+          "id": "wf-19-enforcement",
+          "sharedVocabId": null,
+          "word": "enforcement",
+          "ipaUk": "/ɪnˈfɔːs.mənt/",
+          "ipaUs": "/ɪnˈfɔːrs.mənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự thực thi, cưỡng chế thi hành",
+          "definitionEn": "The administrative or judicial process of ensuring obedience to law.",
+          "grammarExplanationVi": "Danh từ không đếm được; thường gặp trong 'law enforcement', 'selective enforcement'.",
+          "patterns": [
+            "law/regulatory enforcement",
+            "selective enforcement",
+            "enforcement mechanism"
+          ],
+          "examples": [
+            {
+              "en": "Selective **enforcement** erodes trust in the rule of law.",
+              "vi": "Thực thi chọn lọc làm xói mòn niềm tin vào nhà nước pháp quyền."
+            },
+            {
+              "en": "Cross-border **enforcement** requires judicial cooperation treaties.",
+              "vi": "Thực thi xuyên biên giới đòi hỏi hiệp định tương trợ tư pháp."
+            }
+          ],
+          "collocations": [
+            "law enforcement",
+            "enforcement mechanism",
+            "strict enforcement"
+          ],
+          "mistakesVi": "Danh từ không đếm được; không có dạng số nhiều chuẩn.",
+          "relatedForms": [
+            "enforce (v)",
+            "enforceable (adj)"
+          ]
+        },
+        {
+          "id": "wf-19-enforceable",
+          "sharedVocabId": null,
+          "word": "enforceable",
+          "ipaUk": "/ɪnˈfɔː.sə.bəl/",
+          "ipaUs": "/ɪnˈfɔːr.sə.bəl/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "có thể thực thi, có hiệu lực cưỡng chế",
+          "definitionEn": "Capable of being legally compelled through courts or regulators.",
+          "grammarExplanationVi": "Tính từ định ngữ và vị ngữ; trái nghĩa: 'unenforceable'.",
+          "patterns": [
+            "legally enforceable rights/sanctions",
+            "enforceable across [jurisdictions]"
+          ],
+          "examples": [
+            {
+              "en": "Ethics codes work best when backed by **enforceable** sanctions.",
+              "vi": "Quy tắc đạo đức hiệu quả nhất khi đi kèm chế tài có thể thực thi."
+            },
+            {
+              "en": "Arbitral awards are **enforceable** across signatory states.",
+              "vi": "Phán quyết trọng tài có hiệu lực thi hành tại các quốc gia ký kết."
+            }
+          ],
+          "collocations": [
+            "legally enforceable",
+            "enforceable standard",
+            "enforceable obligation"
+          ],
+          "mistakesVi": "Giữ chữ 'e' sau 'c' trước hậu tố '-able'.",
+          "relatedForms": [
+            "enforce (v)",
+            "enforcement (n)",
+            "unenforceable (adj)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf19-1",
+          "prompt": "Environmental agencies ______ emissions caps through regular audits.",
+          "hint": "ENFORCE",
+          "targetPos": "verb",
+          "answer": "enforce",
+          "accepted": [
+            "enforce"
+          ],
+          "translationVi": "Các cơ quan môi trường thực thi trần phát thải thông qua kiểm toán định kỳ.",
+          "explanationVi": "Động từ chính chia theo chủ ngữ số nhiều."
+        },
+        {
+          "id": "q-wf19-2",
+          "prompt": "Consistent ______ is vital for credible anti-corruption policy.",
+          "hint": "ENFORCE",
+          "targetPos": "noun",
+          "answer": "enforcement",
+          "accepted": [
+            "enforcement"
+          ],
+          "translationVi": "Thực thi nhất quán rất quan trọng cho chính sách chống tham nhũng đáng tin cậy.",
+          "explanationVi": "Danh từ làm chủ ngữ sau tính từ 'Consistent'."
+        },
+        {
+          "id": "q-wf19-3",
+          "prompt": "Treaty commitments need ______ dispute-settlement mechanisms.",
+          "hint": "ENFORCE",
+          "targetPos": "adjective",
+          "answer": "enforceable",
+          "accepted": [
+            "enforceable"
+          ],
+          "translationVi": "Cam kết hiệp ước cần cơ chế giải quyết tranh chấp có hiệu lực thực thi.",
+          "explanationVi": "Tính từ định ngữ trước 'dispute-settlement mechanisms'."
+        },
+        {
+          "id": "q-wf19-4",
+          "prompt": "Law ______ agencies coordinate on cross-border asset tracing.",
+          "hint": "ENFORCE",
+          "targetPos": "noun",
+          "answer": "enforcement",
+          "accepted": [
+            "enforcement"
+          ],
+          "translationVi": "Các cơ quan thực thi pháp luật phối hợp truy vết tài sản xuyên biên giới.",
+          "explanationVi": "Cụm danh từ 'Law enforcement agencies'."
+        },
+        {
+          "id": "q-wf19-5",
+          "prompt": "Courts are empowered to ______ constitutional remedies.",
+          "hint": "ENFORCE",
+          "targetPos": "verb",
+          "answer": "enforce",
+          "accepted": [
+            "enforce"
+          ],
+          "translationVi": "Tòa án được trao quyền thực thi các biện pháp khắc phục hiến định.",
+          "explanationVi": "Sau 'to' cần động từ nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "wf-20-comply",
+      "rootWord": "Comply",
+      "cefr": "B2",
+      "overviewVi": "Họ từ về sự tuân thủ pháp luật, chuẩn mực hành chính và nghĩa vụ chấp hành.",
+      "comparisonNoteVi": "Động từ 'comply' luôn đi kèm giới từ 'with' ('comply with regulations'); danh từ là 'compliance'; tính từ là 'compliant'.",
+      "forms": [
+        {
+          "id": "wf-20-comply",
+          "sharedVocabId": null,
+          "word": "comply",
+          "ipaUk": "/kəmˈplaɪ/",
+          "ipaUs": "/kəmˈplaɪ/",
+          "pos": "verb",
+          "cefr": "B2",
+          "meaningVi": "tuân thủ, chấp hành",
+          "definitionEn": "To act in accordance with a statute, rule, court order, or standard.",
+          "grammarExplanationVi": "Nội động từ (intransitive), bắt buộc đi với giới từ 'with' ('comply with laws/orders/standards').",
+          "patterns": [
+            "comply with [laws/orders/standards]",
+            "fail to comply"
+          ],
+          "examples": [
+            {
+              "en": "Public bodies must **comply** with freedom-of-information requests.",
+              "vi": "Cơ quan công phải tuân thủ các yêu cầu tiếp cận thông tin."
+            },
+            {
+              "en": "Firms that fail to **comply** face administrative fines.",
+              "vi": "Doanh nghiệp không tuân thủ sẽ đối mặt phạt hành chính."
+            }
+          ],
+          "collocations": [
+            "comply with regulations",
+            "fully comply",
+            "refuse to comply"
+          ],
+          "mistakesVi": "Không viết 'comply the law' — bắt buộc có 'with' ('comply with the law').",
+          "relatedForms": [
+            "compliance (n)",
+            "compliant (adj)",
+            "non-compliance (n)"
+          ]
+        },
+        {
+          "id": "wf-20-compliance",
+          "sharedVocabId": null,
+          "word": "compliance",
+          "ipaUk": "/kəmˈplaɪ.əns/",
+          "ipaUs": "/kəmˈplaɪ.əns/",
+          "pos": "noun",
+          "cefr": "B2",
+          "meaningVi": "sự tuân thủ, chấp hành quy định",
+          "definitionEn": "Conformity with statutory rules, audit standards, or treaty obligations.",
+          "grammarExplanationVi": "Danh từ không đếm được; đi với 'with'; trái nghĩa: 'non-compliance'.",
+          "patterns": [
+            "compliance with [statutes/treaties]",
+            "compliance costs",
+            "voluntary compliance"
+          ],
+          "examples": [
+            {
+              "en": "Simplified tax forms improve voluntary **compliance**.",
+              "vi": "Biểu mẫu thuế đơn giản hóa cải thiện sự tuân thủ tự nguyện."
+            },
+            {
+              "en": "Auditors verify **compliance** with procurement thresholds.",
+              "vi": "Kiểm toán viên xác minh sự tuân thủ ngưỡng mua sắm."
+            }
+          ],
+          "collocations": [
+            "regulatory compliance",
+            "compliance costs",
+            "non-compliance"
+          ],
+          "mistakesVi": "Dùng giới từ 'with' sau 'compliance'.",
+          "relatedForms": [
+            "comply (v)",
+            "compliant (adj)",
+            "non-compliance (n)"
+          ]
+        },
+        {
+          "id": "wf-20-compliant",
+          "sharedVocabId": null,
+          "word": "compliant",
+          "ipaUk": "/kəmˈplaɪ.ənt/",
+          "ipaUs": "/kəmˈplaɪ.ənt/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "meaningVi": "tuân thủ, phù hợp quy chuẩn",
+          "definitionEn": "Conforming to legal, regulatory, or technical requirements.",
+          "grammarExplanationVi": "Tính từ vị ngữ ('be compliant with') và định ngữ ('compliant contractors').",
+          "patterns": [
+            "compliant with [international standards]",
+            "fully/non-compliant"
+          ],
+          "examples": [
+            {
+              "en": "Export procedures are now fully **compliant** with treaty rules.",
+              "vi": "Thủ tục xuất khẩu nay hoàn toàn tuân thủ quy tắc hiệp ước."
+            },
+            {
+              "en": "**Compliant** contractors receive expedited clearance.",
+              "vi": "Các nhà thầu tuân thủ quy định được thông quan nhanh."
+            }
+          ],
+          "collocations": [
+            "fully compliant",
+            "non-compliant",
+            "statutorily compliant"
+          ],
+          "mistakesVi": "Đi với 'with' ('compliant with'), không đi với 'to'.",
+          "relatedForms": [
+            "comply (v)",
+            "compliance (n)"
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-wf20-1",
+          "prompt": "All ministries must ______ with annual budget disclosure rules.",
+          "hint": "COMPLY",
+          "targetPos": "verb",
+          "answer": "comply",
+          "accepted": [
+            "comply"
+          ],
+          "translationVi": "Tất cả các bộ phải tuân thủ quy tắc công khai ngân sách hằng năm.",
+          "explanationVi": "Sau 'must' dùng động từ nguyên mẫu đi với 'with'."
+        },
+        {
+          "id": "q-wf20-2",
+          "prompt": "High ______ costs can burden small enterprises.",
+          "hint": "COMPLY",
+          "targetPos": "noun",
+          "answer": "compliance",
+          "accepted": [
+            "compliance"
+          ],
+          "translationVi": "Chi phí tuân thủ cao có thể tạo gánh nặng cho doanh nghiệp nhỏ.",
+          "explanationVi": "Cụm danh từ 'compliance costs'."
+        },
+        {
+          "id": "q-wf20-3",
+          "prompt": "The updated procurement portal is fully ______ with audit standards.",
+          "hint": "COMPLY",
+          "targetPos": "adjective",
+          "answer": "compliant",
+          "accepted": [
+            "compliant"
+          ],
+          "translationVi": "Cổng mua sắm cập nhật hoàn toàn tuân thủ chuẩn mực kiểm toán.",
+          "explanationVi": "Sau 'is fully' cần tính từ đi với 'with'."
+        },
+        {
+          "id": "q-wf20-4",
+          "prompt": "Sanctions deter persistent ______ with environmental decrees.",
+          "hint": "COMPLY",
+          "targetPos": "noun",
+          "answer": "non-compliance",
+          "accepted": [
+            "non-compliance",
+            "compliance"
+          ],
+          "translationVi": "Chế tài răn đe việc không tuân thủ kéo dài đối với nghị định môi trường.",
+          "explanationVi": "Danh từ chỉ sự tuân thủ/không tuân thủ ('non-compliance' sát nghĩa nhất với 'deter')."
+        },
+        {
+          "id": "q-wf20-5",
+          "prompt": "Member states agreed to ______ with tribunal rulings.",
+          "hint": "COMPLY",
+          "targetPos": "verb",
+          "answer": "comply",
+          "accepted": [
+            "comply"
+          ],
+          "translationVi": "Các quốc gia thành viên đồng ý tuân thủ phán quyết của tòa.",
+          "explanationVi": "Sau 'to' cần động từ nguyên mẫu."
+        }
       ]
     }
   ]
