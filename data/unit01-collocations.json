@@ -1,0 +1,3366 @@
+{
+  "unitId": 1,
+  "unitSlug": "politics-and-governance",
+  "unitTitle": "Politics and Governance",
+  "section": "C",
+  "sectionTitle": "Collocations",
+  "cefrRange": "B2-C1",
+  "collocations": [
+    {
+      "id": "u01-c01",
+      "collocation": "exercise political authority",
+      "pattern": "Verb + Noun",
+      "topic": "Political Power and Authority",
+      "cefr": "B2",
+      "ipaUk": "/ˈek.sə.saɪz pəˈlɪt.ɪ.kəl ɔːˈθɒr.ə.ti/",
+      "ipaUs": "/ˈek.sɚ.saɪz pəˈlɪt.ɪ.kəl əˈθɔːr.ə.ti/",
+      "meaningVi": "thực thi thẩm quyền chính trị",
+      "definitionEn": "To wield legitimate institutional power to make binding decisions and enforce public rules.",
+      "grammarExplanationVi": "Động từ ngoại 'exercise' đi trực tiếp với cụm danh từ 'political authority'. Thường xuất hiện ở dạng nguyên mẫu sau 'empowered to', 'mandated to', hoặc bị động 'authority is exercised by...'.",
+      "usageNotes": "Chuẩn mực trong luật hiến pháp và chính trị học so sánh; 'exercise' nhấn mạnh hành động hợp pháp, có giới hạn quy tắc thay vì cưỡng bức thuần túy.",
+      "academicRegister": "Formal Academic / Legal-Institutional",
+      "examples": [
+        {
+          "en": "Constitutional provisions define which state organs may **exercise political authority** during a national emergency.",
+          "vi": "Các quy định hiến pháp xác định cơ quan nhà nước nào được phép thực thi thẩm quyền chính trị trong tình trạng khẩn cấp quốc gia."
+        },
+        {
+          "en": "Comparative scholars examine how electoral rules constrain executives who **exercise political authority** across coalitions.",
+          "vi": "Các học giả so sánh xem xét cách quy tắc bầu cử ràng buộc các nhà hành pháp thực thi thẩm quyền chính trị qua các liên minh."
+        }
+      ],
+      "commonMistakes": "Không dùng 'do political authority' hoặc 'make political authority' vì sai kết hợp từ chuẩn trong tiếng Anh học thuật.",
+      "relatedCollocations": [
+        "wield executive power",
+        "delegate statutory authority",
+        "legitimate authority"
+      ],
+      "linkedVocabIds": [
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-01-politics",
+        "wf-14-authority"
+      ]
+    },
+    {
+      "id": "u01-c02",
+      "collocation": "multi-level governance",
+      "pattern": "Adjective + Noun",
+      "topic": "Politics and Governance",
+      "cefr": "C1",
+      "ipaUk": "/ˌmʌl.tiˈlev.əl ˈɡʌv.ən.əns/",
+      "ipaUs": "/ˌmʌl.tiˈlev.əl ˈɡʌv.ɚ.nəns/",
+      "meaningVi": "quản trị đa cấp",
+      "definitionEn": "Coordination of policy formulation and implementation across supranational, national, regional, and local tiers.",
+      "grammarExplanationVi": "Tính từ ghép định ngữ 'multi-level' đứng trước danh từ không đếm được 'governance'; thường làm chủ ngữ hoặc tân ngữ sau giới từ 'through' hoặc 'within'.",
+      "usageNotes": "Dùng nhiều trong nghiên cứu phân cấp hành chính, liên kết vùng và chính sách công đô thị.",
+      "academicRegister": "Formal Academic / Public Administration",
+      "examples": [
+        {
+          "en": "Central ministries launched a pilot framework to strengthen **multi-level governance** between provinces and communes.",
+          "vi": "Các bộ trung ương khởi động khuôn khổ thí điểm nhằm tăng cường quản trị đa cấp giữa cấp tỉnh và cấp xã."
+        },
+        {
+          "en": "Empirical studies show that **multi-level governance** reduces duplication when fiscal transfers are clearly assigned.",
+          "vi": "Các nghiên cứu thực nghiệm cho thấy quản trị đa cấp giảm trùng lặp khi phân bổ chuyển giao tài khóa rõ ràng."
+        }
+      ],
+      "commonMistakes": "Không viết 'multi-levels governance' vì thành phần đứng trước danh từ chính giữ dạng số ít.",
+      "relatedCollocations": [
+        "good governance",
+        "governance framework",
+        "intergovernmental coordination"
+      ],
+      "linkedVocabIds": [
+        "u01-v01-governance"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-02-govern"
+      ]
+    },
+    {
+      "id": "u01-c03",
+      "collocation": "consolidate democratic legitimacy",
+      "pattern": "Verb + Noun",
+      "topic": "Democracy and Legitimacy",
+      "cefr": "C1",
+      "ipaUk": "/kənˈsɒl.ɪ.deɪt ˌdem.əˈkræt.ɪk ləˈdʒɪt.ə.mə.si/",
+      "ipaUs": "/kənˈsɑː.lə.deɪt ˌdem.əˈkræt.ɪk ləˈdʒɪt.ə.mə.si/",
+      "meaningVi": "củng cố tính chính danh dân chủ",
+      "definitionEn": "To reinforce and stabilize public acceptance of representative institutions and electoral outcomes.",
+      "grammarExplanationVi": "Ngoại động từ 'consolidate' kết hợp trực tiếp với cụm danh từ 'democratic legitimacy'; hay dùng với 'help', 'seek to', hoặc bị động.",
+      "usageNotes": "Thường gặp trong phân tích chuyển đổi thể chế, cải cách bầu cử và niềm tin công chúng.",
+      "academicRegister": "Formal Academic / Comparative Politics",
+      "examples": [
+        {
+          "en": "Independent election monitoring helps the cabinet **consolidate democratic legitimacy** after contested ballots.",
+          "vi": "Giám sát bầu cử độc lập giúp nội các củng cố tính chính danh dân chủ sau các cuộc bỏ phiếu có tranh cãi."
+        },
+        {
+          "en": "Political scientists argue that transparent budgeting is essential to **consolidate democratic legitimacy** over successive terms.",
+          "vi": "Các nhà khoa học chính trị lập luận rằng lập ngân sách minh bạch là thiết yếu để củng cố tính chính danh dân chủ qua các nhiệm kỳ."
+        }
+      ],
+      "commonMistakes": "Ưu tiên 'consolidate democratic legitimacy' khi nhấn mạnh việc củng cố tính chính danh hiện có. 'Solidify' không nhất thiết sai; 'consolidate' phù hợp với văn phong học thuật.",
+      "relatedCollocations": [
+        "erode institutional legitimacy",
+        "electoral legitimacy",
+        "democratic accountability"
+      ],
+      "linkedVocabIds": [
+        "u01-v02-legitimacy"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-03-democracy",
+        "wf-04-legitimate"
+      ]
+    },
+    {
+      "id": "u01-c04",
+      "collocation": "erode public trust",
+      "pattern": "Verb + Noun",
+      "topic": "Democracy and Legitimacy",
+      "cefr": "B2",
+      "ipaUk": "/ɪˈrəʊd ˈpʌb.lɪk trʌst/",
+      "ipaUs": "/ɪˈroʊd ˈpʌb.lɪk trʌst/",
+      "meaningVi": "làm xói mòn niềm tin công chúng",
+      "definitionEn": "To gradually weaken citizens' confidence in government institutions, officials, or public processes.",
+      "grammarExplanationVi": "Ngoại động từ 'erode' đi với cụm danh từ không đếm được 'public trust'; thường có chủ ngữ là hiện tượng/hành vi (scandals, delays, opacity).",
+      "usageNotes": "Nhấn mạnh quá trình suy giảm từ từ, có tính tích lũy chứ không phải sụp đổ tức thời.",
+      "academicRegister": "Formal Academic / Policy Analysis",
+      "examples": [
+        {
+          "en": "Delayed disclosures after administrative disputes can **erode public trust** in municipal agencies.",
+          "vi": "Chậm công bố thông tin sau tranh chấp hành chính có thể làm xói mòn niềm tin công chúng vào các cơ quan đô thị."
+        },
+        {
+          "en": "Survey research indicates that perceived unfairness **erodes public trust** faster than modest tax increases.",
+          "vi": "Nghiên cứu khảo sát chỉ ra rằng nhận thức thiếu công bằng làm xói mòn niềm tin công chúng nhanh hơn tăng thuế nhẹ."
+        }
+      ],
+      "commonMistakes": "Không dùng 'destroy public trust' khi muốn diễn tả sự suy giảm dần dần; 'erode' chính xác hơn về sắc thái.",
+      "relatedCollocations": [
+        "restore public trust",
+        "undermine confidence",
+        "institutional credibility"
+      ],
+      "linkedVocabIds": [
+        "u01-v04-transparency"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-02-govern",
+        "wf-04-legitimate"
+      ]
+    },
+    {
+      "id": "u01-c05",
+      "collocation": "wield executive power",
+      "pattern": "Verb + Noun",
+      "topic": "Political Power and Authority",
+      "cefr": "C1",
+      "ipaUk": "/wiːld ɪɡˈzek.jə.tɪv ˈpaʊ.ər/",
+      "ipaUs": "/wiːld ɪɡˈzek.jə.t̬ɪv ˈpaʊ.ɚ/",
+      "meaningVi": "nắm giữ và vận hành quyền hành pháp",
+      "definitionEn": "To hold and actively apply the authority of the executive branch to direct state affairs.",
+      "grammarExplanationVi": "Ngoại động từ 'wield' kết hợp với 'executive power'; thường dùng với chủ ngữ là president, prime minister, cabinet, hoặc executive.",
+      "usageNotes": "Đậm tính phân tích quyền lực hơn 'exercise'; phù hợp khi bàn về cân bằng quyền lực giữa hành pháp và lập pháp.",
+      "academicRegister": "Formal Academic / Constitutional Studies",
+      "examples": [
+        {
+          "en": "During the legislative recess, the president sought to **wield executive power** through targeted directives.",
+          "vi": "Trong thời gian nghị viện nghỉ họp, tổng thống tìm cách vận hành quyền hành pháp qua các chỉ thị có mục tiêu."
+        },
+        {
+          "en": "Constitutional theorists debate how legislatures check cabinets that **wield executive power** under minority coalitions.",
+          "vi": "Các nhà lý thuyết hiến pháp tranh luận cách nghị viện kiểm soát nội các nắm quyền hành pháp trong liên minh thiểu số."
+        }
+      ],
+      "commonMistakes": "Không viết 'hold executive power' khi nói về hành động sử dụng quyền lực thực tế; dùng 'wield' hoặc 'exercise'.",
+      "relatedCollocations": [
+        "exercise political authority",
+        "separation of powers",
+        "executive discretion"
+      ],
+      "linkedVocabIds": [
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-02-govern",
+        "wf-14-authority"
+      ]
+    },
+    {
+      "id": "u01-c06",
+      "collocation": "build cross-party consensus",
+      "pattern": "Verb + Noun",
+      "topic": "Politics and Governance",
+      "cefr": "B2",
+      "ipaUk": "/bɪld ˌkrɒsˈpɑː.ti kənˈsen.səs/",
+      "ipaUs": "/bɪld ˌkrɑːsˈpɑːr.t̬i kənˈsen.səs/",
+      "meaningVi": "xây dựng đồng thuận liên đảng",
+      "definitionEn": "To cultivate broad agreement across rival political parties on foundational policies or institutional reforms.",
+      "grammarExplanationVi": "Cụm động từ 'build' + tính từ định ngữ 'cross-party' + danh từ 'consensus'; có thể dùng 'forge' hoặc 'reach' làm biến thể đồng nghĩa.",
+      "usageNotes": "Trung tính, mang tính thể chế; phù hợp khi mô tả đàm phán lập pháp và cải cách dài hạn.",
+      "academicRegister": "Formal Academic / Legislative Studies",
+      "examples": [
+        {
+          "en": "Parliamentary leaders convened working groups to **build cross-party consensus** on pension sustainability.",
+          "vi": "Lãnh đạo nghị viện triệu tập các nhóm công tác để xây dựng đồng thuận liên đảng về tính bền vững hưu trí."
+        },
+        {
+          "en": "Research on coalition politics examines whether efforts to **build cross-party consensus** reduce the risk of policy reversals.",
+          "vi": "Nghiên cứu về chính trị liên minh xem xét liệu những nỗ lực xây dựng đồng thuận liên đảng có làm giảm nguy cơ đảo ngược chính sách hay không."
+        }
+      ],
+      "commonMistakes": "Tránh viết 'general consensus' kèm theo vì 'consensus' đã hàm ý sự đồng thuận chung.",
+      "relatedCollocations": [
+        "forge consensus",
+        "political polarization",
+        "legislative gridlock"
+      ],
+      "linkedVocabIds": [
+        "u01-v13-stability"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-01-politics",
+        "wf-03-democracy"
+      ]
+    },
+    {
+      "id": "u01-c07",
+      "collocation": "political stability",
+      "pattern": "Adjective + Noun",
+      "topic": "Politics and Governance",
+      "cefr": "B2",
+      "ipaUk": "/pəˈlɪt.ɪ.kəl stəˈbɪl.ə.ti/",
+      "ipaUs": "/pəˈlɪt.ɪ.kəl stəˈbɪl.ə.t̬i/",
+      "meaningVi": "ổn định chính trị",
+      "definitionEn": "Durability of political institutions, orderly succession, and absence of systemic unrest.",
+      "grammarExplanationVi": "Tính từ 'political' bổ nghĩa cho danh từ không đếm được 'stability'; thường đi với 'maintain', 'promote', 'threaten'.",
+      "usageNotes": "Khái niệm nền tảng trong kinh tế chính trị và quản trị phát triển; cần phân biệt với 'regime durability'.",
+      "academicRegister": "Formal Academic / Political Economy",
+      "examples": [
+        {
+          "en": "Governments emphasize **political stability** to attract long-term manufacturing and infrastructure investment.",
+          "vi": "Chính phủ nhấn mạnh ổn định chính trị để thu hút đầu tư sản xuất và hạ tầng dài hạn."
+        },
+        {
+          "en": "Quantitative models treat **political stability** as both an outcome of institutional design and a predictor of growth.",
+          "vi": "Các mô hình định lượng coi ổn định chính trị vừa là kết quả của thiết kế thể chế vừa là biến dự báo tăng trưởng."
+        }
+      ],
+      "commonMistakes": "Không dùng 'political unstabilities' vì 'stability' thường không đếm được và dạng phủ định là 'political instability'.",
+      "relatedCollocations": [
+        "macroeconomic stability",
+        "institutional resilience",
+        "regime durability"
+      ],
+      "linkedVocabIds": [
+        "u01-v13-stability"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-01-politics",
+        "wf-11-stable"
+      ]
+    },
+    {
+      "id": "u01-c08",
+      "collocation": "politically feasible",
+      "pattern": "Adverb + Adjective",
+      "topic": "Politics and Governance",
+      "cefr": "C1",
+      "ipaUk": "/pəˈlɪt.ɪ.kli ˈfiː.zə.bəl/",
+      "ipaUs": "/pəˈlɪt.ə.kli ˈfiː.zə.bəl/",
+      "meaningVi": "khả thi về mặt chính trị",
+      "definitionEn": "Capable of gaining sufficient legislative, administrative, or public support to be enacted.",
+      "grammarExplanationVi": "Trạng từ 'politically' bổ nghĩa cho tính từ 'feasible'; thường đứng sau động từ liên kết ('be/remain/prove politically feasible').",
+      "usageNotes": "Dùng nhiều trong phân tích chính sách công để đối lập với 'technically optimal'.",
+      "academicRegister": "Formal Academic / Public Policy",
+      "examples": [
+        {
+          "en": "Reforms must be **politically feasible** as well as fiscally sound before entering the legislative calendar.",
+          "vi": "Các cải cách phải khả thi về mặt chính trị cũng như vững vàng về tài khóa trước khi đưa vào chương trình lập pháp."
+        },
+        {
+          "en": "Policy analysts evaluate whether phased compensation makes carbon pricing more **politically feasible**.",
+          "vi": "Các nhà phân tích chính sách đánh giá liệu bồi hoàn theo lộ trình có làm định giá carbon khả thi hơn về mặt chính trị hay không."
+        }
+      ],
+      "commonMistakes": "Không dùng 'political feasible' (thiếu hậu tố '-ly' của trạng từ bổ nghĩa cho tính từ).",
+      "relatedCollocations": [
+        "socially acceptable",
+        "fiscally sustainable",
+        "policy window"
+      ],
+      "linkedVocabIds": [
+        "u01-v01-governance"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-01-politics"
+      ]
+    },
+    {
+      "id": "u01-c09",
+      "collocation": "derive authority from",
+      "pattern": "Verb + Preposition",
+      "topic": "Political Power and Authority",
+      "cefr": "B2",
+      "ipaUk": "/dɪˈraɪv ɔːˈθɒr.ə.ti frɒm/",
+      "ipaUs": "/dɪˈraɪv əˈθɔːr.ə.t̬i frʌm/",
+      "meaningVi": "có được thẩm quyền từ",
+      "definitionEn": "To obtain legal mandate, legitimacy, or rulemaking power from a constitution, statute, or electorate.",
+      "grammarExplanationVi": "Cụm động từ + giới từ 'from' ('derive authority from [the constitution / popular mandate / delegated statutes]').",
+      "usageNotes": "Phổ biến trong hiến pháp học và lý thuyết nhà nước để chỉ nguồn gốc của quyền lực.",
+      "academicRegister": "Formal Academic / Legal-Political",
+      "examples": [
+        {
+          "en": "Regulatory agencies **derive authority from** enabling statutes passed by the national assembly.",
+          "vi": "Các cơ quan điều tiết có được thẩm quyền từ các đạo luật trao quyền do quốc hội thông qua."
+        },
+        {
+          "en": "Weberian scholarship distinguishes regimes that **derive authority from** legal-rational norms from charismatic rule.",
+          "vi": "Học thuật Weber phân biệt các chế độ có thẩm quyền từ chuẩn mực pháp lý - duy lý với sự cai trị mang tính lôi cuốn."
+        }
+      ],
+      "commonMistakes": "Không dùng 'derive authority of'; giới từ chuẩn là 'from'.",
+      "relatedCollocations": [
+        "vest authority in",
+        "statutory mandate",
+        "constitutional basis"
+      ],
+      "linkedVocabIds": [
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-14-authority"
+      ]
+    },
+    {
+      "id": "u01-c10",
+      "collocation": "legitimacy deficit",
+      "pattern": "Noun + Noun",
+      "topic": "Democracy and Legitimacy",
+      "cefr": "C1",
+      "ipaUk": "/ləˈdʒɪt.ə.mə.si ˈdef.ɪ.sɪt/",
+      "ipaUs": "/ləˈdʒɪt.ə.mə.si ˈdef.ə.sɪt/",
+      "meaningVi": "thâm hụt tính chính danh",
+      "definitionEn": "A perceived shortfall in democratic representation, responsiveness, or normative acceptance of an institution.",
+      "grammarExplanationVi": "Cụm danh từ đếm được ('a legitimacy deficit', 'address/narrow a legitimacy deficit').",
+      "usageNotes": "Thường dùng khi bàn về khoảng cách giữa quyết định của cơ quan kỹ trị/siêu quốc gia và kỳ vọng của cử tri.",
+      "academicRegister": "Formal Academic / Governance Studies",
+      "examples": [
+        {
+          "en": "Critics warned of a **legitimacy deficit** when major zoning plans bypassed public consultations.",
+          "vi": "Giới phê bình cảnh báo về thâm hụt tính chính danh khi các quy hoạch lớn bỏ qua tham vấn công chúng."
+        },
+        {
+          "en": "Recent articles examine whether parliamentary oversight narrows the **legitimacy deficit** of independent regulators.",
+          "vi": "Các bài báo gần đây xem xét liệu giám sát nghị viện có thu hẹp thâm hụt tính chính danh của cơ quan điều tiết độc lập hay không."
+        }
+      ],
+      "commonMistakes": "Không viết 'legitimacy deficiency' khi nói về thuật ngữ chuyên ngành 'legitimacy deficit'.",
+      "relatedCollocations": [
+        "representation gap",
+        "democratic deficit",
+        "output legitimacy"
+      ],
+      "linkedVocabIds": [
+        "u01-v02-legitimacy"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-04-legitimate"
+      ]
+    },
+    {
+      "id": "u01-c11",
+      "collocation": "claim a mandate for",
+      "pattern": "Verb + Preposition",
+      "topic": "Political Power and Authority",
+      "cefr": "B2",
+      "ipaUk": "/kleɪm ə ˈmæn.deɪt fɔːr/",
+      "ipaUs": "/kleɪm ə ˈmæn.deɪt fɔːr/",
+      "meaningVi": "tuyên bố nhận được ủy nhiệm cho",
+      "definitionEn": "To assert voter or institutional authorization to pursue specific policies or reforms.",
+      "grammarExplanationVi": "Động từ 'claim' + tân ngữ 'a mandate' + giới từ 'for' (hoặc mệnh đề 'to + V').",
+      "usageNotes": "Cần giữ tính trung tính phân tích khi trích dẫn lập luận của các phe phái chính trị.",
+      "academicRegister": "Formal Academic / Political Discourse",
+      "examples": [
+        {
+          "en": "Following the election, the incoming cabinet sought to **claim a mandate for** administrative modernization.",
+          "vi": "Sau bầu cử, nội các mới tìm cách tuyên bố nhận được ủy nhiệm cho hiện đại hóa hành chính."
+        },
+        {
+          "en": "Electoral studies caution that executives often **claim a mandate for** contested bills beyond voter turnout signals.",
+          "vi": "Các nghiên cứu bầu cử lưu ý rằng hành pháp thường tuyên bố ủy nhiệm cho các dự luật gây tranh cãi vượt ngoài tín hiệu cử tri."
+        }
+      ],
+      "commonMistakes": "Không nhầm 'mandate' (ủy nhiệm/nhiệm kỳ) với 'manuscript' hay dùng sai giới từ 'claim a mandate on' trong ngữ cảnh chính sách.",
+      "relatedCollocations": [
+        "electoral mandate",
+        "renewed mandate",
+        "unfunded mandate"
+      ],
+      "linkedVocabIds": [
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-01-politics",
+        "wf-02-govern"
+      ]
+    },
+    {
+      "id": "u01-c12",
+      "collocation": "confidence in institutions",
+      "pattern": "Noun + Preposition",
+      "topic": "Democracy and Legitimacy",
+      "cefr": "B2",
+      "ipaUk": "/ˈkɒn.fɪ.dəns ɪn ˌɪn.stɪˈtʃuː.ʃənz/",
+      "ipaUs": "/ˈkɑːn.fə.dəns ɪn ˌɪn.stəˈtuː.ʃənz/",
+      "meaningVi": "niềm tin vào các thiết chế",
+      "definitionEn": "Public reliance on the fairness, competence, and durability of courts, parliaments, and agencies.",
+      "grammarExplanationVi": "Danh từ không đếm được 'confidence' + giới từ 'in' + danh từ số nhiều 'institutions'; thường đi với 'bolster', 'undermine', 'restore'.",
+      "usageNotes": "Là chỉ báo chuẩn trong các khảo sát quản trị công và đo lường vốn xã hội.",
+      "academicRegister": "Formal Academic / Sociology-Politics",
+      "examples": [
+        {
+          "en": "Prompt judicial remedies bolster **confidence in institutions** during periods of rapid economic transition.",
+          "vi": "Biện pháp khắc phục tư pháp kịp thời củng cố niềm tin vào các thiết chế trong giai đoạn chuyển đổi kinh tế nhanh."
+        },
+        {
+          "en": "Cross-national datasets link **confidence in institutions** to predictable rule enforcement and low petty bribery.",
+          "vi": "Các bộ dữ liệu xuyên quốc gia liên kết niềm tin vào các thiết chế với thực thi quy tắc có thể dự đoán và hối lộ vặt thấp."
+        }
+      ],
+      "commonMistakes": "Không dùng 'confidence to institutions' hoặc 'confidence on institutions'; giới từ bắt buộc là 'in'.",
+      "relatedCollocations": [
+        "erode public trust",
+        "institutional integrity",
+        "social capital"
+      ],
+      "linkedVocabIds": [
+        "u01-v01-governance"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-03-democracy"
+      ]
+    },
+    {
+      "id": "u01-c13",
+      "collocation": "hold officials accountable",
+      "pattern": "Other Academic Patterns",
+      "topic": "Public Accountability",
+      "cefr": "B2",
+      "ipaUk": "/həʊld əˈfɪʃ.əlz əˈkaʊn.tə.bəl/",
+      "ipaUs": "/hoʊld əˈfɪʃ.əlz əˈkaʊn.t̬ə.bəl/",
+      "meaningVi": "buộc quan chức chịu trách nhiệm giải trình",
+      "definitionEn": "To require public officeholders to justify their decisions and face legal or electoral consequences for misconduct.",
+      "grammarExplanationVi": "Cấu trúc 'hold + tân ngữ (officials / agencies / ministers) + tính từ (accountable)', thường đi kèm giới từ 'for' (nội dung trách nhiệm) và 'to' (cơ quan giám sát).",
+      "usageNotes": "Kết hợp từ chuẩn mực trong khoa học chính trị, hành chính công và báo cáo quản trị; có thể chuyển sang bị động 'officials are held accountable'.",
+      "academicRegister": "Formal Academic / Governance Studies",
+      "examples": [
+        {
+          "en": "Parliamentary committees **hold officials accountable** for budget overruns during public hearings.",
+          "vi": "Các ủy ban nghị viện buộc quan chức chịu trách nhiệm giải trình về tình trạng vượt dự toán ngân sách trong các phiên điều trần công khai."
+        },
+        {
+          "en": "Comparative governance research examines how independent audit offices **hold officials accountable** between election cycles.",
+          "vi": "Nghiên cứu quản trị so sánh xem xét cách các cơ quan kiểm toán độc lập buộc quan chức chịu trách nhiệm giải trình giữa các kỳ bầu cử."
+        }
+      ],
+      "commonMistakes": "Không dùng 'hold officials accountable of'. Dùng 'accountable for' để chỉ việc phải giải trình và 'accountable to' để chỉ người hoặc cơ quan có quyền yêu cầu giải trình.",
+      "relatedCollocations": [
+        "democratic accountability",
+        "accountable to the electorate",
+        "answerable for misconduct"
+      ],
+      "linkedVocabIds": [
+        "u01-v03-accountability",
+        "u01-v29-accountable"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-05-accountable"
+      ]
+    },
+    {
+      "id": "u01-c14",
+      "collocation": "enhance budgetary transparency",
+      "pattern": "Verb + Noun",
+      "topic": "Government Transparency",
+      "cefr": "C1",
+      "ipaUk": "/ɪnˈhɑːns ˈbʌdʒ.ɪ.tər.i trænˈspær.ən.si/",
+      "ipaUs": "/ɪnˈhæns ˈbʌdʒ.ə.ter.i trænˈsper.ən.si/",
+      "meaningVi": "nâng cao tính minh bạch ngân sách",
+      "definitionEn": "To improve the clarity, accessibility, and public disclosure of government revenue, expenditure, and debt data.",
+      "grammarExplanationVi": "Ngoại động từ 'enhance' kết hợp trực tiếp với cụm danh từ 'budgetary transparency' (hoặc biến thể 'fiscal transparency'); thường dùng sau 'measures to', 'reforms aimed at'.",
+      "usageNotes": "Thuật ngữ tiêu chuẩn của các tổ chức tài chính công và nghiên cứu cải cách ngân sách nhà nước.",
+      "academicRegister": "Formal Academic / Public Finance",
+      "examples": [
+        {
+          "en": "The finance ministry launched an open-data portal to **enhance budgetary transparency** across local governments.",
+          "vi": "Bộ Tài chính ra mắt cổng dữ liệu mở nhằm nâng cao tính minh bạch ngân sách ở các chính quyền địa phương."
+        },
+        {
+          "en": "Empirical studies indicate that rules designed to **enhance budgetary transparency** lower sovereign borrowing costs.",
+          "vi": "Các nghiên cứu thực nghiệm chỉ ra rằng những quy định nhằm nâng cao tính minh bạch ngân sách giúp giảm chi phí vay nợ chính phủ."
+        }
+      ],
+      "commonMistakes": "Không dùng 'increase budgetary transparencies' vì 'transparency' là danh từ không đếm được trong ngữ cảnh quản trị.",
+      "relatedCollocations": [
+        "fiscal openness",
+        "open contracting",
+        "disclose expenditure records"
+      ],
+      "linkedVocabIds": [
+        "u01-v04-transparency",
+        "u01-v38-transparently"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-06-transparent"
+      ]
+    },
+    {
+      "id": "u01-c15",
+      "collocation": "curb systemic corruption",
+      "pattern": "Verb + Noun",
+      "topic": "Corruption Prevention",
+      "cefr": "C1",
+      "ipaUk": "/kɜːb sɪˈstem.ɪk kəˈrʌp.ʃən/",
+      "ipaUs": "/kɝːb sɪˈstem.ɪk kəˈrʌp.ʃən/",
+      "meaningVi": "kiềm chế tham nhũng mang tính hệ thống",
+      "definitionEn": "To restrain and reduce entrenched, institutional patterns of bribery, patronage, and embezzlement.",
+      "grammarExplanationVi": "Ngoại động từ 'curb' đi trực tiếp với cụm danh từ 'systemic corruption'; thường dùng trong cụm mục đích 'efforts/reforms to curb systemic corruption'.",
+      "usageNotes": "Phân biệt 'systemic corruption' (tham nhũng ăn sâu vào hệ thống) với 'petty corruption' (tham nhũng vặt).",
+      "academicRegister": "Formal Academic / Anti-Corruption Policy",
+      "examples": [
+        {
+          "en": "Digitizing business licensing helped municipal authorities **curb systemic corruption** in permit approvals.",
+          "vi": "Số hóa cấp phép kinh doanh đã giúp chính quyền đô thị kiềm chế tham nhũng mang tính hệ thống trong phê duyệt giấy phép."
+        },
+        {
+          "en": "Policy scholars argue that civil service meritocracy is essential to **curb systemic corruption** over the long run.",
+          "vi": "Các học giả chính sách lập luận rằng chế độ công vụ trọng dụng nhân tài là thiết yếu để kiềm chế tham nhũng hệ thống trong dài hạn."
+        }
+      ],
+      "commonMistakes": "Tránh nhầm 'systemic' (thuộc toàn bộ hệ thống) với 'systematic' (có phương pháp, có trình tự).",
+      "relatedCollocations": [
+        "anti-corruption framework",
+        "combat grand corruption",
+        "deter corrupt practices"
+      ],
+      "linkedVocabIds": [
+        "u01-v09-corruption"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-07-corrupt"
+      ]
+    },
+    {
+      "id": "u01-c16",
+      "collocation": "conflict of interest",
+      "pattern": "Noun + Preposition",
+      "topic": "Public Integrity",
+      "cefr": "B2",
+      "ipaUk": "/ˈkɒn.flɪkt əv ˈɪn.trəst/",
+      "ipaUs": "/ˈkɑːn.flɪkt əv ˈɪn.trəst/",
+      "meaningVi": "xung đột lợi ích",
+      "definitionEn": "A situation in which a public official's private financial or personal ties could compromise impartial official duty.",
+      "grammarExplanationVi": "Cụm danh từ đếm được (số nhiều: 'conflicts of interest'); thường đi với các động từ 'disclose', 'avoid', 'prevent', 'manage', 'recuse oneself from'.",
+      "usageNotes": "Khái niệm pháp lý cốt lõi trong đạo đức công vụ, đấu thầu công và quy chế nghị viện.",
+      "academicRegister": "Formal Academic / Legal-Administrative",
+      "examples": [
+        {
+          "en": "Procurement rules require panel members to disclose any potential **conflict of interest** before evaluating bids.",
+          "vi": "Quy định mua sắm yêu cầu thành viên hội đồng kê khai mọi xung đột lợi ích tiềm ẩn trước khi đánh giá hồ sơ dự thầu."
+        },
+        {
+          "en": "Administrative law literature treats strict **conflict of interest** regulations as a primary safeguard of public integrity.",
+          "vi": "Tài liệu luật hành chính coi các quy định nghiêm ngặt về xung đột lợi ích là hàng rào bảo vệ hàng đầu của liêm chính công."
+        }
+      ],
+      "commonMistakes": "Dạng số nhiều chuẩn là 'conflicts of interest', không phải 'conflict of interests'.",
+      "relatedCollocations": [
+        "disclose financial ties",
+        "recusal rules",
+        "public integrity"
+      ],
+      "linkedVocabIds": [
+        "u01-v03-accountability",
+        "u01-v09-corruption"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-05-accountable",
+        "wf-07-corrupt"
+      ]
+    },
+    {
+      "id": "u01-c17",
+      "collocation": "abuse of entrusted power",
+      "pattern": "Noun + Preposition",
+      "topic": "Corruption Prevention",
+      "cefr": "C1",
+      "ipaUk": "/əˈbjuːs əv ɪnˈtrʌs.tɪd ˈpaʊ.ər/",
+      "ipaUs": "/əˈbjuːs əv ɪnˈtrʌs.tɪd ˈpaʊ.ɚ/",
+      "meaningVi": "lạm dụng quyền lực được giao phó",
+      "definitionEn": "The improper use of official authority or public office for private, partisan, or unlawful gain.",
+      "grammarExplanationVi": "Cụm danh từ không đếm được, thường xuất hiện trong định nghĩa pháp lý và học thuật về tham nhũng ('defined as the abuse of entrusted power for private gain').",
+      "usageNotes": "Đây là định nghĩa chuẩn quốc tế được sử dụng rộng rãi trong nghiên cứu quản trị và phòng, chống tham nhũng.",
+      "academicRegister": "Formal Academic / Legal-Institutional",
+      "examples": [
+        {
+          "en": "The anti-corruption statute penalizes any **abuse of entrusted power** involving public land allocation.",
+          "vi": "Đạo luật phòng, chống tham nhũng xử phạt mọi hành vi lạm dụng quyền lực được giao phó liên quan đến giao đất công."
+        },
+        {
+          "en": "International organizations define corruption broadly as the **abuse of entrusted power** for private benefit.",
+          "vi": "Các tổ chức quốc tế định nghĩa tham nhũng một cách khái quát là sự lạm dụng quyền lực được giao phó vì lợi ích tư."
+        }
+      ],
+      "commonMistakes": "Không viết 'abuse of trusted power'; tính từ phân từ chuẩn là 'entrusted' (được ủy thác/giao phó).",
+      "relatedCollocations": [
+        "misuse of public office",
+        "curb systemic corruption",
+        "administrative sanctions"
+      ],
+      "linkedVocabIds": [
+        "u01-v09-corruption",
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-07-corrupt",
+        "wf-14-authority"
+      ]
+    },
+    {
+      "id": "u01-c18",
+      "collocation": "whistleblower protection",
+      "pattern": "Noun + Noun",
+      "topic": "Anti-Corruption Measures",
+      "cefr": "B2",
+      "ipaUk": "/ˈwɪs.əlˌbləʊ.ər prəˈtek.ʃən/",
+      "ipaUs": "/ˈwɪs.əlˌbloʊ.ɚ prəˈtek.ʃən/",
+      "meaningVi": "bảo vệ người tố giác",
+      "definitionEn": "Legal and institutional safeguards shielding employees or citizens who report wrongdoing from retaliation.",
+      "grammarExplanationVi": "Cụm danh từ ghép (danh từ 'whistleblower' bổ nghĩa cho danh từ không đếm được 'protection'); thường đi với 'laws', 'mechanisms', 'strengthen', 'guarantee'.",
+      "usageNotes": "Thuật ngữ tiêu chuẩn trong cải cách hành chính, quản trị công ty nhà nước và công ước chống tham nhũng.",
+      "academicRegister": "Formal Academic / Legal-Policy",
+      "examples": [
+        {
+          "en": "Parliament passed legislation to strengthen **whistleblower protection** across state-owned enterprises.",
+          "vi": "Nghị viện thông qua đạo luật nhằm tăng cường bảo vệ người tố giác tại các doanh nghiệp nhà nước."
+        },
+        {
+          "en": "Comparative policy evaluations show that confidential reporting channels improve **whistleblower protection** outcomes.",
+          "vi": "Các đánh giá chính sách so sánh cho thấy kênh báo cáo bảo mật cải thiện hiệu quả bảo vệ người tố giác."
+        }
+      ],
+      "commonMistakes": "Viết liền 'whistleblower' (một từ) trong văn phong chính sách hiện đại; không dùng 'whistleblowers protections'.",
+      "relatedCollocations": [
+        "confidential reporting channel",
+        "retaliation safeguards",
+        "expose corrupt practices"
+      ],
+      "linkedVocabIds": [
+        "u01-v09-corruption",
+        "u01-v03-accountability"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-07-corrupt"
+      ]
+    },
+    {
+      "id": "u01-c19",
+      "collocation": "asset disclosure",
+      "pattern": "Noun + Noun",
+      "topic": "Anti-Corruption Measures",
+      "cefr": "C1",
+      "ipaUk": "/ˈæs.et dɪˈskləʊ.ʒər/",
+      "ipaUs": "/ˈæs.et dɪˈskloʊ.ʒɚ/",
+      "meaningVi": "kê khai tài sản",
+      "definitionEn": "Mandatory reporting of income, property, and financial liabilities by public officials to prevent illicit enrichment.",
+      "grammarExplanationVi": "Cụm danh từ ('asset' giữ số ít khi làm định ngữ cho 'disclosure'); thường dùng trong 'asset disclosure rules/regime/verification'.",
+      "usageNotes": "Biện pháp phòng ngừa tham nhũng phổ biến trong luật công vụ và quản trị liêm chính.",
+      "academicRegister": "Formal Academic / Public Administration",
+      "examples": [
+        {
+          "en": "Annual **asset disclosure** rules require senior civil servants to report real estate and equity holdings.",
+          "vi": "Quy định kê khai tài sản hằng năm yêu cầu công chức cấp cao báo cáo bất động sản và cổ phần nắm giữ."
+        },
+        {
+          "en": "Governance scholars note that **asset disclosure** regimes are effective only when paired with random verification.",
+          "vi": "Các học giả quản trị lưu ý rằng cơ chế kê khai tài sản chỉ hiệu quả khi đi kèm xác minh ngẫu nhiên."
+        }
+      ],
+      "commonMistakes": "Không viết 'assets disclosure' khi dùng làm cụm danh từ định ngữ.",
+      "relatedCollocations": [
+        "illicit enrichment",
+        "financial transparency",
+        "conflict of interest"
+      ],
+      "linkedVocabIds": [
+        "u01-v04-transparency",
+        "u01-v09-corruption"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-06-transparent",
+        "wf-07-corrupt"
+      ]
+    },
+    {
+      "id": "u01-c20",
+      "collocation": "institutional oversight",
+      "pattern": "Adjective + Noun",
+      "topic": "Institutional Oversight",
+      "cefr": "B2",
+      "ipaUk": "/ˌɪn.stɪˈtʃuː.ʃən.əl ˈəʊ.və.saɪt/",
+      "ipaUs": "/ˌɪn.stəˈtuː.ʃən.əl ˈoʊ.vɚ.saɪt/",
+      "meaningVi": "giám sát thiết chế",
+      "definitionEn": "Formal supervision and review of executive agencies by legislatures, courts, audit bodies, or ombudsmen.",
+      "grammarExplanationVi": "Tính từ 'institutional' đứng trước danh từ không đếm được 'oversight'; thường đi với 'strengthen', 'exercise', 'subject to'.",
+      "usageNotes": "Nhấn mạnh cơ chế kiểm soát nội bộ giữa các nhánh quyền lực nhà nước (horizontal accountability).",
+      "academicRegister": "Formal Academic / Political Science",
+      "examples": [
+        {
+          "en": "Stronger **institutional oversight** ensures emergency procurement funds are spent according to statutory criteria.",
+          "vi": "Giám sát thiết chế chặt chẽ hơn bảo đảm quỹ mua sắm khẩn cấp được chi đúng tiêu chí luật định."
+        },
+        {
+          "en": "Political scientists link weak **institutional oversight** to higher risks of regulatory capture.",
+          "vi": "Các nhà khoa học chính trị gắn sự yếu kém của giám sát thiết chế với nguy cơ thao túng điều tiết cao hơn."
+        }
+      ],
+      "commonMistakes": "Chú ý nghĩa của 'oversight' ở đây là 'sự giám sát', không phải 'sự bỏ sót' (nghĩa thông thường khác của từ này).",
+      "relatedCollocations": [
+        "parliamentary scrutiny",
+        "audit scrutiny",
+        "checks and balances"
+      ],
+      "linkedVocabIds": [
+        "u01-v23-scrutinize",
+        "u01-v03-accountability"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-13-institution",
+        "wf-05-accountable"
+      ]
+    },
+    {
+      "id": "u01-c21",
+      "collocation": "public integrity",
+      "pattern": "Adjective + Noun",
+      "topic": "Public Integrity",
+      "cefr": "B2",
+      "ipaUk": "/ˈpʌb.lɪk ɪnˈteɡ.rə.ti/",
+      "ipaUs": "/ˈpʌb.lɪk ɪnˈteɡ.rə.t̬i/",
+      "meaningVi": "liêm chính công",
+      "definitionEn": "Consistent alignment of public officials' conduct with shared ethical values, rules, and the public interest.",
+      "grammarExplanationVi": "Tính từ 'public' + danh từ không đếm được 'integrity'; thường xuất hiện trong 'public integrity framework/standards/system'.",
+      "usageNotes": "Thuật ngữ trọng tâm của OECD và các chương trình cải cách đạo đức công vụ hiện đại.",
+      "academicRegister": "Formal Academic / Public Ethics",
+      "examples": [
+        {
+          "en": "The commission adopted a national **public integrity** strategy covering procurement, lobbying, and civil service ethics.",
+          "vi": "Ủy ban thông qua chiến lược liêm chính công quốc gia bao quát mua sắm, vận động hành lang và đạo đức công vụ."
+        },
+        {
+          "en": "Research on **public integrity** emphasizes preventive norms alongside punitive anti-corruption statutes.",
+          "vi": "Nghiên cứu về liêm chính công nhấn mạnh các chuẩn mực phòng ngừa song hành cùng đạo luật xử phạt tham nhũng."
+        }
+      ],
+      "commonMistakes": "Không dùng dạng số nhiều 'public integrities'.",
+      "relatedCollocations": [
+        "ethical standards",
+        "conflict of interest",
+        "impartial administration"
+      ],
+      "linkedVocabIds": [
+        "u01-v03-accountability",
+        "u01-v09-corruption"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-05-accountable",
+        "wf-07-corrupt"
+      ]
+    },
+    {
+      "id": "u01-c22",
+      "collocation": "subject to audit scrutiny",
+      "pattern": "Other Academic Patterns",
+      "topic": "Institutional Oversight",
+      "cefr": "C1",
+      "ipaUk": "/ˈsʌb.dʒekt tuː ˈɔː.dɪt ˈskruː.tɪ.ni/",
+      "ipaUs": "/ˈsʌb.dʒekt tuː ˈɑː.dɪt ˈskruː.t̬ən.i/",
+      "meaningVi": "chịu sự thẩm tra kiểm toán",
+      "definitionEn": "Legally required to undergo rigorous financial and compliance examination by an independent audit body.",
+      "grammarExplanationVi": "Cụm tính từ 'subject to + cụm danh từ (audit scrutiny)' đứng sau động từ liên kết ('be/remain subject to audit scrutiny').",
+      "usageNotes": "Cấu trúc trang trọng trong luật ngân sách, quản lý doanh nghiệp nhà nước và báo cáo kiểm toán.",
+      "academicRegister": "Formal Academic / Public Audit",
+      "examples": [
+        {
+          "en": "All off-budget infrastructure funds remain **subject to audit scrutiny** by the state audit office.",
+          "vi": "Mọi quỹ hạ tầng ngoài ngân sách đều phải chịu sự thẩm tra kiểm toán của cơ quan kiểm toán nhà nước."
+        },
+        {
+          "en": "Public finance scholars argue that state guarantees should be **subject to audit scrutiny** to contain fiscal risks.",
+          "vi": "Các học giả tài chính công lập luận rằng bảo lãnh nhà nước cần chịu sự thẩm tra kiểm toán để kiểm soát rủi ro tài khóa."
+        }
+      ],
+      "commonMistakes": "Không viết 'subjected of audit scrutiny'; giới từ chuẩn sau 'subject' là 'to'.",
+      "relatedCollocations": [
+        "parliamentary scrutiny",
+        "independent audit",
+        "fiscal accountability"
+      ],
+      "linkedVocabIds": [
+        "u01-v23-scrutinize",
+        "u01-v03-accountability"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-05-accountable"
+      ]
+    },
+    {
+      "id": "u01-c23",
+      "collocation": "foster fiscal openness",
+      "pattern": "Verb + Noun",
+      "topic": "Government Transparency",
+      "cefr": "C1",
+      "ipaUk": "/ˈfɒs.tər ˈfɪs.kəl ˈəʊp.ən.nəs/",
+      "ipaUs": "/ˈfɑː.stɚ ˈfɪs.kəl ˈoʊ.pən.nəs/",
+      "meaningVi": "thúc đẩy sự công khai tài khóa",
+      "definitionEn": "To encourage and institutionalize accessible public reporting of tax collection, budget allocations, and spending.",
+      "grammarExplanationVi": "Ngoại động từ 'foster' kết hợp với cụm danh từ 'fiscal openness'; thường dùng để chỉ mục tiêu cải cách thể chế dài hạn.",
+      "usageNotes": "'Foster' mang sắc thái nuôi dưỡng, tạo điều kiện bền vững hơn 'force'.",
+      "academicRegister": "Formal Academic / Fiscal Governance",
+      "examples": [
+        {
+          "en": "Citizen budget guides were published to **foster fiscal openness** at the provincial level.",
+          "vi": "Cẩm nang ngân sách dành cho công dân được công bố nhằm thúc đẩy sự công khai tài khóa ở cấp tỉnh."
+        },
+        {
+          "en": "Cross-country panel studies find that reforms that **foster fiscal openness** improve tax compliance.",
+          "vi": "Các nghiên cứu dữ liệu bảng xuyên quốc gia nhận thấy những cải cách thúc đẩy công khai tài khóa cải thiện tuân thủ thuế."
+        }
+      ],
+      "commonMistakes": "Phân biệt 'fiscal' (thuộc ngân sách/thuế khóa nhà nước) với 'physical' (vật chất/thể chất).",
+      "relatedCollocations": [
+        "enhance budgetary transparency",
+        "public expenditure tracking",
+        "open budgeting"
+      ],
+      "linkedVocabIds": [
+        "u01-v04-transparency",
+        "u01-v38-transparently"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-06-transparent"
+      ]
+    },
+    {
+      "id": "u01-c24",
+      "collocation": "deter corrupt practices",
+      "pattern": "Verb + Noun",
+      "topic": "Anti-Corruption Measures",
+      "cefr": "B2",
+      "ipaUk": "/dɪˈtɜː kəˈrʌpt ˈpræk.tɪ.sɪz/",
+      "ipaUs": "/dɪˈtɝː kəˈrʌpt ˈpræk.tɪ.sɪz/",
+      "meaningVi": "răn đe các hành vi tham nhũng",
+      "definitionEn": "To discourage bribery, kickbacks, and nepotism through credible detection and proportionate sanctions.",
+      "grammarExplanationVi": "Ngoại động từ 'deter' đi trực tiếp với cụm danh từ số nhiều 'corrupt practices'; có thể dùng 'deter officials from engaging in corrupt practices'.",
+      "usageNotes": "'Deter' tập trung vào tác dụng phòng ngừa trước khi vi phạm xảy ra, khác với 'punish' (xử phạt sau khi vi phạm).",
+      "academicRegister": "Formal Academic / Criminal & Administrative Policy",
+      "examples": [
+        {
+          "en": "Mandatory e-procurement auctions **deter corrupt practices** by removing face-to-face bid handling.",
+          "vi": "Đấu thầu điện tử bắt buộc răn đe các hành vi tham nhũng nhờ loại bỏ khâu tiếp nhận hồ sơ trực tiếp."
+        },
+        {
+          "en": "Criminological and governance studies show that certainty of detection helps **deter corrupt practices** more than severe statutory penalties alone.",
+          "vi": "Các nghiên cứu tội phạm học và quản trị cho thấy tính chắc chắn của việc phát hiện giúp răn đe hành vi tham nhũng hiệu quả hơn mức phạt luật định nặng đơn thuần."
+        }
+      ],
+      "commonMistakes": "Không nhầm 'deter' (răn đe) với 'defer' (trì hoãn).",
+      "relatedCollocations": [
+        "curb systemic corruption",
+        "whistleblower protection",
+        "enforceable sanctions"
+      ],
+      "linkedVocabIds": [
+        "u01-v09-corruption"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-07-corrupt"
+      ]
+    },
+    {
+      "id": "u01-c25",
+      "collocation": "strengthen regulatory oversight",
+      "pattern": "Verb + Noun",
+      "topic": "Regulatory Oversight",
+      "cefr": "B2",
+      "ipaUk": "/ˈstreŋ.θən ˈreɡ.jə.leɪ.tər.i ˈəʊ.və.saɪt/",
+      "ipaUs": "/ˈstreŋ.θən ˈreɡ.jə.lə.tɔːr.i ˈoʊ.vɚ.saɪt/",
+      "meaningVi": "tăng cường giám sát pháp quy",
+      "definitionEn": "To reinforce the capacity and authority of supervisory bodies to monitor compliance with statutory rules.",
+      "grammarExplanationVi": "Ngoại động từ 'strengthen' đi trực tiếp với cụm danh từ 'regulatory oversight' (danh từ 'oversight' không đếm được). Thường dùng sau các cấu trúc mục đích như 'measures to', 'reforms aimed at', hoặc với động từ khuyết thiếu 'must/should'.",
+      "usageNotes": "Chuẩn mực trong phân tích tài chính công, quản lý thị trường và cải cách cơ quan điều tiết; mang sắc thái thể chế trung tính.",
+      "academicRegister": "Formal Academic / Regulatory Policy",
+      "examples": [
+        {
+          "en": "Parliament amended the banking act to **strengthen regulatory oversight** over systemic financial institutions.",
+          "vi": "Nghị viện sửa đổi luật ngân hàng nhằm tăng cường giám sát pháp quy đối với các định chế tài chính có tính hệ thống."
+        },
+        {
+          "en": "Comparative policy studies examine how independent commissions **strengthen regulatory oversight** without stifling market competition.",
+          "vi": "Các nghiên cứu chính sách so sánh xem xét cách những ủy ban độc lập tăng cường giám sát pháp quy mà không bóp nghẹt cạnh tranh thị trường."
+        }
+      ],
+      "commonMistakes": "Không dùng 'strengthen regulatory oversights' vì 'oversight' mang nghĩa sự giám sát là danh từ không đếm được.",
+      "relatedCollocations": [
+        "institutional oversight",
+        "prudential regulation",
+        "enforce compliance"
+      ],
+      "linkedVocabIds": [
+        "u01-v10-regulation",
+        "u01-v23-scrutinize"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-08-regulate"
+      ]
+    },
+    {
+      "id": "u01-c26",
+      "collocation": "regulatory capture",
+      "pattern": "Adjective + Noun",
+      "topic": "Government Regulation",
+      "cefr": "C1",
+      "ipaUk": "/ˈreɡ.jə.leɪ.tər.i ˈkæp.tʃər/",
+      "ipaUs": "/ˈreɡ.jə.lə.tɔːr.i ˈkæp.tʃɚ/",
+      "meaningVi": "sự thao túng cơ quan điều tiết",
+      "definitionEn": "A form of institutional failure in which a regulatory agency advances the commercial or special interests of the sector it is charged with supervising.",
+      "grammarExplanationVi": "Cụm danh từ không đếm được ('regulatory' bổ nghĩa cho 'capture'). Thường làm chủ ngữ hoặc tân ngữ sau các động từ 'prevent', 'mitigate', 'risk', 'exhibit'.",
+      "usageNotes": "Thuật ngữ kinh điển trong kinh tế chính trị và luật hành chính; giải thích vì sao các cơ quan giám sát đôi khi thiên vị doanh nghiệp đương nhiệm.",
+      "academicRegister": "Formal Academic / Political Economy",
+      "examples": [
+        {
+          "en": "Cooling-off periods for former officials were introduced to prevent **regulatory capture** in the telecommunications sector.",
+          "vi": "Thời gian chờ đối với cựu quan chức được áp dụng nhằm ngăn chặn sự thao túng cơ quan điều tiết trong lĩnh vực viễn thông."
+        },
+        {
+          "en": "Public choice scholarship attributes **regulatory capture** to concentrated industry lobbying versus diffuse public interests.",
+          "vi": "Học thuật lựa chọn công lý giải sự thao túng cơ quan điều tiết xuất phát từ vận động hành lang tập trung của ngành đối lập với lợi ích công chúng phân tán."
+        }
+      ],
+      "commonMistakes": "Không dịch thành 'bắt giữ quy định'; đây là thuật ngữ chuyên ngành chỉ việc nhóm lợi ích chi phối cơ quan quản lý.",
+      "relatedCollocations": [
+        "conflict of interest",
+        "institutional autonomy",
+        "regulatory framework"
+      ],
+      "linkedVocabIds": [
+        "u01-v10-regulation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-08-regulate",
+        "wf-13-institution"
+      ]
+    },
+    {
+      "id": "u01-c27",
+      "collocation": "spearhead institutional reform",
+      "pattern": "Verb + Noun",
+      "topic": "Institutional Reform",
+      "cefr": "C1",
+      "ipaUk": "/ˈspɪə.hed ˌɪn.stɪˈtʃuː.ʃən.əl rɪˈfɔːm/",
+      "ipaUs": "/ˈspɪr.hed ˌɪn.stəˈtuː.ʃən.əl rɪˈfɔːrm/",
+      "meaningVi": "dẫn dắt cải cách thiết chế",
+      "definitionEn": "To lead and drive forward comprehensive structural changes in state organs, legal frameworks, or governance rules.",
+      "grammarExplanationVi": "Ngoại động từ 'spearhead' kết hợp trực tiếp với cụm danh từ 'institutional reform' (có thể dùng dạng số nhiều 'reforms' khi chỉ nhiều chương trình cụ thể).",
+      "usageNotes": "Mang sắc thái chủ động, nhấn mạnh vai trò tiên phong của ủy ban cải cách, nội các hoặc liên minh chính sách.",
+      "academicRegister": "Formal Academic / Comparative Governance",
+      "examples": [
+        {
+          "en": "A cross-ministry task force was appointed to **spearhead institutional reform** ahead of fiscal decentralization.",
+          "vi": "Một tổ công tác liên bộ được bổ nhiệm để dẫn dắt cải cách thiết chế trước khi phân cấp tài khóa."
+        },
+        {
+          "en": "Historical institutionalists analyze how reform coalitions **spearhead institutional reform** during critical junctures.",
+          "vi": "Các nhà thể chế học lịch sử phân tích cách những liên minh cải cách dẫn dắt cải cách thiết chế trong các bước ngoặt quan trọng."
+        }
+      ],
+      "commonMistakes": "Không viết 'spearhead to institutional reform' vì 'spearhead' là ngoại động từ đi thẳng với tân ngữ.",
+      "relatedCollocations": [
+        "structural reform",
+        "institutional capacity",
+        "reform agenda"
+      ],
+      "linkedVocabIds": [
+        "u01-v21-institutionalize",
+        "u01-v24-consolidate"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-10-reform",
+        "wf-13-institution"
+      ]
+    },
+    {
+      "id": "u01-c28",
+      "collocation": "streamline bureaucratic procedures",
+      "pattern": "Verb + Noun",
+      "topic": "Administrative Reform",
+      "cefr": "B2",
+      "ipaUk": "/ˈstriːm.laɪn ˌbjʊə.rəˈkræt.ɪk prəˈsiː.dʒəz/",
+      "ipaUs": "/ˈstriːm.laɪn ˌbjʊr.əˈkræt̬.ɪk prəˈsiː.dʒɚz/",
+      "meaningVi": "tinh gọn thủ tục hành chính",
+      "definitionEn": "To simplify and accelerate administrative workflows by eliminating redundant steps, approvals, and paperwork.",
+      "grammarExplanationVi": "Ngoại động từ 'streamline' đi trực tiếp với cụm danh từ số nhiều 'bureaucratic procedures'; thường dùng trong văn bản cải cách hành chính công.",
+      "usageNotes": "Trung tính và chuyên nghiệp hơn cụm khẩu ngữ 'cut red tape', phù hợp cho bài nghiên cứu và báo cáo chính sách.",
+      "academicRegister": "Formal Academic / Public Administration",
+      "examples": [
+        {
+          "en": "Municipal one-stop centers **streamline bureaucratic procedures** for business registration and construction permits.",
+          "vi": "Các trung tâm một cửa đô thị tinh gọn thủ tục hành chính trong đăng ký doanh nghiệp và cấp phép xây dựng."
+        },
+        {
+          "en": "Public administration evaluations measure whether e-government portals genuinely **streamline bureaucratic procedures** or merely digitize delays.",
+          "vi": "Các đánh giá hành chính công đo lường liệu cổng chính phủ điện tử có thực sự tinh gọn thủ tục hành chính hay chỉ số hóa sự chậm trễ."
+        }
+      ],
+      "commonMistakes": "Không viết 'streamline bureaucracy procedures'; phải dùng tính từ 'bureaucratic' trước danh từ 'procedures'.",
+      "relatedCollocations": [
+        "administrative burden",
+        "one-stop service delivery",
+        "civil service modernization"
+      ],
+      "linkedVocabIds": [
+        "u01-v11-bureaucracy"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c29",
+      "collocation": "broaden civic participation",
+      "pattern": "Verb + Noun",
+      "topic": "Political Participation",
+      "cefr": "B2",
+      "ipaUk": "/ˈbrɔː.dən ˈsɪv.ɪk pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+      "ipaUs": "/ˈbrɑː.dən ˈsɪv.ɪk pɑːrˌtɪs.əˈpeɪ.ʃən/",
+      "meaningVi": "mở rộng sự tham gia công dân",
+      "definitionEn": "To expand opportunities for diverse social groups to engage in public consultations, elections, and community governance.",
+      "grammarExplanationVi": "Ngoại động từ 'broaden' đi với cụm danh từ không đếm được 'civic participation'; có thể mở rộng bằng 'in + danh từ' hoặc 'among + nhóm đối tượng'.",
+      "usageNotes": "Nhấn mạnh tính bao trùm (inclusiveness) của các cơ chế tham vấn và đời sống dân sự.",
+      "academicRegister": "Formal Academic / Political Sociology",
+      "examples": [
+        {
+          "en": "Local councils held evening town halls to **broaden civic participation** among working residents.",
+          "vi": "Hội đồng địa phương tổ chức đối thoại buổi tối nhằm mở rộng sự tham gia công dân trong nhóm cư dân đi làm."
+        },
+        {
+          "en": "Democratic theorists investigate which institutional designs **broaden civic participation** without privileging organized lobbies.",
+          "vi": "Các nhà lý thuyết dân chủ nghiên cứu thiết kế thể chế nào mở rộng sự tham gia công dân mà không ưu ái các nhóm vận động có tổ chức."
+        }
+      ],
+      "commonMistakes": "Không dùng 'broaden civic participations' vì 'participation' không dùng ở dạng số nhiều trong ngữ cảnh này.",
+      "relatedCollocations": [
+        "foster civic engagement",
+        "voter turnout",
+        "inclusive governance"
+      ],
+      "linkedVocabIds": [
+        "u01-v12-participation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-12-participate"
+      ]
+    },
+    {
+      "id": "u01-c30",
+      "collocation": "participatory decision-making",
+      "pattern": "Adjective + Noun",
+      "topic": "Participatory Governance",
+      "cefr": "C1",
+      "ipaUk": "/pɑːˌtɪs.ɪˈpeɪ.tər.i dɪˈsɪʒ.ənˌmeɪ.kɪŋ/",
+      "ipaUs": "/pɑːrˌtɪs.əˈpə.tɔːr.i dɪˈsɪʒ.ənˌmeɪ.kɪŋ/",
+      "meaningVi": "ra quyết định có sự tham gia",
+      "definitionEn": "A governance approach that incorporates structured citizen and stakeholder input before public choices are finalized.",
+      "grammarExplanationVi": "Tính từ 'participatory' đứng trước danh từ ghép không đếm được 'decision-making'; thường đi sau 'through', 'institutionalize', 'adopt'.",
+      "usageNotes": "Thuật ngữ chuẩn trong quản trị địa phương, quy hoạch đô thị và phát triển cộng đồng.",
+      "academicRegister": "Formal Academic / Governance Studies",
+      "examples": [
+        {
+          "en": "The urban renewal board adopted **participatory decision-making** to align zoning revisions with neighborhood needs.",
+          "vi": "Ban chỉnh trang đô thị áp dụng cơ chế ra quyết định có sự tham gia nhằm gắn điều chỉnh quy hoạch với nhu cầu khu dân cư."
+        },
+        {
+          "en": "Case studies suggest that **participatory decision-making** enhances policy compliance when citizen recommendations receive formal feedback.",
+          "vi": "Các nghiên cứu tình huống gợi ý rằng ra quyết định có sự tham gia nâng cao sự tuân thủ chính sách khi kiến nghị của người dân nhận được phản hồi chính thức."
+        }
+      ],
+      "commonMistakes": "Giữ dấu gạch nối trong 'decision-making' khi dùng như danh từ ghép học thuật.",
+      "relatedCollocations": [
+        "participatory budgeting",
+        "deliberative democracy",
+        "stakeholder consultation"
+      ],
+      "linkedVocabIds": [
+        "u01-v12-participation",
+        "u01-v17-deliberation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-12-participate"
+      ]
+    },
+    {
+      "id": "u01-c31",
+      "collocation": "alleviate regulatory burden",
+      "pattern": "Verb + Noun",
+      "topic": "Government Regulation",
+      "cefr": "C1",
+      "ipaUk": "/əˈliː.vi.eɪt ˈreɡ.jə.leɪ.tər.i ˈbɜː.dən/",
+      "ipaUs": "/əˈliː.vi.eɪt ˈreɡ.jə.lə.tɔːr.i ˈbɝː.dən/",
+      "meaningVi": "giảm nhẹ gánh nặng pháp quy",
+      "definitionEn": "To reduce unnecessary compliance costs, overlapping reporting duties, and administrative friction imposed by rules.",
+      "grammarExplanationVi": "Ngoại động từ 'alleviate' kết hợp với cụm danh từ 'regulatory burden' (có thể dùng 'the regulatory burden on [small enterprises]').",
+      "usageNotes": "Thường xuất hiện trong đánh giá tác động quy định (Regulatory Impact Assessment – RIA).",
+      "academicRegister": "Formal Academic / Regulatory Economics",
+      "examples": [
+        {
+          "en": "Consolidated tax filings were introduced to **alleviate regulatory burden** on small and medium enterprises.",
+          "vi": "Hồ sơ khai thuế hợp nhất được áp dụng nhằm giảm nhẹ gánh nặng pháp quy cho doanh nghiệp nhỏ và vừa."
+        },
+        {
+          "en": "Policy researchers evaluate how governments **alleviate regulatory burden** while preserving environmental and safety standards.",
+          "vi": "Các nhà nghiên cứu chính sách đánh giá cách chính phủ giảm nhẹ gánh nặng pháp quy trong khi vẫn giữ vững tiêu chuẩn môi trường và an toàn."
+        }
+      ],
+      "commonMistakes": "Phân biệt 'alleviate regulatory burden' (giảm gánh nặng tuân thủ) với 'deregulation' (nới lỏng hoặc bãi bỏ một số quy định).",
+      "relatedCollocations": [
+        "compliance costs",
+        "proportionate regulation",
+        "regulatory impact assessment"
+      ],
+      "linkedVocabIds": [
+        "u01-v10-regulation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-08-regulate"
+      ]
+    },
+    {
+      "id": "u01-c32",
+      "collocation": "overhaul administrative structures",
+      "pattern": "Verb + Noun",
+      "topic": "Administrative Reform",
+      "cefr": "C1",
+      "ipaUk": "/ˌəʊ.vəˈhɔːl ədˈmɪn.ɪ.strə.tɪv ˈstrʌk.tʃəz/",
+      "ipaUs": "/ˌoʊ.vɚˈhɑːl ədˈmɪn.ə.streɪ.t̬ɪv ˈstrʌk.tʃɚz/",
+      "meaningVi": "cải tổ toàn diện cơ cấu hành chính",
+      "definitionEn": "To thoroughly reorganize public agencies, reporting lines, and functional mandates to eliminate overlap.",
+      "grammarExplanationVi": "Ngoại động từ 'overhaul' đi trực tiếp với cụm danh từ số nhiều 'administrative structures'; nhấn mạnh sự tái cấu trúc sâu rộng hơn điều chỉnh nhỏ lẻ.",
+      "usageNotes": "Phù hợp khi mô tả hợp nhất bộ ngành, tinh gọn bộ máy hoặc tái phân bổ thẩm quyền giữa các cấp.",
+      "academicRegister": "Formal Academic / Public Management",
+      "examples": [
+        {
+          "en": "The incoming administration pledged to **overhaul administrative structures** and merge overlapping inspectorates.",
+          "vi": "Chính quyền mới cam kết cải tổ toàn diện cơ cấu hành chính và hợp nhất các cơ quan thanh tra chồng chéo."
+        },
+        {
+          "en": "Comparative public management studies examine why efforts to **overhaul administrative structures** require clear transition budgets.",
+          "vi": "Các nghiên cứu quản lý công so sánh xem xét vì sao nỗ lực cải tổ toàn diện cơ cấu hành chính đòi hỏi ngân sách chuyển tiếp rõ ràng."
+        }
+      ],
+      "commonMistakes": "Không dùng 'overhaul on administrative structures'; 'overhaul' là ngoại động từ trực tiếp.",
+      "relatedCollocations": [
+        "consolidate ministries",
+        "civil service reform",
+        "administrative decentralization"
+      ],
+      "linkedVocabIds": [
+        "u01-v11-bureaucracy",
+        "u01-v24-consolidate"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-10-reform",
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c33",
+      "collocation": "foster civic engagement",
+      "pattern": "Verb + Noun",
+      "topic": "Political Participation",
+      "cefr": "B2",
+      "ipaUk": "/ˈfɒs.tər ˈsɪv.ɪk ɪnˈɡeɪdʒ.mənt/",
+      "ipaUs": "/ˈfɑː.stɚ ˈsɪv.ɪk ɪnˈɡeɪdʒ.mənt/",
+      "meaningVi": "thúc đẩy sự gắn kết công dân",
+      "definitionEn": "To encourage sustained citizen involvement in public affairs, community initiatives, and policy dialogue.",
+      "grammarExplanationVi": "Ngoại động từ 'foster' đi trực tiếp với cụm danh từ không đếm được 'civic engagement'; thường xuất hiện trong các chương trình giáo dục công dân và quản trị địa phương.",
+      "usageNotes": "'Civic engagement' bao quát rộng hơn bầu cử, bao gồm cả hoạt động cộng đồng, giám sát xã hội và đối thoại chính sách.",
+      "academicRegister": "Formal Academic / Civic Studies",
+      "examples": [
+        {
+          "en": "Municipal youth councils were established to **foster civic engagement** and gather feedback on education policy.",
+          "vi": "Hội đồng thanh niên đô thị được thành lập nhằm thúc đẩy sự gắn kết công dân và thu thập phản hồi về chính sách giáo dục."
+        },
+        {
+          "en": "Political socialization research explores how transparent local institutions **foster civic engagement** across generations.",
+          "vi": "Nghiên cứu xã hội hóa chính trị khám phá cách các thiết chế địa phương minh bạch thúc đẩy sự gắn kết công dân qua các thế hệ."
+        }
+      ],
+      "commonMistakes": "Không dùng 'foster civic engagements' ở dạng số nhiều.",
+      "relatedCollocations": [
+        "broaden civic participation",
+        "social capital",
+        "public consultation"
+      ],
+      "linkedVocabIds": [
+        "u01-v12-participation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-12-participate"
+      ]
+    },
+    {
+      "id": "u01-c34",
+      "collocation": "participatory budgeting",
+      "pattern": "Adjective + Noun",
+      "topic": "Participatory Governance",
+      "cefr": "C1",
+      "ipaUk": "/pɑːˌtɪs.ɪˈpeɪ.tər.i ˈbʌdʒ.ɪ.tɪŋ/",
+      "ipaUs": "/pɑːrˌtɪs.əˈpə.tɔːr.i ˈbʌdʒ.ə.t̬ɪŋ/",
+      "meaningVi": "ngân sách có sự tham gia",
+      "definitionEn": "A democratic governance mechanism in which citizens directly deliberate and vote on how a portion of public funds is allocated.",
+      "grammarExplanationVi": "Tính từ 'participatory' bổ nghĩa cho danh động từ không đếm được 'budgeting'; thường làm chủ ngữ hoặc tân ngữ sau 'pilot', 'adopt', 'evaluate'.",
+      "usageNotes": "Khái niệm kinh điển trong quản trị đô thị hiện đại, khởi nguồn từ Porto Alegre và được nhân rộng toàn cầu.",
+      "academicRegister": "Formal Academic / Public Finance & Governance",
+      "examples": [
+        {
+          "en": "Several district councils piloted **participatory budgeting** to let residents prioritize neighborhood infrastructure repairs.",
+          "vi": "Một số hội đồng quận thí điểm ngân sách có sự tham gia để cư dân ưu tiên sửa chữa hạ tầng khu dân cư."
+        },
+        {
+          "en": "Empirical evaluations of **participatory budgeting** show higher tax morale when funded projects are completed on schedule.",
+          "vi": "Các đánh giá thực nghiệm về ngân sách có sự tham gia cho thấy ý thức nộp thuế cao hơn khi các dự án được tài trợ hoàn thành đúng tiến độ."
+        }
+      ],
+      "commonMistakes": "Không dùng 'participant budgeting'; tính từ chuẩn là 'participatory'.",
+      "relatedCollocations": [
+        "participatory decision-making",
+        "fiscal transparency",
+        "citizen assemblies"
+      ],
+      "linkedVocabIds": [
+        "u01-v12-participation",
+        "u01-v04-transparency"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-12-participate"
+      ]
+    },
+    {
+      "id": "u01-c35",
+      "collocation": "engage in public deliberation",
+      "pattern": "Verb + Preposition",
+      "topic": "Participatory Governance",
+      "cefr": "C1",
+      "ipaUk": "/ɪnˈɡeɪdʒ ɪn ˈpʌb.lɪk dɪˌlɪb.ərˈeɪ.ʃən/",
+      "ipaUs": "/ɪnˈɡeɪdʒ ɪn ˈpʌb.lɪk dɪˌlɪb.əˈreɪ.ʃən/",
+      "meaningVi": "tham gia thảo luận công khai có cân nhắc",
+      "definitionEn": "To participate in reasoned, evidence-based collective discussion on policy choices prior to decision-making.",
+      "grammarExplanationVi": "Nội động từ 'engage' + giới từ 'in' + cụm danh từ không đếm được 'public deliberation'; không dùng giới từ 'with' khi chỉ một tiến trình thảo luận.",
+      "usageNotes": "Khái niệm trọng tâm của lý thuyết dân chủ thảo luận (deliberative democracy).",
+      "academicRegister": "Formal Academic / Political Theory",
+      "examples": [
+        {
+          "en": "Citizens' assemblies invite randomly selected residents to **engage in public deliberation** over climate adaptation plans.",
+          "vi": "Các hội đồng công dân mời cư dân được chọn ngẫu nhiên tham gia thảo luận công khai có cân nhắc về kế hoạch thích ứng khí hậu."
+        },
+        {
+          "en": "Deliberative theorists argue that citizens who **engage in public deliberation** develop more nuanced policy preferences.",
+          "vi": "Các nhà lý thuyết thảo luận lập luận rằng công dân tham gia thảo luận công khai có cân nhắc sẽ hình thành ưu tiên chính sách sâu sắc hơn."
+        }
+      ],
+      "commonMistakes": "Không viết 'engage public deliberation' (thiếu giới từ 'in').",
+      "relatedCollocations": [
+        "deliberative democracy",
+        "informed consensus",
+        "reasoned debate"
+      ],
+      "linkedVocabIds": [
+        "u01-v17-deliberation",
+        "u01-v16-consensus"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-03-democracy",
+        "wf-12-participate"
+      ]
+    },
+    {
+      "id": "u01-c36",
+      "collocation": "barriers to participation",
+      "pattern": "Noun + Preposition",
+      "topic": "Political Participation",
+      "cefr": "B2",
+      "ipaUk": "/ˈbær.i.əz tuː pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+      "ipaUs": "/ˈber.i.ɚz tuː pɑːrˌtɪs.əˈpeɪ.ʃən/",
+      "meaningVi": "các rào cản đối với sự tham gia",
+      "definitionEn": "Legal, socioeconomic, informational, or procedural obstacles that restrict citizens' involvement in political life.",
+      "grammarExplanationVi": "Danh từ số nhiều 'barriers' + giới từ 'to' + danh từ không đếm được 'participation'; thường đi với 'lower', 'remove', 'overcome', 'identify'.",
+      "usageNotes": "Cụm từ phổ biến trong nghiên cứu bầu cử, bình đẳng tiếp cận và chính sách xã hội.",
+      "academicRegister": "Formal Academic / Policy Research",
+      "examples": [
+        {
+          "en": "Simplifying voter registration procedures helped lower **barriers to participation** in remote rural districts.",
+          "vi": "Đơn giản hóa thủ tục đăng ký cử tri giúp hạ thấp các rào cản đối với sự tham gia ở các huyện nông thôn vùng sâu."
+        },
+        {
+          "en": "Survey studies identify language accessibility and complex forms as persistent **barriers to participation** in municipal hearings.",
+          "vi": "Các nghiên cứu khảo sát xác định khả năng tiếp cận ngôn ngữ và biểu mẫu phức tạp là những rào cản dai dẳng đối với sự tham gia tại các phiên điều trần đô thị."
+        }
+      ],
+      "commonMistakes": "Giới từ chuẩn sau 'barriers' là 'to' ('barriers to participation'), không dùng 'barriers for participation'.",
+      "relatedCollocations": [
+        "broaden civic participation",
+        "inclusive representation",
+        "voter turnout"
+      ],
+      "linkedVocabIds": [
+        "u01-v12-participation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-12-participate"
+      ]
+    },
+    {
+      "id": "u01-c37",
+      "collocation": "administrative decentralization",
+      "pattern": "Adjective + Noun",
+      "topic": "Administrative Decentralization",
+      "cefr": "B2",
+      "ipaUk": "/ədˈmɪn.ɪ.strə.tɪv ˌdiː.sen.trə.laɪˈzeɪ.ʃən/",
+      "ipaUs": "/ədˈmɪn.ə.streɪ.t̬ɪv ˌdiː.sen.trə.ləˈzeɪ.ʃən/",
+      "meaningVi": "phân cấp hành chính",
+      "definitionEn": "The transfer of administrative responsibilities, service delivery functions, and operational management from central ministries to subnational agencies.",
+      "grammarExplanationVi": "Tính từ 'administrative' đứng trước danh từ không đếm được 'decentralization'. Thường làm chủ ngữ hoặc tân ngữ sau các động từ 'implement', 'advance', 'evaluate', 'pair with'.",
+      "usageNotes": "Trong hành chính công so sánh, cần phân biệt 'administrative decentralization' (chuyển giao chức năng quản lý) với 'political devolution' (chuyển giao quyền tự chủ lập pháp/bầu cử) và 'fiscal decentralization' (phân cấp ngân sách).",
+      "academicRegister": "Formal Academic / Public Administration",
+      "examples": [
+        {
+          "en": "The ministry introduced **administrative decentralization** to speed up local land-use licensing and social assistance delivery.",
+          "vi": "Bộ đã triển khai phân cấp hành chính nhằm đẩy nhanh việc cấp phép sử dụng đất tại địa phương và chi trả trợ giúp xã hội."
+        },
+        {
+          "en": "Public administration literature emphasizes that **administrative decentralization** succeeds only when matched with local staffing and fiscal resources.",
+          "vi": "Tài liệu hành chính công nhấn mạnh rằng phân cấp hành chính chỉ thành công khi đi kèm nguồn nhân lực và tài khóa tương xứng ở địa phương."
+        }
+      ],
+      "commonMistakes": "Không viết 'administration decentralization'; từ bổ nghĩa đứng trước danh từ chính phải là tính từ 'administrative'.",
+      "relatedCollocations": [
+        "delegate administrative authority",
+        "devolve fiscal powers",
+        "multi-level governance"
+      ],
+      "linkedVocabIds": [
+        "u01-v11-bureaucracy",
+        "u01-v22-delegate"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c38",
+      "collocation": "civil service neutrality",
+      "pattern": "Noun + Noun",
+      "topic": "Civil Service",
+      "cefr": "C1",
+      "ipaUk": "/ˌsɪv.əl ˈsɜː.vɪs njuːˈtræl.ə.ti/",
+      "ipaUs": "/ˌsɪv.əl ˈsɝː.vɪs nuːˈtræl.ə.t̬i/",
+      "meaningVi": "tính trung lập của nền công vụ",
+      "definitionEn": "The constitutional and ethical principle that permanent career officials serve successive governments impartially without partisan bias.",
+      "grammarExplanationVi": "Cụm danh từ không đếm được ('civil service' đóng vai trò định ngữ cho danh từ 'neutrality'). Thường đi với 'uphold', 'safeguard', 'compromise', 'enshrine'.",
+      "usageNotes": "Đặc biệt phổ biến trong nghiên cứu các nền hành chính theo truyền thống Weber hoặc mô hình Westminster, nơi phân tách rõ công chức chuyên nghiệp với chính trị gia được bổ nhiệm.",
+      "academicRegister": "Formal Academic / Comparative Public Administration",
+      "examples": [
+        {
+          "en": "Revised civil service regulations prohibit senior career directors from holding party campaign posts in order to safeguard **civil service neutrality**.",
+          "vi": "Quy chế công vụ sửa đổi cấm các giám đốc chuyên môn cấp cao giữ chức vụ vận động đảng phái nhằm bảo vệ tính trung lập của nền công vụ."
+        },
+        {
+          "en": "Scholars examine how **civil service neutrality** preserves institutional memory and policy continuity during cabinet transitions.",
+          "vi": "Các học giả xem xét cách tính trung lập của nền công vụ duy trì ký ức thiết chế và tính liên tục chính sách trong các đợt chuyển giao nội các."
+        }
+      ],
+      "commonMistakes": "Không nhầm 'civil service' (nền công vụ/bộ máy hành chính chuyên nghiệp) với 'civil society' (xã hội dân sự).",
+      "relatedCollocations": [
+        "merit-based civil service",
+        "impartial administration",
+        "institutional autonomy"
+      ],
+      "linkedVocabIds": [
+        "u01-v11-bureaucracy",
+        "u01-v36-impartial"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-16-administer",
+        "wf-13-institution"
+      ]
+    },
+    {
+      "id": "u01-c39",
+      "collocation": "uphold constitutional order",
+      "pattern": "Verb + Noun",
+      "topic": "Constitutional Governance",
+      "cefr": "B2",
+      "ipaUk": "/ʌpˈhəʊld ˌkɒn.stɪˈtʃuː.ʃən.əl ˈɔː.dər/",
+      "ipaUs": "/ʌpˈhoʊld ˌkɑːn.stəˈtuː.ʃən.əl ˈɔːr.dɚ/",
+      "meaningVi": "bảo vệ và duy trì trật tự hiến định",
+      "definitionEn": "To defend, respect, and enforce the foundational legal rules, institutional boundaries, and rights established by a constitution.",
+      "grammarExplanationVi": "Ngoại động từ 'uphold' (quá khứ/phân từ: 'upheld') kết hợp trực tiếp với cụm danh từ 'constitutional order' (có thể thêm mạo từ 'the' khi chỉ trật tự hiến định của một quốc gia cụ thể).",
+      "usageNotes": "Thuật ngữ trang trọng trong luật hiến pháp, lời tuyên thệ nhậm chức và phán quyết của tòa án tối cao/tòa hiến pháp.",
+      "academicRegister": "Formal Academic / Constitutional Law",
+      "examples": [
+        {
+          "en": "Upon taking office, judges and cabinet ministers swear an oath to **uphold constitutional order** and statutory law.",
+          "vi": "Khi nhậm chức, thẩm phán và bộ trưởng tuyên thệ bảo vệ và duy trì trật tự hiến định cùng luật định."
+        },
+        {
+          "en": "Constitutional courts play a central role in efforts to **uphold constitutional order** during periods of acute political polarization.",
+          "vi": "Tòa án hiến pháp giữ vai trò trung tâm trong nỗ lực duy trì trật tự hiến định vào những giai đoạn phân cực chính trị gay gắt."
+        }
+      ],
+      "commonMistakes": "Không dùng 'hold up constitutional order'; 'hold up' mang nghĩa làm trì hoãn hoặc cướp, còn 'uphold' mới nghĩa là bảo vệ/duy trì chuẩn mực pháp lý.",
+      "relatedCollocations": [
+        "rule of law",
+        "constitutional supremacy",
+        "checks and balances"
+      ],
+      "linkedVocabIds": [
+        "u01-v13-stability",
+        "u01-v32-statutory"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-17-constitution"
+      ]
+    },
+    {
+      "id": "u01-c40",
+      "collocation": "separation of powers",
+      "pattern": "Noun + Preposition",
+      "topic": "Constitutional Principles",
+      "cefr": "B2",
+      "ipaUk": "/ˌsep.ərˈeɪ.ʃən əv ˈpaʊ.əz/",
+      "ipaUs": "/ˌsep.əˈreɪ.ʃən əv ˈpaʊ.ɚz/",
+      "meaningVi": "sự phân chia quyền lực / phân quyền",
+      "definitionEn": "The constitutional division of state authority among distinct legislative, executive, and judicial branches to prevent concentration of power.",
+      "grammarExplanationVi": "Cụm danh từ cố định ('separation' + 'of' + danh từ số nhiều 'powers'), thường đi kèm mạo từ 'the' ('the separation of powers') hoặc đứng trước danh từ ('separation-of-powers doctrine').",
+      "usageNotes": "Trong chính trị học so sánh, mức độ tách bạch giữa lập pháp và hành pháp khác nhau giữa chế độ tổng thống (tách bạch cứng) và chế độ nghị viện (gắn kết/phối hợp quyền lực).",
+      "academicRegister": "Formal Academic / Constitutional Theory",
+      "examples": [
+        {
+          "en": "The revised constitution clarified the **separation of powers** between the elected parliament, the cabinet, and the judiciary.",
+          "vi": "Hiến pháp sửa đổi làm rõ sự phân chia quyền lực giữa nghị viện dân cử, nội các và cơ quan tư pháp."
+        },
+        {
+          "en": "Comparative constitutional scholars contrast rigid **separation of powers** in presidential systems with fused authority in parliamentary regimes.",
+          "vi": "Các học giả hiến pháp so sánh đối chiếu sự phân chia quyền lực cứng rắn ở chế độ tổng thống với quyền lực hợp nhất ở chế độ nghị viện."
+        }
+      ],
+      "commonMistakes": "Luôn dùng dạng số nhiều 'powers' ('separation of powers'), không viết 'separation of power'.",
+      "relatedCollocations": [
+        "checks and balances",
+        "executive overreach",
+        "judicial independence"
+      ],
+      "linkedVocabIds": [
+        "u01-v06-authority",
+        "u01-v31-legislative"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-14-authority",
+        "wf-17-constitution",
+        "wf-18-legislate"
+      ]
+    },
+    {
+      "id": "u01-c41",
+      "collocation": "subject to judicial review",
+      "pattern": "Other Academic Patterns",
+      "topic": "Judicial Oversight",
+      "cefr": "C1",
+      "ipaUk": "/ˈsʌb.dʒekt tuː dʒuːˈdɪʃ.əl rɪˈvjuː/",
+      "ipaUs": "/ˈsʌb.dʒekt tuː dʒuːˈdɪʃ.əl rɪˈvjuː/",
+      "meaningVi": "chịu sự xem xét tư pháp / bảo hiến",
+      "definitionEn": "Legally open to examination by courts to determine whether administrative acts or statutes conform to constitutional and statutory law.",
+      "grammarExplanationVi": "Cụm tính từ 'subject to' + cụm danh từ không đếm được 'judicial review', đứng sau động từ liên kết ('be/remain subject to judicial review').",
+      "usageNotes": "Lưu ý sự khác biệt giữa các hệ thống pháp luật: tại một số quốc gia, 'judicial review' bao gồm quyền tòa án tuyên vô hiệu đạo luật vi hiến; ở hệ thống khác, khái niệm này chủ yếu áp dụng cho hành vi hành chính.",
+      "academicRegister": "Formal Academic / Constitutional & Administrative Law",
+      "examples": [
+        {
+          "en": "Licensing revocations issued by regulatory agencies remain **subject to judicial review** in administrative courts.",
+          "vi": "Các quyết định thu hồi giấy phép do cơ quan điều tiết ban hành vẫn chịu sự xem xét tư pháp tại tòa hành chính."
+        },
+        {
+          "en": "Legal scholars debate whether emergency decrees should be immediately **subject to judicial review** or reviewed after crisis stabilization.",
+          "vi": "Các học giả luật tranh luận liệu sắc lệnh khẩn cấp nên chịu sự xem xét tư pháp ngay lập tức hay được xem xét sau khi khủng hoảng ổn định."
+        }
+      ],
+      "commonMistakes": "Không viết 'subject of judicial review' hoặc 'subjected to judicial review' khi diễn tả quy tắc pháp lý thường trực; dùng tính từ 'subject to'.",
+      "relatedCollocations": [
+        "subject to audit scrutiny",
+        "adhere to due process",
+        "uphold constitutional order"
+      ],
+      "linkedVocabIds": [
+        "u01-v32-statutory",
+        "u01-v23-scrutinize"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-17-constitution"
+      ]
+    },
+    {
+      "id": "u01-c42",
+      "collocation": "constitutionally entrenched",
+      "pattern": "Adverb + Adjective",
+      "topic": "Constitutional Principles",
+      "cefr": "C1",
+      "ipaUk": "/ˌkɒn.stɪˈtʃuː.ʃən.əl.i ɪnˈtrentʃt/",
+      "ipaUs": "/ˌkɑːn.stəˈtuː.ʃən.əl.i ɪnˈtrentʃt/",
+      "meaningVi": "được ghi nhận vững chắc trong hiến pháp",
+      "definitionEn": "Protected within a constitution through stringent amendment procedures so that ordinary legislative majorities cannot easily alter or repeal it.",
+      "grammarExplanationVi": "Trạng từ 'constitutionally' bổ nghĩa cho tính từ phân từ 'entrenched'; thường đứng sau động từ liên kết ('be constitutionally entrenched') hoặc trước danh từ ('constitutionally entrenched rights').",
+      "usageNotes": "Thuật ngữ chuyên sâu trong luật hiến pháp học để phân biệt quy phạm hiến định khó sửa đổi với đạo luật thông thường.",
+      "academicRegister": "Formal Academic / Constitutional Law",
+      "examples": [
+        {
+          "en": "Fundamental rights and judicial tenure are **constitutionally entrenched** and require a two-thirds parliamentary supermajority to amend.",
+          "vi": "Các quyền cơ bản và nhiệm kỳ thẩm phán được ghi nhận vững chắc trong hiến pháp và đòi hỏi đa số đặc biệt hai phần ba tại nghị viện để sửa đổi."
+        },
+        {
+          "en": "Comparative constitutional studies analyze how **constitutionally entrenched** fiscal rules constrain discretionary deficit spending.",
+          "vi": "Các nghiên cứu hiến pháp so sánh phân tích cách các quy tắc tài khóa được ghi nhận vững chắc trong hiến pháp ràng buộc chi tiêu thâm hụt tùy nghi."
+        }
+      ],
+      "commonMistakes": "Không dùng tính từ 'constitutional entrenched'; từ đứng trước phân từ 'entrenched' phải là trạng từ 'constitutionally'.",
+      "relatedCollocations": [
+        "uphold constitutional order",
+        "statutory guarantee",
+        "supermajority requirement"
+      ],
+      "linkedVocabIds": [
+        "u01-v32-statutory"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-17-constitution"
+      ]
+    },
+    {
+      "id": "u01-c43",
+      "collocation": "checks and balances",
+      "pattern": "Other Academic Patterns",
+      "topic": "Institutional Checks and Balances",
+      "cefr": "B2",
+      "ipaUk": "/ˌtʃeks ənd ˈbæl.ən.sɪz/",
+      "ipaUs": "/ˌtʃeks ənd ˈbæl.ən.sɪz/",
+      "meaningVi": "cơ chế kiểm soát và đối trọng",
+      "definitionEn": "Institutional mechanisms enabling each branch of government to limit, scrutinize, and counterbalance the powers of the other branches.",
+      "grammarExplanationVi": "Cụm danh từ song hành cố định luôn dùng ở dạng số nhiều ('checks and balances'), đi với động từ số nhiều ('checks and balances prevent/ensure...') hoặc đứng sau 'system of'.",
+      "usageNotes": "Bổ sung cho 'separation of powers': phân quyền tách bạch chức năng, còn 'checks and balances' tạo cơ chế giám sát chéo lẫn nhau (ví dụ: phủ quyết, phê chuẩn nhân sự, giám sát ngân sách).",
+      "academicRegister": "Formal Academic / Political Science",
+      "examples": [
+        {
+          "en": "Legislative budget approval and independent audit offices operate as vital **checks and balances** on executive spending.",
+          "vi": "Quyền phê chuẩn ngân sách của lập pháp và cơ quan kiểm toán độc lập vận hành như cơ chế kiểm soát và đối trọng thiết yếu đối với chi tiêu hành pháp."
+        },
+        {
+          "en": "Democratic backsliding literature warns that weakening **checks and balances** often precedes broader erosion of institutional accountability.",
+          "vi": "Tài liệu về suy thoái dân chủ cảnh báo rằng việc làm suy yếu cơ chế kiểm soát và đối trọng thường đi trước sự xói mòn rộng hơn của trách nhiệm giải trình thiết chế."
+        }
+      ],
+      "commonMistakes": "Không dùng dạng số ít 'check and balance' khi nói về nguyên lý thiết chế tổng quát.",
+      "relatedCollocations": [
+        "separation of powers",
+        "institutional oversight",
+        "executive overreach"
+      ],
+      "linkedVocabIds": [
+        "u01-v03-accountability",
+        "u01-v23-scrutinize"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-05-accountable",
+        "wf-13-institution"
+      ]
+    },
+    {
+      "id": "u01-c44",
+      "collocation": "delegate administrative authority",
+      "pattern": "Verb + Noun",
+      "topic": "Public Administration",
+      "cefr": "B2",
+      "ipaUk": "/ˈdel.ɪ.ɡeɪt ədˈmɪn.ɪ.strə.tɪv ɔːˈθɒr.ə.ti/",
+      "ipaUs": "/ˈdel.ə.ɡeɪt ədˈmɪn.ə.streɪ.t̬ɪv əˈθɔːr.ə.ti/",
+      "meaningVi": "ủy quyền hành chính",
+      "definitionEn": "To assign specific regulatory or operational decision-making powers to subordinate agencies or regional officials under statutory supervision.",
+      "grammarExplanationVi": "Ngoại động từ 'delegate' + cụm danh từ 'administrative authority' + giới từ 'to' (cơ quan nhận ủy quyền).",
+      "usageNotes": "Trong lý thuyết ủy nhiệm – đại diện (principal-agent theory), cơ quan cấp trên vẫn giữ trách nhiệm giám sát cuối cùng khi ủy quyền hành chính.",
+      "academicRegister": "Formal Academic / Public Administration",
+      "examples": [
+        {
+          "en": "Central ministries may **delegate administrative authority** to provincial departments for routine environmental permitting.",
+          "vi": "Các bộ trung ương có thể ủy quyền hành chính cho các sở cấp tỉnh trong việc cấp phép môi trường thông thường."
+        },
+        {
+          "en": "Principal-agent models examine how legislatures **delegate administrative authority** to specialized agencies while retaining oversight tools.",
+          "vi": "Các mô hình ủy nhiệm - đại diện xem xét cách cơ quan lập pháp ủy quyền hành chính cho các cơ quan chuyên môn trong khi vẫn giữ công cụ giám sát."
+        }
+      ],
+      "commonMistakes": "Chú ý phát âm động từ 'delegate' (/ˈdel.ɪ.ɡeɪt/), khác với danh từ 'delegate' (/ˈdel.ɪ.ɡət/ - đại biểu).",
+      "relatedCollocations": [
+        "administrative decentralization",
+        "statutory mandate",
+        "exercise political authority"
+      ],
+      "linkedVocabIds": [
+        "u01-v22-delegate",
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-14-authority",
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c45",
+      "collocation": "merit-based civil service",
+      "pattern": "Adjective + Noun",
+      "topic": "Civil Service",
+      "cefr": "B2",
+      "ipaUk": "/ˈmer.ɪt beɪst ˌsɪv.əl ˈsɜː.vɪs/",
+      "ipaUs": "/ˈmer.ɪt beɪst ˌsɪv.əl ˈsɝː.vɪs/",
+      "meaningVi": "nền công vụ dựa trên năng lực",
+      "definitionEn": "A public administration personnel system in which recruitment and promotion are determined by competitive examination and competence rather than political patronage.",
+      "grammarExplanationVi": "Tính từ ghép có dấu gạch nối 'merit-based' đứng trước cụm danh từ 'civil service'.",
+      "usageNotes": "Khái niệm cốt lõi trong cải cách hành chính Weberian và nghiên cứu nâng cao năng lực nhà nước (state capacity).",
+      "academicRegister": "Formal Academic / Public Management",
+      "examples": [
+        {
+          "en": "Standardized entrance examinations were introduced to build a professional, **merit-based civil service** across all ministries.",
+          "vi": "Các kỳ thi tuyển đầu vào chuẩn hóa được áp dụng nhằm xây dựng nền công vụ chuyên nghiệp, dựa trên năng lực ở tất cả các bộ."
+        },
+        {
+          "en": "Cross-national governance research links a **merit-based civil service** to lower bureaucratic corruption and higher infrastructure quality.",
+          "vi": "Nghiên cứu quản trị xuyên quốc gia gắn kết nền công vụ dựa trên năng lực với mức độ tham nhũng hành chính thấp hơn và chất lượng hạ tầng cao hơn."
+        }
+      ],
+      "commonMistakes": "Giữ dấu gạch nối trong 'merit-based' khi đứng trước danh từ.",
+      "relatedCollocations": [
+        "civil service neutrality",
+        "institutional capacity",
+        "career administrators"
+      ],
+      "linkedVocabIds": [
+        "u01-v11-bureaucracy"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-16-administer",
+        "wf-13-institution"
+      ]
+    },
+    {
+      "id": "u01-c46",
+      "collocation": "adhere to due process",
+      "pattern": "Verb + Preposition",
+      "topic": "Constitutional Governance",
+      "cefr": "C1",
+      "ipaUk": "/ədˈhɪər tuː djuː ˈprəʊ.ses/",
+      "ipaUs": "/ədˈhɪr tuː duː ˈprɑː.ses/",
+      "meaningVi": "tuân thủ quy trình tố tụng / thủ tục pháp lý công bằng",
+      "definitionEn": "To follow established legal procedures, notice requirements, and fair hearing rights before depriving any person of rights or property.",
+      "grammarExplanationVi": "Nội động từ 'adhere' bắt buộc đi với giới từ 'to' + cụm danh từ không đếm được 'due process'.",
+      "usageNotes": "Nguyên tắc nền tảng của nhà nước pháp quyền trong cả xét xử tư pháp lẫn xử phạt hành chính.",
+      "academicRegister": "Formal Academic / Constitutional & Administrative Law",
+      "examples": [
+        {
+          "en": "Regulatory boards must **adhere to due process** by granting enterprises formal notice and a hearing before revoking licenses.",
+          "vi": "Các hội đồng điều tiết phải tuân thủ thủ tục pháp lý công bằng bằng cách gửi thông báo chính thức và tổ chức điều trần cho doanh nghiệp trước khi thu hồi giấy phép."
+        },
+        {
+          "en": "Administrative justice scholarship examines whether expedited enforcement mechanisms **adhere to due process** safeguards.",
+          "vi": "Học thuật công lý hành chính xem xét liệu các cơ chế thực thi rút gọn có tuân thủ các bảo đảm về quy trình tố tụng công bằng hay không."
+        }
+      ],
+      "commonMistakes": "Không viết 'adhere due process' (thiếu giới từ 'to'); 'adhere' không đi trực tiếp với tân ngữ.",
+      "relatedCollocations": [
+        "subject to judicial review",
+        "uphold constitutional order",
+        "rule of law"
+      ],
+      "linkedVocabIds": [
+        "u01-v32-statutory",
+        "u01-v36-impartial"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-17-constitution",
+        "wf-20-comply"
+      ]
+    },
+    {
+      "id": "u01-c47",
+      "collocation": "executive overreach",
+      "pattern": "Noun + Noun",
+      "topic": "Institutional Checks and Balances",
+      "cefr": "C1",
+      "ipaUk": "/ɪɡˈzek.jə.tɪv ˈəʊ.və.riːtʃ/",
+      "ipaUs": "/ɪɡˈzek.jə.t̬ɪv ˈoʊ.vɚ.riːtʃ/",
+      "meaningVi": "sự lấn quyền của hành pháp",
+      "definitionEn": "Action by the executive branch that exceeds its constitutional or statutory authority at the expense of the legislature, judiciary, or subnational tiers.",
+      "grammarExplanationVi": "Cụm danh từ không đếm được ('executive' đóng vai trò định ngữ cho danh từ 'overreach'). Thường đi với 'curb', 'check', 'prevent', 'challenge'.",
+      "usageNotes": "Thường dùng trong phân tích sắc lệnh khẩn cấp, quyền phủ quyết và ranh giới lập pháp – hành pháp.",
+      "academicRegister": "Formal Academic / Constitutional Politics",
+      "examples": [
+        {
+          "en": "Parliamentary committees invoked sunset clauses to curb potential **executive overreach** under emergency economic decrees.",
+          "vi": "Các ủy ban nghị viện viện dẫn điều khoản hết hiệu lực nhằm kiềm chế nguy cơ lấn quyền của hành pháp theo các sắc lệnh kinh tế khẩn cấp."
+        },
+        {
+          "en": "Constitutional law articles analyze how courts distinguish legitimate crisis management from unlawful **executive overreach**.",
+          "vi": "Các bài báo luật hiến pháp phân tích cách tòa án phân biệt quản lý khủng hoảng hợp pháp với sự lấn quyền trái luật của hành pháp."
+        }
+      ],
+      "commonMistakes": "Không dùng 'executive overreaches' ở dạng số nhiều khi chỉ khái niệm thể chế chung.",
+      "relatedCollocations": [
+        "checks and balances",
+        "separation of powers",
+        "wield executive power"
+      ],
+      "linkedVocabIds": [
+        "u01-v06-authority",
+        "u01-v31-legislative"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-02-govern",
+        "wf-17-constitution"
+      ]
+    },
+    {
+      "id": "u01-c48",
+      "collocation": "devolve fiscal powers",
+      "pattern": "Verb + Noun",
+      "topic": "Administrative Decentralization",
+      "cefr": "C1",
+      "ipaUk": "/dɪˈvɒlv ˈfɪs.kəl ˈpaʊ.əz/",
+      "ipaUs": "/dɪˈvɑːlv ˈfɪs.kəl ˈpaʊ.ɚz/",
+      "meaningVi": "phân quyền tài khóa",
+      "definitionEn": "To transfer taxation, revenue-raising, and expenditure authority from central government to regional or local authorities.",
+      "grammarExplanationVi": "Ngoại động từ 'devolve' + cụm danh từ số nhiều 'fiscal powers' + giới từ 'to' (cấp chính quyền nhận phân quyền).",
+      "usageNotes": "Chuyên sâu hơn 'delegate': 'devolve' chỉ sự chuyển giao thẩm quyền mang tính cấu trúc và tự chủ cao hơn cho chính quyền địa phương.",
+      "academicRegister": "Formal Academic / Fiscal Federalism",
+      "examples": [
+        {
+          "en": "The budget law was amended to **devolve fiscal powers** to major municipalities for urban infrastructure financing.",
+          "vi": "Luật ngân sách được sửa đổi nhằm phân quyền tài khóa cho các đô thị lớn để huy động vốn hạ tầng đô thị."
+        },
+        {
+          "en": "Fiscal federalism scholars investigate whether efforts to **devolve fiscal powers** improve public service responsiveness without widening regional inequality.",
+          "vi": "Các học giả chủ nghĩa liên bang tài khóa nghiên cứu liệu nỗ lực phân quyền tài khóa có cải thiện khả năng đáp ứng dịch vụ công mà không làm gia tăng bất bình đẳng vùng hay không."
+        }
+      ],
+      "commonMistakes": "Phân biệt 'fiscal' (thuộc ngân sách/thuế khóa) với 'financial' (tài chính nói chung).",
+      "relatedCollocations": [
+        "administrative decentralization",
+        "intergovernmental transfers",
+        "multi-level governance"
+      ],
+      "linkedVocabIds": [
+        "u01-v22-delegate",
+        "u01-v06-authority"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-02-govern",
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c49",
+      "collocation": "enact primary legislation",
+      "pattern": "Verb + Noun",
+      "topic": "Legislation and Legislative Processes",
+      "cefr": "C1",
+      "ipaUk": "/ɪˈnækt ˈpraɪ.mər.i ˌledʒ.ɪˈsleɪ.ʃən/",
+      "ipaUs": "/ɪˈnækt ˈpraɪ.mer.i ˌledʒ.əˈsleɪ.ʃən/",
+      "meaningVi": "ban hành đạo luật gốc",
+      "definitionEn": "To formally pass foundational statutes through a legislature, as distinct from executive decrees or subordinate regulations.",
+      "grammarExplanationVi": "Ngoại động từ 'enact' đi trực tiếp với cụm danh từ không đếm được 'primary legislation' (tuyệt đối không thêm 's' vào 'legislation'). Thường dùng với chủ ngữ là parliament, national assembly, hoặc legislature.",
+      "usageNotes": "Trong luật công so sánh, 'primary legislation' (luật/bộ luật do nghị viện thông qua) được phân biệt rõ với 'secondary/delegated legislation' (văn bản dưới luật do hành pháp ban hành theo ủy quyền).",
+      "academicRegister": "Formal Academic / Legislative & Constitutional Studies",
+      "examples": [
+        {
+          "en": "The national legislature may **enact primary legislation** establishing new taxes, subject to the applicable constitutional rules.",
+          "vi": "Cơ quan lập pháp quốc gia có thể ban hành luật quy định các sắc thuế mới, phù hợp với các quy định hiến pháp hiện hành."
+        },
+        {
+          "en": "Comparative legislative studies examine how coalition fragmentation affects the time required to **enact primary legislation**.",
+          "vi": "Các nghiên cứu lập pháp so sánh xem xét mức độ phân mảnh liên minh ảnh hưởng thế nào đến thời gian cần thiết để ban hành đạo luật gốc."
+        }
+      ],
+      "commonMistakes": "Không viết 'enact primary legislations' vì 'legislation' là danh từ không đếm được.",
+      "relatedCollocations": [
+        "promulgate implementing decrees",
+        "repeal obsolete statutes",
+        "legislative oversight"
+      ],
+      "linkedVocabIds": [
+        "u01-v31-legislative"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-18-legislate"
+      ]
+    },
+    {
+      "id": "u01-c50",
+      "collocation": "promulgate implementing decrees",
+      "pattern": "Verb + Noun",
+      "topic": "Implementation of Legislation",
+      "cefr": "C1",
+      "ipaUk": "/ˈprɒm.əl.ɡeɪt ˈɪm.plɪ.men.tɪŋ dɪˈkriːz/",
+      "ipaUs": "/ˈprɑː.məl.ɡeɪt ˈɪm.plə.men.t̬ɪŋ dɪˈkriːz/",
+      "meaningVi": "ban hành nghị định hướng dẫn thi hành",
+      "definitionEn": "To officially issue executive regulations that specify operational procedures and timelines for carrying out a statute.",
+      "grammarExplanationVi": "Ngoại động từ 'promulgate' + tính từ phân từ 'implementing' + danh từ số nhiều 'decrees' (hoặc dùng số ít 'an implementing decree' khi chỉ một văn bản cụ thể).",
+      "usageNotes": "Phổ biến trong các hệ thống dân luật (civil-law) và hành chính công khi luật khung cần nghị định/thông tư chi tiết để đi vào thực tiễn.",
+      "academicRegister": "Formal Academic / Administrative Law",
+      "examples": [
+        {
+          "en": "The cabinet instructed line ministries to **promulgate implementing decrees** within ninety days of the statute's passage.",
+          "vi": "Nội các chỉ đạo các bộ chuyên ngành ban hành nghị định hướng dẫn thi hành trong vòng chín mươi ngày kể từ khi đạo luật được thông qua."
+        },
+        {
+          "en": "Policy implementation researchers examine how delays in efforts to **promulgate implementing decrees** can stall statutory reforms at the local level.",
+          "vi": "Các nhà nghiên cứu thực thi chính sách xem xét sự chậm trễ trong việc ban hành nghị định hướng dẫn thi hành có thể làm đình trệ cải cách luật định ở cấp địa phương như thế nào."
+        }
+      ],
+      "commonMistakes": "Không dùng 'implemented decrees' (nghị định đã thi hành); phải dùng 'implementing decrees' (nghị định có chức năng hướng dẫn thi hành).",
+      "relatedCollocations": [
+        "enact primary legislation",
+        "bridge the implementation gap",
+        "statutory obligations"
+      ],
+      "linkedVocabIds": [
+        "u01-v20-promulgate"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-09-implement",
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c51",
+      "collocation": "selective law enforcement",
+      "pattern": "Adjective + Noun",
+      "topic": "Law Enforcement",
+      "cefr": "C1",
+      "ipaUk": "/sɪˈlek.tɪv lɔː ɪnˈfɔːs.mənt/",
+      "ipaUs": "/sɪˈlek.tɪv lɑː ɪnˈfɔːrs.mənt/",
+      "meaningVi": "thực thi pháp luật chọn lọc / thiếu nhất quán",
+      "definitionEn": "The uneven application of legal rules and sanctions whereby authorities enforce statutes against some actors while overlooking similar violations by others.",
+      "grammarExplanationVi": "Tính từ 'selective' đứng trước cụm danh từ không đếm được 'law enforcement'. Thường làm chủ ngữ hoặc tân ngữ sau 'prevent', 'criticize', 'curb', 'avoid'.",
+      "usageNotes": "Khái niệm phân tích quan trọng trong nghiên cứu nhà nước pháp quyền (rule of law); đối lập với 'impartial enforcement'.",
+      "academicRegister": "Formal Academic / Socio-Legal Studies",
+      "examples": [
+        {
+          "en": "Transparent inspection criteria and published sanction schedules help prevent **selective law enforcement** by local regulators.",
+          "vi": "Tiêu chí thanh tra minh bạch và biểu mức xử phạt công khai giúp ngăn ngừa tình trạng thực thi pháp luật chọn lọc của cơ quan quản lý địa phương."
+        },
+        {
+          "en": "Rule-of-law scholarship demonstrates that **selective law enforcement** undermines legal predictability and deters long-term investment.",
+          "vi": "Học thuật về nhà nước pháp quyền chứng minh rằng thực thi pháp luật chọn lọc làm suy yếu tính dự đoán pháp lý và cản trở đầu tư dài hạn."
+        }
+      ],
+      "commonMistakes": "Không nhầm 'selective law enforcement' (thực thi thiên vị, không đồng đều) với 'prosecutorial discretion' (quyền cân nhắc truy tố hợp pháp dựa trên tiêu chí công khai).",
+      "relatedCollocations": [
+        "enforcement mechanisms",
+        "legal accountability",
+        "impartial administration"
+      ],
+      "linkedVocabIds": [
+        "u01-v25-enforce",
+        "u01-v36-impartial"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-19-enforce"
+      ]
+    },
+    {
+      "id": "u01-c52",
+      "collocation": "ensure regulatory compliance",
+      "pattern": "Verb + Noun",
+      "topic": "Regulatory Compliance",
+      "cefr": "B2",
+      "ipaUk": "/ɪnˈʃɔːr ˈreɡ.jə.leɪ.tər.i kəmˈplaɪ.əns/",
+      "ipaUs": "/ɪnˈʃʊr ˈreɡ.jə.lə.tɔːr.i kəmˈplaɪ.əns/",
+      "meaningVi": "bảo đảm sự tuân thủ pháp quy",
+      "definitionEn": "To verify and secure adherence by regulated entities to statutory standards, licensing rules, and reporting duties.",
+      "grammarExplanationVi": "Ngoại động từ 'ensure' kết hợp trực tiếp với cụm danh từ không đếm được 'regulatory compliance'; có thể mở rộng với 'across [sectors]' hoặc 'with [standards]'.",
+      "usageNotes": "Phân biệt với 'regulation' (ban hành quy tắc) và 'enforcement' (cưỡng chế xử phạt): 'compliance' tập trung vào mức độ chấp hành của đối tượng chịu sự điều chỉnh.",
+      "academicRegister": "Formal Academic / Regulatory Governance",
+      "examples": [
+        {
+          "en": "Environmental inspectorates conduct periodic site audits to **ensure regulatory compliance** among industrial operators.",
+          "vi": "Thanh tra môi trường tiến hành kiểm tra định kỳ tại cơ sở nhằm bảo đảm sự tuân thủ pháp quy của các đơn vị vận hành công nghiệp."
+        },
+        {
+          "en": "Governance scholars compare deterrent penalties with cooperative guidance as strategies to **ensure regulatory compliance**.",
+          "vi": "Các học giả quản trị so sánh chế tài răn đe với hướng dẫn hợp tác như những chiến lược nhằm bảo đảm sự tuân thủ pháp quy."
+        }
+      ],
+      "commonMistakes": "Không nhầm 'ensure' (bảo đảm) với 'insure' (mua bảo hiểm) hoặc 'assure' (trấn an con người).",
+      "relatedCollocations": [
+        "comply with statutory requirements",
+        "impose administrative sanctions",
+        "strengthen regulatory oversight"
+      ],
+      "linkedVocabIds": [
+        "u01-v10-regulation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-08-regulate",
+        "wf-20-comply"
+      ]
+    },
+    {
+      "id": "u01-c53",
+      "collocation": "impose administrative sanctions",
+      "pattern": "Verb + Noun",
+      "topic": "Administrative Sanctions",
+      "cefr": "C1",
+      "ipaUk": "/ɪmˈpəʊz ədˈmɪn.ɪ.strə.tɪv ˈsæŋk.ʃənz/",
+      "ipaUs": "/ɪmˈpoʊz ədˈmɪn.ə.streɪ.t̬ɪv ˈsæŋk.ʃənz/",
+      "meaningVi": "áp đặt chế tài hành chính",
+      "definitionEn": "To levy non-criminal penalties—such as fines, license suspensions, or corrective orders—through an executive or regulatory agency.",
+      "grammarExplanationVi": "Ngoại động từ 'impose' + cụm danh từ số nhiều 'administrative sanctions' + giới từ 'on/upon' (chủ thể vi phạm).",
+      "usageNotes": "Phân biệt 'administrative sanctions' (xử phạt hành chính do cơ quan quản lý áp dụng, thường chịu sự xem xét của tòa hành chính) với 'criminal penalties' (hình phạt hình sự do tòa án xét xử).",
+      "academicRegister": "Formal Academic / Administrative Law",
+      "examples": [
+        {
+          "en": "Data-protection authorities may **impose administrative sanctions** on agencies that fail to safeguard citizen records.",
+          "vi": "Cơ quan bảo vệ dữ liệu có thể áp đặt chế tài hành chính đối với các đơn vị không bảo vệ hồ sơ công dân."
+        },
+        {
+          "en": "Administrative law scholars emphasize that agencies empowered to **impose administrative sanctions** must follow guidelines for proportionate penalties.",
+          "vi": "Các học giả luật hành chính nhấn mạnh rằng cơ quan có thẩm quyền áp đặt chế tài hành chính phải tuân theo hướng dẫn xử phạt tương xứng."
+        }
+      ],
+      "commonMistakes": "Giới từ chuẩn đi sau cụm này là 'on' ('impose administrative sanctions on violators'), không dùng 'to'.",
+      "relatedCollocations": [
+        "legally enforceable",
+        "adhere to due process",
+        "subject to judicial review"
+      ],
+      "linkedVocabIds": [
+        "u01-v25-enforce",
+        "u01-v32-statutory"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-16-administer",
+        "wf-19-enforce"
+      ]
+    },
+    {
+      "id": "u01-c54",
+      "collocation": "legally enforceable",
+      "pattern": "Adverb + Adjective",
+      "topic": "Enforcement Mechanisms",
+      "cefr": "C1",
+      "ipaUk": "/ˈliː.ɡəl.i ɪnˈfɔː.sə.bəl/",
+      "ipaUs": "/ˈliː.ɡəl.i ɪnˈfɔːr.sə.bəl/",
+      "meaningVi": "có hiệu lực cưỡng chế thi hành về mặt pháp lý",
+      "definitionEn": "Capable of being compelled through courts, tribunals, or statutory authorities rather than relying solely on voluntary goodwill.",
+      "grammarExplanationVi": "Trạng từ 'legally' bổ nghĩa cho tính từ 'enforceable'; đứng sau động từ liên kết ('be/become/remain legally enforceable') hoặc trước danh từ ('legally enforceable obligations/rights').",
+      "usageNotes": "Giúp phân biệt quy phạm ràng buộc pháp lý ('hard law') với cam kết tự nguyện hoặc tuyên bố chính trị ('soft law').",
+      "academicRegister": "Formal Academic / Law & International Governance",
+      "examples": [
+        {
+          "en": "Environmental impact conditions become **legally enforceable** once incorporated into the approved project permit.",
+          "vi": "Các điều kiện đánh giá tác động môi trường trở nên có hiệu lực cưỡng chế pháp lý sau khi được đưa vào giấy phép dự án đã phê duyệt."
+        },
+        {
+          "en": "Legal scholars contrast aspirational ethics charters with **legally enforceable** statutory duties backed by judicial remedies.",
+          "vi": "Các học giả luật đối chiếu các hiến chương đạo đức mang tính định hướng với nghĩa vụ luật định có hiệu lực cưỡng chế pháp lý được bảo đảm bằng chế tài tư pháp."
+        }
+      ],
+      "commonMistakes": "Không dùng tính từ 'legal enforceable'; từ đứng trước tính từ 'enforceable' phải là trạng từ 'legally'.",
+      "relatedCollocations": [
+        "enforcement mechanisms",
+        "statutory obligations",
+        "impose administrative sanctions"
+      ],
+      "linkedVocabIds": [
+        "u01-v25-enforce",
+        "u01-v32-statutory"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-19-enforce"
+      ]
+    },
+    {
+      "id": "u01-c55",
+      "collocation": "statutory obligations",
+      "pattern": "Adjective + Noun",
+      "topic": "Legal Obligations",
+      "cefr": "C1",
+      "ipaUk": "/ˈstætʃ.ə.tər.i ˌɒb.lɪˈɡeɪ.ʃənz/",
+      "ipaUs": "/ˈstætʃ.ə.tɔːr.i ˌɑːb.ləˈɡeɪ.ʃənz/",
+      "meaningVi": "các nghĩa vụ theo luật định",
+      "definitionEn": "Mandatory legal duties imposed directly by enacted statutes on public bodies, officials, or private entities.",
+      "grammarExplanationVi": "Tính từ 'statutory' bổ nghĩa cho danh từ số nhiều 'obligations' (hoặc số ít 'a statutory obligation'). Thường đi với 'fulfill', 'discharge', 'comply with', 'breach'.",
+      "usageNotes": "Phân biệt 'statutory obligations' (nghĩa vụ do đạo luật quy định) với 'contractual obligations' (nghĩa vụ theo hợp đồng dân sự/thương mại).",
+      "academicRegister": "Formal Academic / Public & Administrative Law",
+      "examples": [
+        {
+          "en": "Municipalities must fulfill their **statutory obligations** to publish annual procurement audits and land-use plans.",
+          "vi": "Chính quyền đô thị phải thực hiện đầy đủ các nghĩa vụ theo luật định về công bố kiểm toán mua sắm hằng năm và quy hoạch sử dụng đất."
+        },
+        {
+          "en": "Public law research examines how courts compel agencies to discharge **statutory obligations** when budgets are constrained.",
+          "vi": "Nghiên cứu luật công xem xét cách tòa án buộc các cơ quan thực hiện nghĩa vụ theo luật định khi ngân sách bị hạn hẹp."
+        }
+      ],
+      "commonMistakes": "Không nhầm 'statutory' (do luật định) với 'stationary' (đứng yên, bất động).",
+      "relatedCollocations": [
+        "comply with statutory requirements",
+        "legally enforceable",
+        "legal accountability"
+      ],
+      "linkedVocabIds": [
+        "u01-v32-statutory"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-18-legislate",
+        "wf-20-comply"
+      ]
+    },
+    {
+      "id": "u01-c56",
+      "collocation": "comply with statutory requirements",
+      "pattern": "Verb + Preposition",
+      "topic": "Regulatory Compliance",
+      "cefr": "B2",
+      "ipaUk": "/kəmˈplaɪ wɪð ˈstætʃ.ə.tər.i rɪˈkwaɪə.mənts/",
+      "ipaUs": "/kəmˈplaɪ wɪð ˈstætʃ.ə.tɔːr.i rɪˈkwaɪr.mənts/",
+      "meaningVi": "tuân thủ các yêu cầu luật định",
+      "definitionEn": "To act in full conformity with mandatory conditions, standards, and procedures established by law.",
+      "grammarExplanationVi": "Nội động từ 'comply' bắt buộc đi kèm giới từ 'with' + cụm danh từ số nhiều 'statutory requirements'.",
+      "usageNotes": "Cụm từ chuẩn mực trong kiểm toán tuân thủ, cấp phép hành chính và quản trị doanh nghiệp.",
+      "academicRegister": "Formal Academic / Regulatory & Legal Compliance",
+      "examples": [
+        {
+          "en": "All public-private partnership bids must **comply with statutory requirements** on environmental and social disclosure.",
+          "vi": "Tất cả hồ sơ dự thầu đối tác công - tư phải tuân thủ các yêu cầu luật định về công bố thông tin môi trường và xã hội."
+        },
+        {
+          "en": "Compliance studies investigate why smaller municipalities struggle to **comply with statutory requirements** without technical assistance.",
+          "vi": "Các nghiên cứu về tuân thủ tìm hiểu vì sao những đô thị nhỏ gặp khó khăn khi tuân thủ các yêu cầu luật định nếu thiếu hỗ trợ kỹ thuật."
+        }
+      ],
+      "commonMistakes": "Không viết 'comply statutory requirements' (thiếu giới từ 'with') hoặc 'comply to statutory requirements' (sai giới từ).",
+      "relatedCollocations": [
+        "ensure regulatory compliance",
+        "statutory obligations",
+        "impose administrative sanctions"
+      ],
+      "linkedVocabIds": [
+        "u01-v32-statutory",
+        "u01-v10-regulation"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-20-comply"
+      ]
+    },
+    {
+      "id": "u01-c57",
+      "collocation": "bridge the implementation gap",
+      "pattern": "Verb + Noun",
+      "topic": "Implementation of Legislation",
+      "cefr": "C1",
+      "ipaUk": "/brɪdʒ ði ˌɪm.plɪ.menˈteɪ.ʃən ɡæp/",
+      "ipaUs": "/brɪdʒ ði ˌɪm.plə.menˈteɪ.ʃən ɡæp/",
+      "meaningVi": "thu hẹp khoảng cách giữa luật và thực thi",
+      "definitionEn": "To overcome institutional, resource, and coordination barriers separating enacted legislation from actual administrative outcomes.",
+      "grammarExplanationVi": "Ngoại động từ 'bridge' + mạo từ 'the' + cụm danh từ 'implementation gap' (cũng có thể dùng động từ 'narrow' hoặc 'close').",
+      "usageNotes": "Trong chính sách công, 'implementation gap' chỉ sự chênh lệch giữa mục tiêu ghi trên văn bản luật và kết quả thực tế tại cơ sở.",
+      "academicRegister": "Formal Academic / Public Policy Analysis",
+      "examples": [
+        {
+          "en": "Targeted training for commune officials and clearer budget guidelines helped **bridge the implementation gap** in rural service delivery.",
+          "vi": "Đào tạo chuyên sâu cho cán bộ cấp xã và hướng dẫn ngân sách rõ ràng hơn đã giúp thu hẹp khoảng cách thực thi trong cung ứng dịch vụ nông thôn."
+        },
+        {
+          "en": "Policy implementation scholarship identifies inter-agency coordination and local feedback loops as key tools to **bridge the implementation gap**.",
+          "vi": "Học thuật về thực thi chính sách xác định phối hợp liên ngành và vòng phản hồi địa phương là công cụ then chốt để thu hẹp khoảng cách thực thi."
+        }
+      ],
+      "commonMistakes": "Không dùng 'bridge the implementing gap'; danh từ chính là 'implementation'.",
+      "relatedCollocations": [
+        "promulgate implementing decrees",
+        "institutional capacity",
+        "administrative decentralization"
+      ],
+      "linkedVocabIds": [
+        "u01-v11-bureaucracy"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-09-implement",
+        "wf-16-administer"
+      ]
+    },
+    {
+      "id": "u01-c58",
+      "collocation": "enforcement mechanisms",
+      "pattern": "Noun + Noun",
+      "topic": "Enforcement Mechanisms",
+      "cefr": "B2",
+      "ipaUk": "/ɪnˈfɔːs.mənt ˈmek.ə.nɪ.zəmz/",
+      "ipaUs": "/ɪnˈfɔːrs.mənt ˈmek.ə.nɪ.zəmz/",
+      "meaningVi": "các cơ chế thực thi",
+      "definitionEn": "Institutional procedures, inspections, sanctions, and judicial remedies designed to compel compliance with rules or treaties.",
+      "grammarExplanationVi": "Danh từ không đếm được 'enforcement' làm định ngữ cho danh từ đếm được số nhiều 'mechanisms' (số ít: 'an enforcement mechanism').",
+      "usageNotes": "Dùng rộng rãi trong cả luật quốc gia (thanh tra, phạt hành chính, cưỡng chế thi hành án) lẫn quan hệ quốc tế (giám sát hiệp ước).",
+      "academicRegister": "Formal Academic / Law & Governance",
+      "examples": [
+        {
+          "en": "The anti-corruption law established stronger **enforcement mechanisms**, including asset freezes and mandatory procurement audits.",
+          "vi": "Luật phòng, chống tham nhũng thiết lập các cơ chế thực thi mạnh mẽ hơn, bao gồm phong tỏa tài sản và kiểm toán mua sắm bắt buộc."
+        },
+        {
+          "en": "Institutional economists argue that property rights promote investment only when credible **enforcement mechanisms** exist.",
+          "vi": "Các nhà kinh tế học thể chế lập luận rằng quyền tài sản chỉ thúc đẩy đầu tư khi tồn tại các cơ chế thực thi đáng tin cậy."
+        }
+      ],
+      "commonMistakes": "Không viết 'enforcements mechanisms'; danh từ định ngữ đứng trước giữ dạng không đếm được 'enforcement'.",
+      "relatedCollocations": [
+        "legally enforceable",
+        "impose administrative sanctions",
+        "selective law enforcement"
+      ],
+      "linkedVocabIds": [
+        "u01-v25-enforce"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-19-enforce"
+      ]
+    },
+    {
+      "id": "u01-c59",
+      "collocation": "legal accountability",
+      "pattern": "Adjective + Noun",
+      "topic": "Legal Accountability",
+      "cefr": "B2",
+      "ipaUk": "/ˈliː.ɡəl əˌkaʊn.təˈbɪl.ə.ti/",
+      "ipaUs": "/ˈliː.ɡəl əˌkaʊn.təˈbɪl.ə.t̬i/",
+      "meaningVi": "trách nhiệm giải trình pháp lý",
+      "definitionEn": "The obligation of public officials and institutions to answer before courts and tribunals for the lawfulness of their acts.",
+      "grammarExplanationVi": "Tính từ 'legal' đứng trước danh từ không đếm được 'accountability'. Thường đối chiếu với 'political accountability' (trách nhiệm chính trị trước cử tri/nghị viện).",
+      "usageNotes": "Trong lý thuyết quản trị, 'legal accountability' vận hành thông qua tòa án và cơ quan thanh tra/kiểm toán, khác với 'electoral accountability' vận hành qua lá phiếu.",
+      "academicRegister": "Formal Academic / Public Law & Governance",
+      "examples": [
+        {
+          "en": "Independent administrative courts reinforce **legal accountability** by enabling citizens to challenge unlawful agency decisions.",
+          "vi": "Tòa án hành chính độc lập củng cố trách nhiệm giải trình pháp lý bằng cách cho phép công dân khiếu kiện các quyết định trái luật của cơ quan quản lý."
+        },
+        {
+          "en": "Accountability literature distinguishes **legal accountability** before judicial forums from political accountability before voters.",
+          "vi": "Tài liệu về trách nhiệm giải trình phân biệt trách nhiệm giải trình pháp lý trước thiết chế tư pháp với trách nhiệm giải trình chính trị trước cử tri."
+        }
+      ],
+      "commonMistakes": "Không dùng dạng số nhiều 'legal accountabilities'.",
+      "relatedCollocations": [
+        "hold officials accountable",
+        "subject to judicial review",
+        "adhere to due process"
+      ],
+      "linkedVocabIds": [
+        "u01-v03-accountability",
+        "u01-v29-accountable"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-05-accountable"
+      ]
+    },
+    {
+      "id": "u01-c60",
+      "collocation": "repeal obsolete statutes",
+      "pattern": "Verb + Noun",
+      "topic": "Legislation and Legislative Processes",
+      "cefr": "C1",
+      "ipaUk": "/rɪˈpiːl ˌɒb.səlˈiːt ˈstætʃ.uːts/",
+      "ipaUs": "/rɪˈpiːl ˌɑːb.səˈliːt ˈstætʃ.uːts/",
+      "meaningVi": "bãi bỏ các đạo luật lỗi thời",
+      "definitionEn": "To formally revoke or annul outdated laws that conflict with modern constitutional standards or administrative needs.",
+      "grammarExplanationVi": "Ngoại động từ 'repeal' + tính từ 'obsolete' + danh từ số nhiều 'statutes' (trái nghĩa với 'enact').",
+      "usageNotes": "Thuật ngữ chuẩn trong hoạt động rà soát, hệ thống hóa và pháp điển hóa văn bản quy phạm pháp luật.",
+      "academicRegister": "Formal Academic / Legislative Studies & Law",
+      "examples": [
+        {
+          "en": "The parliamentary legal committee recommended a clean-up bill to **repeal obsolete statutes** that overlapped with the new commercial code.",
+          "vi": "Ủy ban pháp luật của nghị viện kiến nghị dự luật rà soát nhằm bãi bỏ các đạo luật lỗi thời chồng chéo với bộ luật thương mại mới."
+        },
+        {
+          "en": "Regulatory reform studies emphasize that periodic reviews to **repeal obsolete statutes** reduce legal ambiguity for courts and enterprises.",
+          "vi": "Các nghiên cứu cải cách pháp quy nhấn mạnh rằng rà soát định kỳ để bãi bỏ đạo luật lỗi thời làm giảm sự mơ hồ pháp lý cho tòa án và doanh nghiệp."
+        }
+      ],
+      "commonMistakes": "Phân biệt 'repeal' (bãi bỏ đạo luật bằng văn bản lập pháp) với 'invalidate/strike down' (tòa án tuyên vô hiệu luật vi hiến).",
+      "relatedCollocations": [
+        "enact primary legislation",
+        "statutory obligations",
+        "alleviate regulatory burden"
+      ],
+      "linkedVocabIds": [
+        "u01-v31-legislative",
+        "u01-v32-statutory"
+      ],
+      "linkedWordFamilyIds": [
+        "wf-18-legislate"
+      ]
+    }
+  ],
+  "exercises": {
+    "multipleChoice": [
+      {
+        "id": "u01-c-mc01",
+        "collocationId": "u01-c01",
+        "question": "Constitutional charters specify which bodies are empowered to ______ political authority.",
+        "options": [
+          "do",
+          "exercise",
+          "invent",
+          "spend"
+        ],
+        "answer": "exercise",
+        "explanationVi": "Cụm kết hợp chuẩn trong khoa học chính trị là 'exercise political authority' (thực thi thẩm quyền chính trị).",
+        "translationVi": "Hiến chương quy định rõ những cơ quan nào được trao quyền thực thi thẩm quyền chính trị."
+      },
+      {
+        "id": "u01-c-mc02",
+        "collocationId": "u01-c03",
+        "question": "Credible electoral institutions help ______ democratic legitimacy after a transition.",
+        "options": [
+          "consolidate",
+          "inflate",
+          "erase",
+          "dismiss"
+        ],
+        "answer": "consolidate",
+        "explanationVi": "'Consolidate democratic legitimacy' là kết hợp từ chuẩn để diễn tả việc củng cố và ổn định tính chính danh dân chủ.",
+        "translationVi": "Các thiết chế bầu cử đáng tin cậy giúp củng cố tính chính danh dân chủ sau chuyển đổi."
+      },
+      {
+        "id": "u01-c-mc03",
+        "collocationId": "u01-c04",
+        "question": "Opaque procurement decisions can gradually ______ public trust in local government.",
+        "options": [
+          "erode",
+          "build",
+          "polish",
+          "multiply"
+        ],
+        "answer": "erode",
+        "explanationVi": "'Erode public trust' diễn tả sự xói mòn niềm tin công chúng theo thời gian.",
+        "translationVi": "Các quyết định mua sắm thiếu minh bạch có thể dần làm xói mòn niềm tin công chúng vào chính quyền địa phương."
+      },
+      {
+        "id": "u01-c-mc04",
+        "collocationId": "u01-c05",
+        "question": "Constitutional checks limit how cabinets ______ executive power.",
+        "options": [
+          "wield",
+          "carry",
+          "wear",
+          "borrow"
+        ],
+        "answer": "wield",
+        "explanationVi": "'Wield executive power' là cụm từ học thuật chuẩn chỉ việc nắm giữ và vận hành quyền hành pháp.",
+        "translationVi": "Cơ chế kiểm soát hiến pháp giới hạn cách nội các vận hành quyền hành pháp."
+      },
+      {
+        "id": "u01-c-mc05",
+        "collocationId": "u01-c12",
+        "question": "Impartial dispute resolution strengthens confidence ______ public institutions.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "for"
+        ],
+        "answer": "in",
+        "explanationVi": "Danh từ 'confidence' khi chỉ niềm tin vào thiết chế luôn đi với giới từ 'in'.",
+        "translationVi": "Giải quyết tranh chấp công tâm củng cố niềm tin vào các thiết chế công."
+      },
+      {
+        "id": "u01-c-mc06",
+        "collocationId": "u01-c13",
+        "question": "Parliamentary oversight committees exist to ______ public officials accountable for agency spending.",
+        "options": [
+          "hold",
+          "take",
+          "bring",
+          "put"
+        ],
+        "answer": "hold",
+        "explanationVi": "Cấu trúc kết hợp chuẩn là 'hold [officials] accountable for [something]' (buộc quan chức chịu trách nhiệm giải trình).",
+        "translationVi": "Các ủy ban giám sát của nghị viện tồn tại để buộc quan chức công chịu trách nhiệm giải trình về chi tiêu của cơ quan."
+      },
+      {
+        "id": "u01-c-mc07",
+        "collocationId": "u01-c14",
+        "question": "Publishing itemized municipal budgets helps ______ budgetary transparency.",
+        "options": [
+          "enhance",
+          "enlarge",
+          "lengthen",
+          "widen"
+        ],
+        "answer": "enhance",
+        "explanationVi": "'Enhance budgetary transparency' là kết hợp từ học thuật chuẩn để diễn tả việc nâng cao tính minh bạch ngân sách.",
+        "translationVi": "Công bố ngân sách đô thị chi tiết theo từng khoản mục giúp nâng cao tính minh bạch ngân sách."
+      },
+      {
+        "id": "u01-c-mc08",
+        "collocationId": "u01-c15",
+        "question": "Civil service meritocracy and independent auditing are essential to ______ systemic corruption.",
+        "options": [
+          "curb",
+          "shrink",
+          "fold",
+          "trim"
+        ],
+        "answer": "curb",
+        "explanationVi": "'Curb systemic corruption' là cụm từ chuẩn xác để chỉ việc kiềm chế tham nhũng mang tính hệ thống.",
+        "translationVi": "Chế độ công vụ trọng dụng nhân tài và kiểm toán độc lập là thiết yếu để kiềm chế tham nhũng mang tính hệ thống."
+      },
+      {
+        "id": "u01-c-mc09",
+        "collocationId": "u01-c17",
+        "question": "International conventions define corruption as the abuse of ______ power for private gain.",
+        "options": [
+          "entrusted",
+          "trusted",
+          "believed",
+          "handed"
+        ],
+        "answer": "entrusted",
+        "explanationVi": "Cụm định nghĩa pháp lý chuẩn là 'abuse of entrusted power' (lạm dụng quyền lực được giao phó).",
+        "translationVi": "Các công ước quốc tế định nghĩa tham nhũng là sự lạm dụng quyền lực được giao phó vì lợi ích tư."
+      },
+      {
+        "id": "u01-c-mc10",
+        "collocationId": "u01-c22",
+        "question": "State-guaranteed infrastructure loans remain subject ______ audit scrutiny.",
+        "options": [
+          "to",
+          "for",
+          "with",
+          "of"
+        ],
+        "answer": "to",
+        "explanationVi": "Cụm cố định trong luật tài chính công là 'subject to audit scrutiny' (chịu sự thẩm tra kiểm toán).",
+        "translationVi": "Các khoản vay hạ tầng được nhà nước bảo lãnh vẫn phải chịu sự thẩm tra kiểm toán."
+      },
+      {
+        "id": "u01-c-mc11",
+        "collocationId": "u01-c25",
+        "question": "Financial reforms were enacted to ______ regulatory oversight of systemic banks.",
+        "options": [
+          "strengthen",
+          "lengthen",
+          "fold",
+          "borrow"
+        ],
+        "answer": "strengthen",
+        "explanationVi": "Cụm kết hợp chuẩn trong quản trị và luật tài chính là 'strengthen regulatory oversight' (tăng cường giám sát pháp quy).",
+        "translationVi": "Các cải cách tài chính được ban hành nhằm tăng cường giám sát pháp quy đối với các ngân hàng hệ thống."
+      },
+      {
+        "id": "u01-c-mc12",
+        "collocationId": "u01-c26",
+        "question": "When an agency prioritizes industry profits over public safety, scholars describe this failure as regulatory ______.",
+        "options": [
+          "capture",
+          "seizure",
+          "arrest",
+          "grasp"
+        ],
+        "answer": "capture",
+        "explanationVi": "'Regulatory capture' là thuật ngữ kinh tế chính trị chuẩn chỉ tình trạng cơ quan điều tiết bị nhóm lợi ích ngành thao túng.",
+        "translationVi": "Khi một cơ quan ưu tiên lợi nhuận ngành hơn an toàn công chúng, học giả mô tả thất bại này là sự thao túng cơ quan điều tiết."
+      },
+      {
+        "id": "u01-c-mc13",
+        "collocationId": "u01-c28",
+        "question": "Digital licensing portals aim to ______ bureaucratic procedures for small businesses.",
+        "options": [
+          "streamline",
+          "straighten",
+          "flatten",
+          "narrow"
+        ],
+        "answer": "streamline",
+        "explanationVi": "'Streamline bureaucratic procedures' là kết hợp chuẩn mang nghĩa tinh gọn thủ tục hành chính.",
+        "translationVi": "Các cổng cấp phép số nhằm tinh gọn thủ tục hành chính cho doanh nghiệp nhỏ."
+      },
+      {
+        "id": "u01-c-mc14",
+        "collocationId": "u01-c29",
+        "question": "Accessible public consultations help ______ civic participation across diverse communities.",
+        "options": [
+          "broaden",
+          "stretch",
+          "spread",
+          "inflate"
+        ],
+        "answer": "broaden",
+        "explanationVi": "'Broaden civic participation' diễn tả việc mở rộng phạm vi tham gia công dân một cách tự nhiên và chuẩn học thuật.",
+        "translationVi": "Các cuộc tham vấn công khai dễ tiếp cận giúp mở rộng sự tham gia công dân giữa các cộng đồng đa dạng."
+      },
+      {
+        "id": "u01-c-mc15",
+        "collocationId": "u01-c35",
+        "question": "Citizens' assemblies provide a structured forum to engage ______ public deliberation.",
+        "options": [
+          "in",
+          "on",
+          "with",
+          "at"
+        ],
+        "answer": "in",
+        "explanationVi": "Cụm động từ cố định là 'engage in public deliberation' (tham gia thảo luận công khai có cân nhắc).",
+        "translationVi": "Các hội đồng công dân cung cấp diễn đàn có cấu trúc để tham gia thảo luận công khai có cân nhắc."
+      },
+      {
+        "id": "u01-c-mc16",
+        "collocationId": "u01-c37",
+        "question": "Transferring operational service delivery from central ministries to provincial departments is known as ______ decentralization.",
+        "options": [
+          "administrative",
+          "administration",
+          "administrator",
+          "administer"
+        ],
+        "answer": "administrative",
+        "explanationVi": "Cần tính từ 'administrative' đứng trước danh từ 'decentralization' để tạo thành cụm thuật ngữ 'administrative decentralization' (phân cấp hành chính).",
+        "translationVi": "Việc chuyển giao cung ứng dịch vụ điều hành từ các bộ trung ương sang các sở cấp tỉnh được gọi là phân cấp hành chính."
+      },
+      {
+        "id": "u01-c-mc17",
+        "collocationId": "u01-c39",
+        "question": "Constitutional courts are mandated to ______ constitutional order and invalidate conflicting statutes.",
+        "options": [
+          "uphold",
+          "hold up",
+          "lift up",
+          "raise"
+        ],
+        "answer": "uphold",
+        "explanationVi": "'Uphold constitutional order' là kết hợp từ pháp lý chuẩn mang nghĩa bảo vệ và duy trì trật tự hiến định.",
+        "translationVi": "Tòa án hiến pháp có thẩm quyền bảo vệ trật tự hiến định và tuyên vô hiệu các đạo luật trái hiến pháp."
+      },
+      {
+        "id": "u01-c-mc18",
+        "collocationId": "u01-c41",
+        "question": "Regulatory sanctions imposed by public agencies remain subject ______ judicial review.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "with"
+        ],
+        "answer": "to",
+        "explanationVi": "Cấu trúc cố định trong luật hành chính và hiến pháp là 'subject to judicial review' (chịu sự xem xét tư pháp).",
+        "translationVi": "Các chế tài pháp quy do cơ quan công áp đặt vẫn phải chịu sự xem xét tư pháp."
+      },
+      {
+        "id": "u01-c-mc19",
+        "collocationId": "u01-c44",
+        "question": "Enabling statutes allow ministries to ______ administrative authority to specialized regional boards.",
+        "options": [
+          "delegate",
+          "relegate",
+          "dedicate",
+          "navigate"
+        ],
+        "answer": "delegate",
+        "explanationVi": "'Delegate administrative authority' là cụm động từ chuẩn chỉ việc ủy quyền hành chính cho cơ quan cấp dưới.",
+        "translationVi": "Các đạo luật trao quyền cho phép các bộ ủy quyền hành chính cho các ban chuyên môn khu vực."
+      },
+      {
+        "id": "u01-c-mc20",
+        "collocationId": "u01-c46",
+        "question": "Administrative tribunals must adhere ______ due process before revoking operating licenses.",
+        "options": [
+          "to",
+          "with",
+          "on",
+          "for"
+        ],
+        "answer": "to",
+        "explanationVi": "Nội động từ 'adhere' luôn đi kèm giới từ 'to' trong cụm 'adhere to due process'.",
+        "translationVi": "Các tòa hành chính phải tuân thủ quy trình tố tụng công bằng trước khi thu hồi giấy phép hoạt động."
+      },
+      {
+        "id": "u01-c-mc21",
+        "collocationId": "u01-c49",
+        "question": "A legislature may ______ primary legislation in accordance with the applicable constitutional procedures.",
+        "options": [
+          "enact",
+          "install",
+          "erect",
+          "appoint"
+        ],
+        "answer": "enact",
+        "explanationVi": "Động từ chuẩn kết hợp với 'primary legislation' là 'enact' (ban hành đạo luật gốc).",
+        "translationVi": "Cơ quan lập pháp có thể ban hành luật theo các thủ tục hiến định hiện hành."
+      },
+      {
+        "id": "u01-c-mc22",
+        "collocationId": "u01-c51",
+        "question": "Applying penalties unevenly across favored and disfavored firms is termed ______ law enforcement.",
+        "options": [
+          "selective",
+          "selected",
+          "selecting",
+          "selection"
+        ],
+        "answer": "selective",
+        "explanationVi": "Tính từ 'selective' đứng trước 'law enforcement' tạo thành thuật ngữ 'selective law enforcement' (thực thi pháp luật chọn lọc).",
+        "translationVi": "Việc áp dụng chế tài không đồng đều giữa doanh nghiệp được ưu ái và không được ưu ái được gọi là thực thi pháp luật chọn lọc."
+      },
+      {
+        "id": "u01-c-mc23",
+        "collocationId": "u01-c52",
+        "question": "Regular environmental inspections help ______ regulatory compliance across manufacturing plants.",
+        "options": [
+          "ensure",
+          "invent",
+          "erase",
+          "securely"
+        ],
+        "answer": "ensure",
+        "explanationVi": "'Ensure regulatory compliance' là kết hợp chuẩn mang nghĩa bảo đảm sự tuân thủ pháp quy.",
+        "translationVi": "Thanh tra môi trường định kỳ giúp bảo đảm sự tuân thủ pháp quy tại các nhà máy sản xuất."
+      },
+      {
+        "id": "u01-c-mc24",
+        "collocationId": "u01-c53",
+        "question": "Supervisory agencies may ______ administrative sanctions on enterprises that violate safety standards.",
+        "options": [
+          "impose",
+          "expose",
+          "compose",
+          "propose"
+        ],
+        "answer": "impose",
+        "explanationVi": "Cấu trúc chuẩn trong luật hành chính là 'impose administrative sanctions on [violators]'.",
+        "translationVi": "Các cơ quan giám sát có thể áp đặt chế tài hành chính đối với doanh nghiệp vi phạm tiêu chuẩn an toàn."
+      },
+      {
+        "id": "u01-c-mc25",
+        "collocationId": "u01-c56",
+        "question": "Public procurement tenders must comply ______ statutory requirements on financial disclosure.",
+        "options": [
+          "with",
+          "to",
+          "for",
+          "by"
+        ],
+        "answer": "with",
+        "explanationVi": "Nội động từ 'comply' bắt buộc đi kèm giới từ 'with' ('comply with statutory requirements').",
+        "translationVi": "Hồ sơ đấu thầu mua sắm công phải tuân thủ các yêu cầu luật định về công bố tài chính."
+      }
+    ],
+    "fillInTheBlanks": [
+      {
+        "id": "u01-c-fb01",
+        "collocationId": "u01-c02",
+        "prompt": "Effective multi-______ governance coordinates central ministries and local councils.",
+        "hint": "Adjective + Noun (quản trị đa cấp)",
+        "answer": "level",
+        "accepted": [
+          "level"
+        ],
+        "explanationVi": "Cụm 'multi-level governance' dùng 'level' ở dạng số ít làm thành phần tính từ ghép.",
+        "translationVi": "Quản trị đa cấp hiệu quả điều phối các bộ trung ương và hội đồng địa phương."
+      },
+      {
+        "id": "u01-c-fb02",
+        "collocationId": "u01-c06",
+        "prompt": "Legislative committees worked to ______ cross-party consensus on the budget bill.",
+        "hint": "Verb + Noun (xây dựng đồng thuận)",
+        "answer": "build",
+        "accepted": [
+          "build",
+          "forge"
+        ],
+        "explanationVi": "Cụm chuẩn là 'build cross-party consensus' (chấp nhận 'forge' như biến thể đồng nghĩa học thuật).",
+        "translationVi": "Các ủy ban lập pháp nỗ lực xây dựng đồng thuận liên đảng cho dự luật ngân sách."
+      },
+      {
+        "id": "u01-c-fb03",
+        "collocationId": "u01-c08",
+        "prompt": "A reform package must be politically ______ to pass parliament.",
+        "hint": "Adverb + Adjective (khả thi về mặt chính trị)",
+        "answer": "feasible",
+        "accepted": [
+          "feasible"
+        ],
+        "explanationVi": "Sau trạng từ 'politically' cần tính từ 'feasible' (khả thi).",
+        "translationVi": "Gói cải cách phải khả thi về mặt chính trị để được nghị viện thông qua."
+      },
+      {
+        "id": "u01-c-fb04",
+        "collocationId": "u01-c09",
+        "prompt": "Independent commissions derive authority ______ statutory mandates.",
+        "hint": "Verb + Preposition (có được thẩm quyền từ)",
+        "answer": "from",
+        "accepted": [
+          "from"
+        ],
+        "explanationVi": "'Derive authority from' là cụm cố định với giới từ 'from'.",
+        "translationVi": "Các ủy ban độc lập có được thẩm quyền từ các đạo luật trao quyền."
+      },
+      {
+        "id": "u01-c-fb05",
+        "collocationId": "u01-c11",
+        "prompt": "The incoming executive claimed a ______ for civil service reform.",
+        "hint": "Verb + Preposition (ủy nhiệm chính trị)",
+        "answer": "mandate",
+        "accepted": [
+          "mandate"
+        ],
+        "explanationVi": "Cụm chuẩn là 'claim a mandate for [reform/policy]'.",
+        "translationVi": "Cơ quan hành pháp mới tuyên bố nhận được ủy nhiệm cho cải cách công vụ."
+      },
+      {
+        "id": "u01-c-fb06",
+        "collocationId": "u01-c16",
+        "prompt": "Procurement evaluators must declare any potential ______ of interest prior to reviewing tenders.",
+        "hint": "Noun + Preposition (xung đột lợi ích)",
+        "answer": "conflict",
+        "accepted": [
+          "conflict"
+        ],
+        "explanationVi": "Cụm danh từ cố định là 'conflict of interest' (xung đột lợi ích).",
+        "translationVi": "Người chấm thầu phải kê khai mọi xung đột lợi ích tiềm ẩn trước khi xem xét hồ sơ dự thầu."
+      },
+      {
+        "id": "u01-c-fb07",
+        "collocationId": "u01-c18",
+        "prompt": "Effective ______ protection helps civil servants report procurement fraud without fear of retaliation.",
+        "hint": "Noun + Noun (bảo vệ người tố giác)",
+        "answer": "whistleblower",
+        "accepted": [
+          "whistleblower"
+        ],
+        "explanationVi": "Cụm danh từ ghép chuẩn là 'whistleblower protection'.",
+        "translationVi": "Việc bảo vệ người tố giác hiệu quả giúp công chức báo cáo gian lận mua sắm mà không sợ bị trả đũa."
+      },
+      {
+        "id": "u01-c-fb08",
+        "collocationId": "u01-c19",
+        "prompt": "Annual ______ disclosure rules require senior officials to report property and financial holdings.",
+        "hint": "Noun + Noun (kê khai tài sản)",
+        "answer": "asset",
+        "accepted": [
+          "asset"
+        ],
+        "explanationVi": "Danh từ 'asset' ở dạng số ít đứng trước 'disclosure' tạo thành cụm 'asset disclosure'.",
+        "translationVi": "Quy định kê khai tài sản hằng năm yêu cầu quan chức cấp cao báo cáo tài sản và nắm giữ tài chính."
+      },
+      {
+        "id": "u01-c-fb09",
+        "collocationId": "u01-c23",
+        "prompt": "Open budget portals ______ fiscal openness by allowing citizens to track public expenditures.",
+        "hint": "Verb + Noun (thúc đẩy sự công khai tài khóa)",
+        "answer": "foster",
+        "accepted": [
+          "foster",
+          "promote"
+        ],
+        "explanationVi": "Cụm chuẩn là 'foster fiscal openness' (thúc đẩy/nuôi dưỡng sự công khai tài khóa).",
+        "translationVi": "Cổng ngân sách mở thúc đẩy sự công khai tài khóa bằng cách cho phép người dân theo dõi chi tiêu công."
+      },
+      {
+        "id": "u01-c-fb10",
+        "collocationId": "u01-c24",
+        "prompt": "Transparent e-tendering systems ______ corrupt practices in public contracting.",
+        "hint": "Verb + Noun (răn đe hành vi tham nhũng)",
+        "answer": "deter",
+        "accepted": [
+          "deter"
+        ],
+        "explanationVi": "Động từ 'deter' kết hợp với 'corrupt practices' mang nghĩa răn đe, ngăn ngừa từ trước.",
+        "translationVi": "Hệ thống đấu thầu điện tử minh bạch răn đe các hành vi tham nhũng trong hợp đồng công."
+      },
+      {
+        "id": "u01-c-fb11",
+        "collocationId": "u01-c27",
+        "prompt": "A dedicated task force was formed to ______ institutional reform across public agencies.",
+        "hint": "Verb + Noun (dẫn dắt cải cách thiết chế)",
+        "answer": "spearhead",
+        "accepted": [
+          "spearhead",
+          "lead"
+        ],
+        "explanationVi": "Động từ 'spearhead' kết hợp với 'institutional reform' mang nghĩa dẫn dắt, tiên phong thúc đẩy cải cách.",
+        "translationVi": "Một tổ công tác chuyên trách được thành lập để dẫn dắt cải cách thiết chế tại các cơ quan công."
+      },
+      {
+        "id": "u01-c-fb12",
+        "collocationId": "u01-c30",
+        "prompt": "Municipal planners adopted ______ decision-making to incorporate resident feedback into zoning plans.",
+        "hint": "Adjective + Noun (ra quyết định có sự tham gia)",
+        "answer": "participatory",
+        "accepted": [
+          "participatory"
+        ],
+        "explanationVi": "Tính từ chuẩn đứng trước 'decision-making' là 'participatory'.",
+        "translationVi": "Các nhà quy hoạch đô thị áp dụng cơ chế ra quyết định có sự tham gia để đưa phản hồi của cư dân vào quy hoạch."
+      },
+      {
+        "id": "u01-c-fb13",
+        "collocationId": "u01-c31",
+        "prompt": "Consolidated reporting forms help ______ regulatory burden on newly registered enterprises.",
+        "hint": "Verb + Noun (giảm nhẹ gánh nặng pháp quy)",
+        "answer": "alleviate",
+        "accepted": [
+          "alleviate",
+          "reduce",
+          "ease"
+        ],
+        "explanationVi": "Cụm chuẩn là 'alleviate regulatory burden' (chấp nhận 'reduce' hoặc 'ease' như biến thể đúng ngữ pháp).",
+        "translationVi": "Biểu mẫu báo cáo hợp nhất giúp giảm nhẹ gánh nặng pháp quy cho doanh nghiệp mới đăng ký."
+      },
+      {
+        "id": "u01-c-fb14",
+        "collocationId": "u01-c33",
+        "prompt": "Transparent community forums ______ civic engagement between election cycles.",
+        "hint": "Verb + Noun (thúc đẩy sự gắn kết công dân)",
+        "answer": "foster",
+        "accepted": [
+          "foster",
+          "encourage",
+          "promote"
+        ],
+        "explanationVi": "Cụm kết hợp chuẩn là 'foster civic engagement'.",
+        "translationVi": "Các diễn đàn cộng đồng minh bạch thúc đẩy sự gắn kết công dân giữa các kỳ bầu cử."
+      },
+      {
+        "id": "u01-c-fb15",
+        "collocationId": "u01-c36",
+        "prompt": "Multilingual voter guides help lower barriers ______ participation in local consultations.",
+        "hint": "Noun + Preposition (rào cản đối với sự tham gia)",
+        "answer": "to",
+        "accepted": [
+          "to"
+        ],
+        "explanationVi": "Danh từ 'barriers' đi với giới từ 'to' trong cụm cố định 'barriers to participation'.",
+        "translationVi": "Tài liệu hướng dẫn cử tri đa ngôn ngữ giúp hạ thấp rào cản đối với sự tham gia trong tham vấn địa phương."
+      },
+      {
+        "id": "u01-c-fb16",
+        "collocationId": "u01-c38",
+        "prompt": "Strict rules against partisan campaigning by career officials safeguard civil service ______.",
+        "hint": "Noun + Noun (tính trung lập của nền công vụ)",
+        "answer": "neutrality",
+        "accepted": [
+          "neutrality"
+        ],
+        "explanationVi": "Cụm danh từ chuẩn là 'civil service neutrality' (tính trung lập của nền công vụ).",
+        "translationVi": "Các quy định nghiêm ngặt cấm công chức chuyên nghiệp vận động đảng phái bảo vệ tính trung lập của nền công vụ."
+      },
+      {
+        "id": "u01-c-fb17",
+        "collocationId": "u01-c40",
+        "prompt": "The constitutional ______ of powers divides state authority among legislative, executive, and judicial organs.",
+        "hint": "Noun + Preposition (sự phân chia quyền lực)",
+        "answer": "separation",
+        "accepted": [
+          "separation"
+        ],
+        "explanationVi": "Cụm thuật ngữ hiến pháp chuẩn là 'separation of powers'.",
+        "translationVi": "Sự phân chia quyền lực hiến định phân định quyền lực nhà nước giữa các cơ quan lập pháp, hành pháp và tư pháp."
+      },
+      {
+        "id": "u01-c-fb18",
+        "collocationId": "u01-c42",
+        "prompt": "Judicial independence is ______ entrenched and cannot be altered by an ordinary legislative majority.",
+        "hint": "Adverb + Adjective (được ghi nhận vững chắc trong hiến pháp)",
+        "answer": "constitutionally",
+        "accepted": [
+          "constitutionally"
+        ],
+        "explanationVi": "Trạng từ 'constitutionally' bổ nghĩa cho tính từ phân từ 'entrenched'.",
+        "translationVi": "Tính độc lập tư pháp được ghi nhận vững chắc trong hiến pháp và không thể bị thay đổi bởi đa số lập pháp thông thường."
+      },
+      {
+        "id": "u01-c-fb19",
+        "collocationId": "u01-c45",
+        "prompt": "Competitive entrance exams support a professional, ______-based civil service.",
+        "hint": "Adjective + Noun (dựa trên năng lực)",
+        "answer": "merit",
+        "accepted": [
+          "merit"
+        ],
+        "explanationVi": "Tính từ ghép 'merit-based' kết hợp với 'civil service' tạo thành cụm 'merit-based civil service'.",
+        "translationVi": "Các kỳ thi tuyển cạnh tranh hỗ trợ xây dựng nền công vụ chuyên nghiệp, dựa trên năng lực."
+      },
+      {
+        "id": "u01-c-fb20",
+        "collocationId": "u01-c48",
+        "prompt": "The fiscal reform package aims to ______ fiscal powers to municipal authorities.",
+        "hint": "Verb + Noun (phân quyền tài khóa)",
+        "answer": "devolve",
+        "accepted": [
+          "devolve",
+          "transfer"
+        ],
+        "explanationVi": "Động từ chuyên ngành chuẩn là 'devolve' trong cụm 'devolve fiscal powers'.",
+        "translationVi": "Gói cải cách tài khóa nhằm phân quyền tài khóa cho chính quyền đô thị."
+      },
+      {
+        "id": "u01-c-fb21",
+        "collocationId": "u01-c50",
+        "prompt": "Line ministries must ______ implementing decrees to specify operational rules for the new statute.",
+        "hint": "Verb + Noun (ban hành nghị định hướng dẫn thi hành)",
+        "answer": "promulgate",
+        "accepted": [
+          "promulgate",
+          "issue"
+        ],
+        "explanationVi": "Động từ học thuật và pháp lý chuẩn là 'promulgate' trong cụm 'promulgate implementing decrees'.",
+        "translationVi": "Các bộ chuyên ngành phải ban hành nghị định hướng dẫn thi hành để quy định chi tiết quy tắc vận hành đạo luật mới."
+      },
+      {
+        "id": "u01-c-fb22",
+        "collocationId": "u01-c54",
+        "prompt": "Binding environmental standards are ______ enforceable through administrative courts.",
+        "hint": "Adverb + Adjective (có hiệu lực cưỡng chế về mặt pháp lý)",
+        "answer": "legally",
+        "accepted": [
+          "legally"
+        ],
+        "explanationVi": "Trạng từ 'legally' bổ nghĩa cho tính từ 'enforceable'.",
+        "translationVi": "Các tiêu chuẩn môi trường ràng buộc có hiệu lực cưỡng chế về mặt pháp lý thông qua tòa hành chính."
+      },
+      {
+        "id": "u01-c-fb23",
+        "collocationId": "u01-c55",
+        "prompt": "Local agencies must fulfill their ______ obligations to publish annual audit summaries.",
+        "hint": "Adjective + Noun (các nghĩa vụ theo luật định)",
+        "answer": "statutory",
+        "accepted": [
+          "statutory",
+          "legal"
+        ],
+        "explanationVi": "Tính từ chuẩn đứng trước 'obligations' để chỉ nghĩa vụ do đạo luật quy định là 'statutory'.",
+        "translationVi": "Các cơ quan địa phương phải thực hiện nghĩa vụ theo luật định về công bố tóm tắt kiểm toán hằng năm."
+      },
+      {
+        "id": "u01-c-fb24",
+        "collocationId": "u01-c57",
+        "prompt": "Clear local guidelines and adequate funding help ______ the implementation gap.",
+        "hint": "Verb + Noun (thu hẹp khoảng cách thực thi)",
+        "answer": "bridge",
+        "accepted": [
+          "bridge",
+          "narrow",
+          "close"
+        ],
+        "explanationVi": "Cụm kết hợp chuẩn trong chính sách công là 'bridge the implementation gap'.",
+        "translationVi": "Hướng dẫn địa phương rõ ràng và ngân sách đầy đủ giúp thu hẹp khoảng cách giữa luật và thực thi."
+      },
+      {
+        "id": "u01-c-fb25",
+        "collocationId": "u01-c60",
+        "prompt": "Parliament passed a legal-reform act to ______ obsolete statutes that conflicted with modern codes.",
+        "hint": "Verb + Noun (bãi bỏ các đạo luật lỗi thời)",
+        "answer": "repeal",
+        "accepted": [
+          "repeal",
+          "revoke"
+        ],
+        "explanationVi": "Động từ chuẩn chỉ việc nghị viện bãi bỏ đạo luật cũ là 'repeal'.",
+        "translationVi": "Nghị viện thông qua đạo luật cải cách pháp luật nhằm bãi bỏ các đạo luật lỗi thời mâu thuẫn với các bộ luật hiện đại."
+      }
+    ],
+    "matching": [
+      {
+        "id": "u01-c-mt01",
+        "collocationId": "u01-c01",
+        "left": "exercise political authority",
+        "right": "apply legitimate institutional power to make binding decisions",
+        "explanationVi": "'Exercise political authority' tương ứng với việc vận hành thẩm quyền chính trị hợp pháp."
+      },
+      {
+        "id": "u01-c-mt02",
+        "collocationId": "u01-c07",
+        "left": "political stability",
+        "right": "durability of political institutions and orderly succession",
+        "explanationVi": "'Political stability' chỉ sự ổn định bền vững của thể chế và chuyển giao quyền lực."
+      },
+      {
+        "id": "u01-c-mt03",
+        "collocationId": "u01-c10",
+        "left": "legitimacy deficit",
+        "right": "perceived shortfall in representation or normative acceptance",
+        "explanationVi": "'Legitimacy deficit' nghĩa là thâm hụt tính chính danh."
+      },
+      {
+        "id": "u01-c-mt04",
+        "collocationId": "u01-c12",
+        "left": "confidence in institutions",
+        "right": "public reliance on the fairness and competence of state bodies",
+        "explanationVi": "'Confidence in institutions' chỉ niềm tin của công chúng vào các thiết chế."
+      },
+      {
+        "id": "u01-c-mt05",
+        "collocationId": "u01-c13",
+        "left": "hold officials accountable",
+        "right": "require officeholders to justify decisions and face consequences",
+        "explanationVi": "'Hold officials accountable' nghĩa là buộc quan chức chịu trách nhiệm giải trình."
+      },
+      {
+        "id": "u01-c-mt06",
+        "collocationId": "u01-c16",
+        "left": "conflict of interest",
+        "right": "clash between private financial ties and impartial public duty",
+        "explanationVi": "'Conflict of interest' chỉ xung đột lợi ích giữa tư lợi và công vụ."
+      },
+      {
+        "id": "u01-c-mt07",
+        "collocationId": "u01-c20",
+        "left": "institutional oversight",
+        "right": "formal review of executive bodies by legislatures, courts, or auditors",
+        "explanationVi": "'Institutional oversight' chỉ sự giám sát thiết chế giữa các cơ quan nhà nước."
+      },
+      {
+        "id": "u01-c-mt08",
+        "collocationId": "u01-c21",
+        "left": "public integrity",
+        "right": "consistent alignment of official conduct with ethical norms and public interest",
+        "explanationVi": "'Public integrity' nghĩa là liêm chính công."
+      },
+      {
+        "id": "u01-c-mt09",
+        "collocationId": "u01-c26",
+        "left": "regulatory capture",
+        "right": "domination of a supervisory agency by the industry it regulates",
+        "explanationVi": "'Regulatory capture' chỉ tình trạng cơ quan điều tiết bị nhóm lợi ích ngành thao túng."
+      },
+      {
+        "id": "u01-c-mt10",
+        "collocationId": "u01-c30",
+        "left": "participatory decision-making",
+        "right": "governance model integrating citizen input before final policy adoption",
+        "explanationVi": "'Participatory decision-making' nghĩa là quy trình ra quyết định có sự tham gia của người dân."
+      },
+      {
+        "id": "u01-c-mt11",
+        "collocationId": "u01-c32",
+        "left": "overhaul administrative structures",
+        "right": "comprehensively reorganize public agencies and reporting lines",
+        "explanationVi": "'Overhaul administrative structures' chỉ sự cải tổ toàn diện cơ cấu bộ máy hành chính."
+      },
+      {
+        "id": "u01-c-mt12",
+        "collocationId": "u01-c34",
+        "left": "participatory budgeting",
+        "right": "process allowing citizens to deliberate and vote on public spending priorities",
+        "explanationVi": "'Participatory budgeting' nghĩa là ngân sách có sự tham gia trực tiếp của công dân."
+      },
+      {
+        "id": "u01-c-mt13",
+        "collocationId": "u01-c37",
+        "left": "administrative decentralization",
+        "right": "transfer of operational service management from central to local agencies",
+        "explanationVi": "'Administrative decentralization' nghĩa là phân cấp hành chính."
+      },
+      {
+        "id": "u01-c-mt14",
+        "collocationId": "u01-c40",
+        "left": "separation of powers",
+        "right": "division of state authority among legislative, executive, and judicial branches",
+        "explanationVi": "'Separation of powers' chỉ sự phân chia quyền lực giữa các nhánh nhà nước."
+      },
+      {
+        "id": "u01-c-mt15",
+        "collocationId": "u01-c43",
+        "left": "checks and balances",
+        "right": "mechanisms allowing state branches to scrutinize and counterbalance one another",
+        "explanationVi": "'Checks and balances' nghĩa là cơ chế kiểm soát và đối trọng."
+      },
+      {
+        "id": "u01-c-mt16",
+        "collocationId": "u01-c47",
+        "left": "executive overreach",
+        "right": "executive action exceeding constitutional or statutory limits",
+        "explanationVi": "'Executive overreach' chỉ sự lấn quyền của nhánh hành pháp."
+      },
+      {
+        "id": "u01-c-mt17",
+        "collocationId": "u01-c49",
+        "left": "enact primary legislation",
+        "right": "formally pass foundational statutes through a legislative assembly",
+        "explanationVi": "'Enact primary legislation' nghĩa là ban hành đạo luật gốc thông qua cơ quan lập pháp."
+      },
+      {
+        "id": "u01-c-mt18",
+        "collocationId": "u01-c51",
+        "left": "selective law enforcement",
+        "right": "uneven application of legal rules and sanctions across different actors",
+        "explanationVi": "'Selective law enforcement' chỉ sự thực thi pháp luật chọn lọc, thiếu nhất quán."
+      },
+      {
+        "id": "u01-c-mt19",
+        "collocationId": "u01-c58",
+        "left": "enforcement mechanisms",
+        "right": "inspections, sanctions, and judicial remedies compelling compliance",
+        "explanationVi": "'Enforcement mechanisms' nghĩa là các cơ chế thực thi pháp luật và quy định."
+      },
+      {
+        "id": "u01-c-mt20",
+        "collocationId": "u01-c59",
+        "left": "legal accountability",
+        "right": "duty of public officials to answer before courts for the lawfulness of acts",
+        "explanationVi": "'Legal accountability' nghĩa là trách nhiệm giải trình pháp lý trước tòa án."
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "u01-c-ec01",
+        "collocationId": "u01-c01",
+        "incorrectSentence": "The cabinet cannot do political authority without constitutional limits.",
+        "errorSegment": "do political authority",
+        "correctedSegment": "exercise political authority",
+        "correctedSentence": "The cabinet cannot exercise political authority without constitutional limits.",
+        "explanationVi": "Thay 'do political authority' bằng 'exercise political authority' để đúng kết hợp từ học thuật.",
+        "translationVi": "Nội các không thể thực thi thẩm quyền chính trị nếu thiếu giới hạn hiến pháp."
+      },
+      {
+        "id": "u01-c-ec02",
+        "collocationId": "u01-c08",
+        "incorrectSentence": "Fiscal adjustments must remain political feasible during economic slowdowns.",
+        "errorSegment": "political feasible",
+        "correctedSegment": "politically feasible",
+        "correctedSentence": "Fiscal adjustments must remain politically feasible during economic slowdowns.",
+        "explanationVi": "Dùng trạng từ 'politically' thay cho tính từ 'political' để bổ nghĩa cho tính từ 'feasible'.",
+        "translationVi": "Các điều chỉnh tài khóa phải duy trì tính khả thi về mặt chính trị trong giai đoạn suy giảm kinh tế."
+      },
+      {
+        "id": "u01-c-ec03",
+        "collocationId": "u01-c12",
+        "incorrectSentence": "Survey data shows declining confidence to institutions after scandals.",
+        "errorSegment": "confidence to institutions",
+        "correctedSegment": "confidence in institutions",
+        "correctedSentence": "Survey data shows declining confidence in institutions after scandals.",
+        "explanationVi": "Sửa giới từ 'to' thành 'in' trong cụm cố định 'confidence in institutions'.",
+        "translationVi": "Dữ liệu khảo sát cho thấy niềm tin vào các thiết chế suy giảm sau các bê bối."
+      },
+      {
+        "id": "u01-c-ec04",
+        "collocationId": "u01-c13",
+        "incorrectSentence": "Independent courts help keep officials accountable of unlawful administrative rulings.",
+        "errorSegment": "keep officials accountable of",
+        "correctedSegment": "hold officials accountable for",
+        "correctedSentence": "Independent courts help hold officials accountable for unlawful administrative rulings.",
+        "explanationVi": "Sửa 'keep officials accountable of' thành cụm chuẩn 'hold officials accountable for'.",
+        "translationVi": "Tòa án độc lập giúp buộc quan chức chịu trách nhiệm giải trình về các quyết định hành chính trái luật."
+      },
+      {
+        "id": "u01-c-ec05",
+        "collocationId": "u01-c16",
+        "incorrectSentence": "Senior regulators must disclose all conflict of interests before joining advisory boards.",
+        "errorSegment": "conflict of interests",
+        "correctedSegment": "conflicts of interest",
+        "correctedSentence": "Senior regulators must disclose all conflicts of interest before joining advisory boards.",
+        "explanationVi": "Danh từ trung tâm là 'conflict' nên dạng số nhiều phải là 'conflicts of interest'.",
+        "translationVi": "Các nhà quản lý cấp cao phải kê khai mọi xung đột lợi ích trước khi tham gia hội đồng cố vấn."
+      },
+      {
+        "id": "u01-c-ec06",
+        "collocationId": "u01-c22",
+        "incorrectSentence": "Emergency relief grants are subject of audit scrutiny by parliamentary committees.",
+        "errorSegment": "subject of audit scrutiny",
+        "correctedSegment": "subject to audit scrutiny",
+        "correctedSentence": "Emergency relief grants are subject to audit scrutiny by parliamentary committees.",
+        "explanationVi": "Giới từ chuẩn sau 'subject' trong cụm này là 'to' ('subject to audit scrutiny').",
+        "translationVi": "Các khoản trợ cấp cứu trợ khẩn cấp phải chịu sự thẩm tra kiểm toán của các ủy ban nghị viện."
+      },
+      {
+        "id": "u01-c-ec07",
+        "collocationId": "u01-c28",
+        "incorrectSentence": "E-government portals were launched to streamline bureaucracy procedures across provinces.",
+        "errorSegment": "streamline bureaucracy procedures",
+        "correctedSegment": "streamline bureaucratic procedures",
+        "correctedSentence": "E-government portals were launched to streamline bureaucratic procedures across provinces.",
+        "explanationVi": "Cần dùng tính từ 'bureaucratic' thay cho danh từ 'bureaucracy' để bổ nghĩa cho 'procedures'.",
+        "translationVi": "Các cổng chính phủ điện tử được triển khai nhằm tinh gọn thủ tục hành chính ở các tỉnh."
+      },
+      {
+        "id": "u01-c-ec08",
+        "collocationId": "u01-c35",
+        "incorrectSentence": "Advisory panels encourage residents to engage public deliberation on urban transit.",
+        "errorSegment": "engage public deliberation",
+        "correctedSegment": "engage in public deliberation",
+        "correctedSentence": "Advisory panels encourage residents to engage in public deliberation on urban transit.",
+        "explanationVi": "'Engage' là nội động từ trong ngữ cảnh này nên bắt buộc có giới từ 'in' ('engage in public deliberation').",
+        "translationVi": "Các ban cố vấn khuyến khích cư dân tham gia thảo luận công khai có cân nhắc về giao thông đô thị."
+      },
+      {
+        "id": "u01-c-ec09",
+        "collocationId": "u01-c36",
+        "incorrectSentence": "Complex registration rules create unnecessary barriers for participation among rural voters.",
+        "errorSegment": "barriers for participation",
+        "correctedSegment": "barriers to participation",
+        "correctedSentence": "Complex registration rules create unnecessary barriers to participation among rural voters.",
+        "explanationVi": "Giới từ chuẩn sau 'barriers' là 'to' ('barriers to participation'), không dùng 'for'.",
+        "translationVi": "Quy định đăng ký phức tạp tạo ra những rào cản không cần thiết đối với sự tham gia của cử tri nông thôn."
+      },
+      {
+        "id": "u01-c-ec10",
+        "collocationId": "u01-c41",
+        "incorrectSentence": "Emergency procurement decisions remain subject of judicial review in administrative courts.",
+        "errorSegment": "subject of judicial review",
+        "correctedSegment": "subject to judicial review",
+        "correctedSentence": "Emergency procurement decisions remain subject to judicial review in administrative courts.",
+        "explanationVi": "Sửa giới từ 'of' thành 'to' trong cụm cố định 'subject to judicial review'.",
+        "translationVi": "Các quyết định mua sắm khẩn cấp vẫn chịu sự xem xét tư pháp tại tòa hành chính."
+      },
+      {
+        "id": "u01-c-ec11",
+        "collocationId": "u01-c42",
+        "incorrectSentence": "Fundamental due-process guarantees are constitutional entrenched in the basic law.",
+        "errorSegment": "constitutional entrenched",
+        "correctedSegment": "constitutionally entrenched",
+        "correctedSentence": "Fundamental due-process guarantees are constitutionally entrenched in the basic law.",
+        "explanationVi": "Cần dùng trạng từ 'constitutionally' thay cho tính từ 'constitutional' để bổ nghĩa cho phân từ 'entrenched'.",
+        "translationVi": "Các bảo đảm cơ bản về quy trình tố tụng công bằng được ghi nhận vững chắc trong hiến pháp."
+      },
+      {
+        "id": "u01-c-ec12",
+        "collocationId": "u01-c46",
+        "incorrectSentence": "Regulatory agencies must adhere due process when imposing administrative sanctions.",
+        "errorSegment": "adhere due process",
+        "correctedSegment": "adhere to due process",
+        "correctedSentence": "Regulatory agencies must adhere to due process when imposing administrative sanctions.",
+        "explanationVi": "'Adhere' là nội động từ nên bắt buộc phải có giới từ 'to' ('adhere to due process').",
+        "translationVi": "Các cơ quan điều tiết phải tuân thủ quy trình tố tụng công bằng khi áp đặt chế tài hành chính."
+      },
+      {
+        "id": "u01-c-ec13",
+        "collocationId": "u01-c50",
+        "incorrectSentence": "Ministries must promulgate implemented decrees before local agencies can enforce the new tax law.",
+        "errorSegment": "implemented decrees",
+        "correctedSegment": "implementing decrees",
+        "correctedSentence": "Ministries must promulgate implementing decrees before local agencies can enforce the new tax law.",
+        "explanationVi": "Cần dùng phân từ hiện tại 'implementing' (có chức năng hướng dẫn thi hành) thay vì 'implemented' trong cụm 'implementing decrees'.",
+        "translationVi": "Các bộ phải ban hành nghị định hướng dẫn thi hành trước khi cơ quan địa phương có thể thực thi luật thuế mới."
+      },
+      {
+        "id": "u01-c-ec14",
+        "collocationId": "u01-c54",
+        "incorrectSentence": "Treaty obligations become legal enforceable domestically once ratified by parliament.",
+        "errorSegment": "legal enforceable",
+        "correctedSegment": "legally enforceable",
+        "correctedSentence": "Treaty obligations become legally enforceable domestically once ratified by parliament.",
+        "explanationVi": "Dùng trạng từ 'legally' thay cho tính từ 'legal' để bổ nghĩa cho tính từ 'enforceable'.",
+        "translationVi": "Các nghĩa vụ điều ước trở nên có hiệu lực cưỡng chế pháp lý ở trong nước sau khi được nghị viện phê chuẩn."
+      },
+      {
+        "id": "u01-c-ec15",
+        "collocationId": "u01-c56",
+        "incorrectSentence": "State enterprises must comply statutory requirements regarding annual audit publication.",
+        "errorSegment": "comply statutory requirements",
+        "correctedSegment": "comply with statutory requirements",
+        "correctedSentence": "State enterprises must comply with statutory requirements regarding annual audit publication.",
+        "explanationVi": "'Comply' là nội động từ nên bắt buộc phải có giới từ 'with' ('comply with statutory requirements').",
+        "translationVi": "Doanh nghiệp nhà nước phải tuân thủ các yêu cầu luật định về công bố kiểm toán hằng năm."
+      }
+    ],
+    "sentenceCompletion": [
+      {
+        "id": "u01-c-sc01",
+        "collocationId": "u01-c03",
+        "prompt": "Inclusive public consultations help ______ (củng cố tính chính danh dân chủ) in newly established institutions.",
+        "answer": "consolidate democratic legitimacy",
+        "accepted": [
+          "consolidate democratic legitimacy"
+        ],
+        "explanationVi": "Sau 'help' dùng cụm động từ nguyên mẫu 'consolidate democratic legitimacy'.",
+        "translationVi": "Tham vấn công chúng bao trùm giúp củng cố tính chính danh dân chủ trong các thiết chế mới thành lập."
+      },
+      {
+        "id": "u01-c-sc02",
+        "collocationId": "u01-c04",
+        "prompt": "Repeated policy reversals can ______ (làm xói mòn niềm tin công chúng) in regulatory bodies.",
+        "answer": "erode public trust",
+        "accepted": [
+          "erode public trust"
+        ],
+        "explanationVi": "Sau động từ khuyết thiếu 'can' dùng 'erode public trust'.",
+        "translationVi": "Việc đảo chiều chính sách lặp lại có thể làm xói mòn niềm tin công chúng vào các cơ quan điều tiết."
+      },
+      {
+        "id": "u01-c-sc03",
+        "collocationId": "u01-c09",
+        "prompt": "Administrative tribunals ______ (có được thẩm quyền từ) constitutional and statutory law.",
+        "answer": "derive authority from",
+        "accepted": [
+          "derive authority from"
+        ],
+        "explanationVi": "Chủ ngữ số nhiều 'Administrative tribunals' đi với động từ nguyên mẫu 'derive authority from'.",
+        "translationVi": "Các tòa hành chính có được thẩm quyền từ luật hiến pháp và luật định."
+      },
+      {
+        "id": "u01-c-sc04",
+        "collocationId": "u01-c14",
+        "prompt": "Open procurement dashboards were introduced to ______ (nâng cao tính minh bạch ngân sách) across ministries.",
+        "answer": "enhance budgetary transparency",
+        "accepted": [
+          "enhance budgetary transparency"
+        ],
+        "explanationVi": "Sau 'to' dùng cụm động từ nguyên mẫu 'enhance budgetary transparency'.",
+        "translationVi": "Bảng điều khiển mua sắm công khai được đưa vào sử dụng nhằm nâng cao tính minh bạch ngân sách giữa các bộ."
+      },
+      {
+        "id": "u01-c-sc05",
+        "collocationId": "u01-c20",
+        "prompt": "Effective ______ (giám sát thiết chế) prevents executive agencies from exceeding their statutory mandates.",
+        "answer": "institutional oversight",
+        "accepted": [
+          "institutional oversight"
+        ],
+        "explanationVi": "Cụm danh từ 'institutional oversight' đóng vai trò chủ ngữ của câu.",
+        "translationVi": "Giám sát thiết chế hiệu quả ngăn các cơ quan hành pháp vượt quá thẩm quyền luật định."
+      },
+      {
+        "id": "u01-c-sc06",
+        "collocationId": "u01-c21",
+        "prompt": "Clear ethics codes and random asset checks safeguard ______ (liêm chính công) in the civil service.",
+        "answer": "public integrity",
+        "accepted": [
+          "public integrity"
+        ],
+        "explanationVi": "Cụm danh từ không đếm được 'public integrity' làm tân ngữ trực tiếp cho 'safeguard'.",
+        "translationVi": "Quy tắc đạo đức rõ ràng và kiểm tra tài sản ngẫu nhiên bảo vệ liêm chính công trong nền công vụ."
+      },
+      {
+        "id": "u01-c-sc07",
+        "collocationId": "u01-c25",
+        "prompt": "Recent financial legislation seeks to ______ (tăng cường giám sát pháp quy) over non-bank lenders.",
+        "answer": "strengthen regulatory oversight",
+        "accepted": [
+          "strengthen regulatory oversight"
+        ],
+        "explanationVi": "Sau 'seeks to' dùng cụm động từ nguyên mẫu 'strengthen regulatory oversight'.",
+        "translationVi": "Đạo luật tài chính gần đây tìm cách tăng cường giám sát pháp quy đối với các tổ chức cho vay phi ngân hàng."
+      },
+      {
+        "id": "u01-c-sc08",
+        "collocationId": "u01-c27",
+        "prompt": "A cross-party commission was appointed to ______ (dẫn dắt cải cách thiết chế) in the civil service.",
+        "answer": "spearhead institutional reform",
+        "accepted": [
+          "spearhead institutional reform",
+          "spearhead institutional reforms"
+        ],
+        "explanationVi": "Sau 'appointed to' dùng cụm động từ nguyên mẫu 'spearhead institutional reform'.",
+        "translationVi": "Một ủy ban liên đảng được bổ nhiệm để dẫn dắt cải cách thiết chế trong nền công vụ."
+      },
+      {
+        "id": "u01-c-sc09",
+        "collocationId": "u01-c29",
+        "prompt": "Digital town halls and open consultations help ______ (mở rộng sự tham gia công dân) in local planning.",
+        "answer": "broaden civic participation",
+        "accepted": [
+          "broaden civic participation"
+        ],
+        "explanationVi": "Sau 'help' dùng cụm động từ nguyên mẫu 'broaden civic participation'.",
+        "translationVi": "Đối thoại trực tuyến và tham vấn mở giúp mở rộng sự tham gia công dân trong quy hoạch địa phương."
+      },
+      {
+        "id": "u01-c-sc10",
+        "collocationId": "u01-c38",
+        "prompt": "Clear promotion standards and non-partisan ethics rules protect ______ (tính trung lập của nền công vụ).",
+        "answer": "civil service neutrality",
+        "accepted": [
+          "civil service neutrality"
+        ],
+        "explanationVi": "Cụm danh từ 'civil service neutrality' làm tân ngữ trực tiếp cho động từ 'protect'.",
+        "translationVi": "Tiêu chuẩn thăng tiến rõ ràng và quy tắc đạo đức phi đảng phái bảo vệ tính trung lập của nền công vụ."
+      },
+      {
+        "id": "u01-c-sc11",
+        "collocationId": "u01-c39",
+        "prompt": "Independent courts and parliamentary oversight work together to ______ (bảo vệ và duy trì trật tự hiến định).",
+        "answer": "uphold constitutional order",
+        "accepted": [
+          "uphold constitutional order",
+          "uphold the constitutional order"
+        ],
+        "explanationVi": "Sau 'to' dùng cụm động từ nguyên mẫu 'uphold constitutional order'.",
+        "translationVi": "Tòa án độc lập và giám sát nghị viện phối hợp để bảo vệ và duy trì trật tự hiến định."
+      },
+      {
+        "id": "u01-c-sc12",
+        "collocationId": "u01-c44",
+        "prompt": "Enabling legislation permits central ministries to ______ (ủy quyền hành chính) to provincial agencies.",
+        "answer": "delegate administrative authority",
+        "accepted": [
+          "delegate administrative authority"
+        ],
+        "explanationVi": "Sau 'to' dùng cụm động từ nguyên mẫu 'delegate administrative authority'.",
+        "translationVi": "Đạo luật trao quyền cho phép các bộ trung ương ủy quyền hành chính cho các cơ quan cấp tỉnh."
+      },
+      {
+        "id": "u01-c-sc13",
+        "collocationId": "u01-c52",
+        "prompt": "Independent licensing boards conduct routine audits to ______ (bảo đảm sự tuân thủ pháp quy).",
+        "answer": "ensure regulatory compliance",
+        "accepted": [
+          "ensure regulatory compliance"
+        ],
+        "explanationVi": "Sau 'to' dùng cụm động từ nguyên mẫu 'ensure regulatory compliance'.",
+        "translationVi": "Các hội đồng cấp phép độc lập tiến hành kiểm toán định kỳ nhằm bảo đảm sự tuân thủ pháp quy."
+      },
+      {
+        "id": "u01-c-sc14",
+        "collocationId": "u01-c53",
+        "prompt": "Environmental regulators are authorized to ______ (áp đặt chế tài hành chính) on facilities exceeding emission caps.",
+        "answer": "impose administrative sanctions",
+        "accepted": [
+          "impose administrative sanctions"
+        ],
+        "explanationVi": "Sau 'authorized to' dùng cụm động từ nguyên mẫu 'impose administrative sanctions'.",
+        "translationVi": "Cơ quan điều tiết môi trường được trao quyền áp đặt chế tài hành chính đối với cơ sở vượt trần phát thải."
+      },
+      {
+        "id": "u01-c-sc15",
+        "collocationId": "u01-c57",
+        "prompt": "Decentralized training and clear technical manuals help ______ (thu hẹp khoảng cách giữa luật và thực thi).",
+        "answer": "bridge the implementation gap",
+        "accepted": [
+          "bridge the implementation gap",
+          "narrow the implementation gap",
+          "close the implementation gap"
+        ],
+        "explanationVi": "Sau 'help' dùng cụm động từ nguyên mẫu 'bridge the implementation gap'.",
+        "translationVi": "Đào tạo phân cấp và cẩm nang kỹ thuật rõ ràng giúp thu hẹp khoảng cách giữa luật và thực thi."
+      }
+    ]
+  }
+}
