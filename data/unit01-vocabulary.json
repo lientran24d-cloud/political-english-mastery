@@ -1,0 +1,1250 @@
+{
+  "unitId": 1,
+  "unitSlug": "politics-and-governance",
+  "unitTitle": "Politics and Governance",
+  "section": "A",
+  "sectionTitle": "Vocabulary",
+  "cefrRange": "B2-C1",
+  "entries": [
+    {
+      "id": "u01-v01-governance",
+      "word": "governance",
+      "ipaUk": "/ˈɡʌv.ən.əns/",
+      "ipaUs": "/ˈɡʌv.ɚ.nəns/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "quản trị, cơ chế điều hành",
+      "definitionEn": "The processes, institutions, and norms through which authority is exercised and public affairs are managed.",
+      "grammaticalUsage": "Primarily uncountable in political science when referring to systems or frameworks of rule; countable only in specialized comparative contexts denoting distinct governance models.",
+      "grammaticalPatterns": [
+        "good/multi-level/corporate/global governance",
+        "governance framework / mechanism / structure",
+        "exercise governance over [institution/sector]"
+      ],
+      "examples": [
+        {
+          "en": "Effective multi-level governance requires coordination between central ministries and municipal councils.",
+          "vi": "Quản trị đa cấp hiệu quả đòi hỏi sự phối hợp giữa các bộ ngành trung ương và hội đồng đô thị."
+        },
+        {
+          "en": "Donor agencies increasingly link development assistance to measurable improvements in local governance.",
+          "vi": "Các cơ quan tài trợ ngày càng gắn hỗ trợ phát triển với những cải thiện có thể đo lường trong quản trị địa phương."
+        }
+      ],
+      "collocations": ["good governance", "democratic governance", "governance reform", "regulatory governance"],
+      "synonyms": ["administration", "stewardship", "oversight"],
+      "antonyms": ["misrule", "anarchy"],
+      "wordForms": ["govern (v)", "government (n)", "governmental (adj)", "governor (n)"],
+      "usageNotes": "Do not confuse 'governance' (processes and coordination) with 'government' (the formal state apparatus or cabinet in office)."
+    },
+    {
+      "id": "u01-v02-legitimacy",
+      "word": "legitimacy",
+      "ipaUk": "/ləˈdʒɪt.ə.mə.si/",
+      "ipaUs": "/ləˈdʒɪt.ə.mə.si/",
+      "pos": "noun",
+      "cefr": "C1",
+      "meaningVi": "tính chính danh, tính hợp pháp được thừa nhận",
+      "definitionEn": "The accepted right of a ruler, regime, or institution to exercise authority and command obedience.",
+      "grammaticalUsage": "Usually uncountable in academic prose, often modified by adjectives specifying the source of authority (procedural, output, democratic).",
+      "grammaticalPatterns": [
+        "political/democratic/institutional legitimacy",
+        "confer/undermine/erode legitimacy on [regime]",
+        "legitimacy deficit / crisis"
+      ],
+      "examples": [
+        {
+          "en": "Free and competitive elections are widely treated as a primary source of electoral legitimacy.",
+          "vi": "Bầu cử tự do và cạnh tranh thường được xem là nguồn gốc chủ yếu của tính chính danh bầu cử."
+        },
+        {
+          "en": "Persistent economic stagnation can erode the legitimacy of even entrenched executives.",
+          "vi": "Tình trạng trì trệ kinh tế kéo dài có thể làm xói mòn tính chính danh của cả những cơ quan hành pháp lâu năm."
+        }
+      ],
+      "collocations": ["claim legitimacy", "erosion of legitimacy", "legitimacy crisis", "moral legitimacy"],
+      "synonyms": ["validity", "lawfulness", "sanction"],
+      "antonyms": ["illegitimacy", "usurpation"],
+      "wordForms": ["legitimate (adj/v)", "legitimize (v)", "legitimation (n)", "illegitimate (adj)"],
+      "usageNotes": "Legality refers to compliance with statutes; legitimacy refers to normative acceptance by citizens or peers."
+    },
+    {
+      "id": "u01-v03-accountability",
+      "word": "accountability",
+      "ipaUk": "/əˌkaʊn.təˈbɪl.ə.ti/",
+      "ipaUs": "/əˌkaʊn.təˈbɪl.ə.ti/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "trách nhiệm giải trình",
+      "definitionEn": "The obligation of public officials and institutions to explain their decisions, disclose outcomes, and face sanctions for misconduct.",
+      "grammaticalUsage": "Uncountable abstract noun; frequently paired with 'to' (the forum/public) and 'for' (the actions or mandates).",
+      "grammaticalPatterns": [
+        "hold [officials/agencies] accountable for [action]",
+        "accountability to the electorate / legislature",
+        "horizontal/vertical accountability"
+      ],
+      "examples": [
+        {
+          "en": "Parliamentary oversight committees strengthen executive accountability between election cycles.",
+          "vi": "Các ủy ban giám sát của nghị viện củng cố trách nhiệm giải trình của hành pháp giữa các chu kỳ bầu cử."
+        },
+        {
+          "en": "Without enforceable sanctions, public accountability remains largely rhetorical.",
+          "vi": "Nếu thiếu các chế tài có thể thực thi, trách nhiệm giải trình công phần lớn chỉ mang tính khẩu hiệu."
+        }
+      ],
+      "collocations": ["democratic accountability", "financial accountability", "mechanism of accountability", "ensure accountability"],
+      "synonyms": ["answerability", "responsibility", "liability"],
+      "antonyms": ["impunity", "unaccountability"],
+      "wordForms": ["accountable (adj)", "account (n/v)", "accounting (n)"],
+      "usageNotes": "Use 'accountable to X for Y' rather than 'accountable of Y'."
+    },
+    {
+      "id": "u01-v04-transparency",
+      "word": "transparency",
+      "ipaUk": "/trænˈspær.ən.si/",
+      "ipaUs": "/trænˈsper.ən.si/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "tính minh bạch, sự công khai",
+      "definitionEn": "The openness of decision-making processes, budget records, and regulatory criteria to public scrutiny.",
+      "grammaticalUsage": "Uncountable noun in governance studies; countable plural ('transparencies') is rare and restricted to technical/optical contexts.",
+      "grammaticalPatterns": [
+        "budgetary/fiscal/institutional transparency",
+        "promote/enhance/mandate transparency in [procurement/policy]",
+        "lack of transparency"
+      ],
+      "examples": [
+        {
+          "en": "Open procurement portals have improved transparency in municipal infrastructure contracting.",
+          "vi": "Các cổng mua sắm công khai đã nâng cao tính minh bạch trong đấu thầu hạ tầng đô thị."
+        },
+        {
+          "en": "Transparency alone does not guarantee citizen responsiveness if data is inaccessible.",
+          "vi": "Riêng tính minh bạch chưa bảo đảm khả năng phản hồi với công dân nếu dữ liệu khó tiếp cận."
+        }
+      ],
+      "collocations": ["fiscal transparency", "transparency standards", "greater transparency", "opacity vs. transparency"],
+      "synonyms": ["openness", "clarity", "disclosure"],
+      "antonyms": ["opacity", "secrecy", "obscurity"],
+      "wordForms": ["transparent (adj)", "transparently (adv)"],
+      "usageNotes": "In political analysis, distinguish 'transparency' (information availability) from 'integrity' (ethical conduct)."
+    },
+    {
+      "id": "u01-v05-sovereignty",
+      "word": "sovereignty",
+      "ipaUk": "/ˈsɒv.rɪn.ti/",
+      "ipaUs": "/ˈsɑːv.rən.ti/",
+      "pos": "noun",
+      "cefr": "C1",
+      "meaningVi": "chủ quyền",
+      "definitionEn": "Supreme and independent authority over a polity, territory, or legal jurisdiction.",
+      "grammaticalUsage": "Usually uncountable; takes plural 'sovereignties' in comparative or critical discussions of overlapping jurisdictions.",
+      "grammaticalPatterns": [
+        "national/popular/territorial sovereignty",
+        "pooling/delegation of sovereignty",
+        "infringe on/uphold sovereignty"
+      ],
+      "examples": [
+        {
+          "en": "Treaty membership often entails a negotiated pooling of sovereignty rather than its total surrender.",
+          "vi": "Tư cách thành viên hiệp ước thường kéo theo sự chia sẻ chủ quyền có đàm phán chứ không phải từ bỏ hoàn toàn."
+        },
+        {
+          "en": "Debates over digital sovereignty examine how states regulate cross-border data flows.",
+          "vi": "Các tranh luận về chủ quyền số xem xét cách nhà nước điều tiết dòng chảy dữ liệu xuyên biên giới."
+        }
+      ],
+      "collocations": ["national sovereignty", "popular sovereignty", "respect sovereignty", "sovereign state"],
+      "synonyms": ["autonomy", "supremacy", "independence"],
+      "antonyms": ["subjugation", "vassalage"],
+      "wordForms": ["sovereign (adj/n)", "sovereignties (n pl)"],
+      "usageNotes": "Pronunciation often trips learners: the 'o' is silent or reduced in both UK and US speech."
+    },
+    {
+      "id": "u01-v06-authority",
+      "word": "authority",
+      "ipaUk": "/ɔːˈθɒr.ə.ti/",
+      "ipaUs": "/əˈθɔːr.ə.ti/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "thẩm quyền, quyền uy, cơ quan có thẩm quyền",
+      "definitionEn": "Legitimate power to command, interpret rules, or enforce compliance; in the plural, official agencies.",
+      "grammaticalUsage": "Uncountable for abstract power/expertise; countable plural ('authorities') for regulatory bodies or state officials.",
+      "grammaticalPatterns": [
+        "statutory/executive/moral authority",
+        "vest authority in [body/office]",
+        "regulatory/local authorities"
+      ],
+      "examples": [
+        {
+          "en": "The charter vests primary rulemaking authority in an independent commission.",
+          "vi": "Điều lệ trao thẩm quyền ban hành quy tắc chính cho một ủy ban độc lập."
+        },
+        {
+          "en": "Health authorities published revised guidelines ahead of the legislative session.",
+          "vi": "Các cơ quan y tế có thẩm quyền đã công bố hướng dẫn cập nhật trước kỳ họp lập pháp."
+        }
+      ],
+      "collocations": ["exercise authority", "delegate authority", "competent authority", "central authority"],
+      "synonyms": ["jurisdiction", "mandate", "prerogative"],
+      "antonyms": ["powerlessness", "illegitimacy"],
+      "wordForms": ["authoritative (adj)", "authorize (v)", "authorization (n)"],
+      "usageNotes": "Do not confuse 'authoritative' (reliable, backed by expertise) with 'authoritarian' (concentrating power and curbing dissent)."
+    },
+    {
+      "id": "u01-v07-polity",
+      "word": "polity",
+      "ipaUk": "/ˈpɒl.ə.ti/",
+      "ipaUs": "/ˈpɑː.lə.ti/",
+      "pos": "noun",
+      "cefr": "C1",
+      "meaningVi": "chính thể, cộng đồng chính trị có tổ chức",
+      "definitionEn": "A politically organized society or state entity considered as an institutional unit.",
+      "grammaticalUsage": "Countable noun (plural: 'polities') used predominantly in comparative politics, historical sociology, and political theory.",
+      "grammaticalPatterns": [
+        "democratic/federal/pluralist polity",
+        "within a given polity",
+        "fragmentation of the polity"
+      ],
+      "examples": [
+        {
+          "en": "Deep polarization can strain cohesion across even long-established polities.",
+          "vi": "Sự phân cực sâu sắc có thể làm suy giảm gắn kết ngay cả ở các chính thể đã hình thành lâu đời."
+        },
+        {
+          "en": "Scholars compare federal and unitary polities to assess fiscal equalization.",
+          "vi": "Các học giả so sánh chính thể liên bang và đơn nhất để đánh giá cân bằng tài khóa."
+        }
+      ],
+      "collocations": ["modern polity", "political community", "institutional polity", "pluralistic polity"],
+      "synonyms": ["state", "commonwealth", "regime"],
+      "antonyms": [],
+      "wordForms": ["political (adj)", "politics (n)", "politicize (v)"],
+      "usageNotes": "Avoid using 'polity' in casual conversation; reserve it for formal political science analysis."
+    },
+    {
+      "id": "u01-v08-constituency",
+      "word": "constituency",
+      "ipaUk": "/kənˈstɪtʃ.u.ən.si/",
+      "ipaUs": "/kənˈstɪtʃ.u.ən.si/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "cử tri đoàn, đơn vị bầu cử, nhóm cử tri ủng hộ",
+      "definitionEn": "A body of voters in a defined district, or a broader social group whose interests a politician represents.",
+      "grammaticalUsage": "Countable noun (plural: 'constituencies').",
+      "grammaticalPatterns": [
+        "electoral/core/rural constituency",
+        "appeal to / alienate a constituency",
+        "constituency service"
+      ],
+      "examples": [
+        {
+          "en": "Representatives must balance national policy priorities against local constituency demands.",
+          "vi": "Các đại biểu phải cân bằng ưu tiên chính sách quốc gia với yêu cầu của đơn vị bầu cử địa phương."
+        },
+        {
+          "en": "Reformers sought to broaden their constituency among urban professionals.",
+          "vi": "Những người cải cách tìm cách mở rộng nhóm cử tri ủng hộ trong giới chuyên môn đô thị."
+        }
+      ],
+      "collocations": ["key constituency", "voting constituency", "constituency boundaries", "broaden a constituency"],
+      "synonyms": ["electorate", "district", "following"],
+      "antonyms": [],
+      "wordForms": ["constituent (n/adj)", "constitute (v)", "constitution (n)"],
+      "usageNotes": "Distinguish 'constituency' (voters/group) from 'constitution' (foundational legal document)."
+    },
+    {
+      "id": "u01-v09-corruption",
+      "word": "corruption",
+      "ipaUk": "/kəˈrʌp.ʃən/",
+      "ipaUs": "/kəˈrʌp.ʃən/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "tham nhũng, sự tha hóa (thể chế)",
+      "definitionEn": "The abuse of entrusted power for private gain, or the systemic degradation of institutional norms.",
+      "grammaticalUsage": "Predominantly uncountable in governance and legal discourse; countable only for distinct corrupt schemes or historical texts.",
+      "grammaticalPatterns": [
+        "petty/grand/systemic/endemic corruption",
+        "combat/curb/root out corruption",
+        "anti-corruption campaign / framework"
+      ],
+      "examples": [
+        {
+          "en": "Preventing grand corruption requires asset disclosure rules and independent auditing.",
+          "vi": "Ngăn chặn tham nhũng lớn đòi hỏi quy định kê khai tài sản và kiểm toán độc lập."
+        },
+        {
+          "en": "Studies show that regulatory discretion correlates with corruption risk when oversight is weak.",
+          "vi": "Các nghiên cứu cho thấy quyền tùy nghi điều tiết tương quan với rủi ro tham nhũng khi giám sát yếu."
+        }
+      ],
+      "collocations": ["anti-corruption", "corruption perception", "abuse of office", "bribery and corruption"],
+      "synonyms": ["graft", "venality", "malfeasance"],
+      "antonyms": ["probity", "integrity", "rectitude"],
+      "wordForms": ["corrupt (adj/v)", "corruptible (adj)", "incorruptible (adj)"],
+      "usageNotes": "In academic writing, 'corruption' is neutral-analytical; avoid sensationalist phrasing."
+    },
+    {
+      "id": "u01-v10-regulation",
+      "word": "regulation",
+      "ipaUk": "/ˌreɡ.jəˈleɪ.ʃən/",
+      "ipaUs": "/ˌreɡ.jəˈleɪ.ʃən/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "sự điều tiết, quy định pháp quy",
+      "definitionEn": "Authoritative rules issued by a state or agency to govern conduct, or the act of enforcing such rules.",
+      "grammaticalUsage": "Uncountable for the process/regime of oversight; countable ('regulations') for specific binding rules.",
+      "grammaticalPatterns": [
+        "economic/financial/environmental regulation",
+        "comply with / tighten / deregulate regulations",
+        "regulatory capture / burden"
+      ],
+      "examples": [
+        {
+          "en": "Proportionate regulation protects consumers without stifling small-enterprise innovation.",
+          "vi": "Quy định tương xứng bảo vệ người tiêu dùng mà không bóp nghẹt đổi mới của doanh nghiệp nhỏ."
+        },
+        {
+          "en": "Agencies updated safety regulations following the parliamentary inquiry.",
+          "vi": "Các cơ quan đã cập nhật quy định an toàn sau cuộc điều tra của nghị viện."
+        }
+      ],
+      "collocations": ["regulatory framework", "self-regulation", "compliance costs", "statutory regulation"],
+      "synonyms": ["oversight", "directive", "statute"],
+      "antonyms": ["deregulation", "laissez-faire"],
+      "wordForms": ["regulate (v)", "regulator (n)", "regulatory (adj)"],
+      "usageNotes": "In public policy, 'deregulation' means removing rules; 're-regulation' means redesigning them."
+    },
+    {
+      "id": "u01-v11-bureaucracy",
+      "word": "bureaucracy",
+      "ipaUk": "/bjʊəˈrɒk.rə.si/",
+      "ipaUs": "/bjʊˈrɑː.krə.si/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "bộ máy hành chính, quan liêu",
+      "definitionEn": "An administrative system governed by hierarchical authority, specialized division of labor, and formal rules.",
+      "grammaticalUsage": "Countable (plural: 'bureaucracies' for specific agencies) and uncountable (for administrative systems as a whole).",
+      "grammaticalPatterns": [
+        "state/municipal/meritocratic bureaucracy",
+        "navigate/streamline/reform the bureaucracy",
+        "bureaucratic inertia / discretion"
+      ],
+      "examples": [
+        {
+          "en": "A professional civil service helps insulate the bureaucracy from short-term partisan swings.",
+          "vi": "Một nền công vụ chuyên nghiệp giúp bảo vệ bộ máy hành chính khỏi biến động đảng phái ngắn hạn."
+        },
+        {
+          "en": "Digital one-stop portals have reduced administrative friction across local bureaucracies.",
+          "vi": "Cổng dịch vụ một cửa số đã giảm ma sát hành chính giữa các cơ quan quản lý địa phương."
+        }
+      ],
+      "collocations": ["civil service", "red tape", "administrative capacity", "Weberian bureaucracy"],
+      "synonyms": ["administration", "civil service", "officialdom"],
+      "antonyms": [],
+      "wordForms": ["bureaucrat (n)", "bureaucratic (adj)", "bureaucratization (n)"],
+      "usageNotes": "In sociology and public administration, 'bureaucracy' is a neutral analytical concept, though often pejorative in media."
+    },
+    {
+      "id": "u01-v12-participation",
+      "word": "participation",
+      "ipaUk": "/pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+      "ipaUs": "/pɑːrˌtɪs.əˈpeɪ.ʃən/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "sự tham gia (chính trị, công dân)",
+      "definitionEn": "Active engagement by citizens or stakeholders in elections, consultations, deliberation, and civic life.",
+      "grammaticalUsage": "Uncountable noun, usually followed by 'in' (an activity or process).",
+      "grammaticalPatterns": [
+        "civic/political/electoral participation",
+        "participation in policy consultation / voting",
+        "barriers to participation"
+      ],
+      "examples": [
+        {
+          "en": "Public hearings aim to broaden citizen participation before draft ordinances are finalized.",
+          "vi": "Các phiên điều trần công khai nhằm mở rộng sự tham gia của người dân trước khi hoàn tất dự thảo pháp lệnh."
+        },
+        {
+          "en": "Turnout statistics alone capture only one dimension of political participation.",
+          "vi": "Thống kê tỷ lệ cử tri đi bầu tự nó chỉ phản ánh một chiều kích của sự tham gia chính trị."
+        }
+      ],
+      "collocations": ["civic engagement", "voter turnout", "inclusive participation", "participatory budgeting"],
+      "synonyms": ["involvement", "engagement", "representation"],
+      "antonyms": ["apathy", "disenfranchisement", "abstention"],
+      "wordForms": ["participate (v)", "participant (n)", "participatory (adj)"],
+      "usageNotes": "Prefer 'political participation' over 'political joining' in scholarly writing."
+    },
+    {
+      "id": "u01-v13-stability",
+      "word": "stability",
+      "ipaUk": "/stəˈbɪl.ə.ti/",
+      "ipaUs": "/stəˈbɪl.ə.ti/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "sự ổn định (chính trị, thể chế)",
+      "definitionEn": "Persistence of institutional order, predictable rule transfer, and absence of violent systemic disruption.",
+      "grammaticalUsage": "Generally uncountable; plural 'stabilities' appears only in formal mathematical or systems modeling.",
+      "grammaticalPatterns": [
+        "political/regime/macroeconomic stability",
+        "anchor/preserve/threaten stability",
+        "stability-oriented reform"
+      ],
+      "examples": [
+        {
+          "en": "Institutional predictability underpins long-term political stability and investor confidence.",
+          "vi": "Khả năng dự đoán của thiết chế là nền tảng cho ổn định chính trị dài hạn và niềm tin nhà đầu tư."
+        },
+        {
+          "en": "Analysts distinguish short-term cabinet survival from deeper constitutional stability.",
+          "vi": "Các nhà phân tích phân biệt sự tồn tại ngắn hạn của nội các với sự ổn định hiến pháp sâu xa hơn."
+        }
+      ],
+      "collocations": ["institutional stability", "regional stability", "maintain stability", "destabilize (v)"],
+      "synonyms": ["equilibrium", "steadiness", "durability"],
+      "antonyms": ["instability", "volatility", "turmoil"],
+      "wordForms": ["stable (adj)", "stabilize (v)", "stabilization (n)", "instability (n)"],
+      "usageNotes": "In comparative politics, avoid equating 'stability' automatically with 'democratic consolidation'."
+    },
+    {
+      "id": "u01-v14-pluralism",
+      "word": "pluralism",
+      "ipaUk": "/ˈplʊə.rə.lɪ.zəm/",
+      "ipaUs": "/ˈplʊr.ə.lɪ.zəm/",
+      "pos": "noun",
+      "cefr": "C1",
+      "meaningVi": "chủ nghĩa đa nguyên, tính đa dạng thiết chế/xã hội",
+      "definitionEn": "A political theory and social condition in which diverse groups, interests, and viewpoints coexist within a system.",
+      "grammaticalUsage": "Uncountable noun.",
+      "grammaticalPatterns": [
+        "political/cultural/media pluralism",
+        "institutionalize/safeguard pluralism",
+        "pluralist democracy"
+      ],
+      "examples": [
+        {
+          "en": "Media pluralism allows competing perspectives to inform public debate prior to legislation.",
+          "vi": "Đa nguyên truyền thông cho phép các góc nhìn cạnh tranh định hướng tranh luận công khai trước khi lập pháp."
+        },
+        {
+          "en": "The essay examines how associational pluralism mediates state-society relations.",
+          "vi": "Bài tiểu luận xem xét cách đa nguyên hiệp hội làm trung gian cho quan hệ nhà nước - xã hội."
+        }
+      ],
+      "collocations": ["interest-group pluralism", "value pluralism", "civic pluralism", "pluralistic society"],
+      "synonyms": ["diversity", "heterogeneity"],
+      "antonyms": ["monism", "homogeneity", "uniformity"],
+      "wordForms": ["plural (adj/n)", "pluralist (n/adj)", "pluralistic (adj)"],
+      "usageNotes": "Do not confuse 'pluralism' (coexistence of groups/norms) with 'plurality' (largest share of votes short of a majority)."
+    },
+    {
+      "id": "u01-v15-mandate",
+      "word": "mandate",
+      "ipaUk": "/ˈmæn.deɪt/",
+      "ipaUs": "/ˈmæn.deɪt/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "ủy nhiệm, nhiệm kỳ/thẩm quyền được giao",
+      "definitionEn": "Authority granted by voters, a constitution, or an international body to carry out specific policies.",
+      "grammaticalUsage": "Countable noun (plural: 'mandates'); also used as a transitive verb.",
+      "grammaticalPatterns": [
+        "electoral/constitutional/UN mandate",
+        "receive/renew/exceed a mandate",
+        "unfunded mandate"
+      ],
+      "examples": [
+        {
+          "en": "The incoming administration claimed a decisive mandate for administrative modernization.",
+          "vi": "Chính quyền mới tuyên bố nhận được sự ủy nhiệm rõ rệt cho hiện đại hóa hành chính."
+        },
+        {
+          "en": "Local councils often criticize unfunded mandates transferred from central ministries.",
+          "vi": "Hội đồng địa phương thường phê phán các nhiệm vụ bắt buộc không kèm ngân sách chuyển từ bộ trung ương."
+        }
+      ],
+      "collocations": ["clear mandate", "reform mandate", "renewed mandate", "mandate holders"],
+      "synonyms": ["commission", "directive", "authorization"],
+      "antonyms": [],
+      "wordForms": ["mandate (v)", "mandatory (adj)"],
+      "usageNotes": "In public finance, 'unfunded mandate' is a standard collocation."
+    },
+    {
+      "id": "u01-v16-consensus",
+      "word": "consensus",
+      "ipaUk": "/kənˈsen.səs/",
+      "ipaUs": "/kənˈsen.səs/",
+      "pos": "noun",
+      "cefr": "B2",
+      "meaningVi": "sự đồng thuận",
+      "definitionEn": "General agreement among decision-makers, experts, or citizens on a policy direction or norm.",
+      "grammaticalUsage": "Usually uncountable or countable ('a consensus'); plural 'consensuses' is preferred in academic English over 'consensi'.",
+      "grammaticalPatterns": [
+        "broad/emerging/elite consensus",
+        "build/forge/reach/fray a consensus",
+        "consensus-based decision-making"
+      ],
+      "examples": [
+        {
+          "en": "Building cross-party consensus remains difficult during periods of fiscal austerity.",
+          "vi": "Xây dựng đồng thuận liên đảng vẫn khó khăn trong các giai đoạn thắt chặt tài khóa."
+        },
+        {
+          "en": "A scholarly consensus supports independent central banks for price stability.",
+          "vi": "Sự đồng thuận học thuật ủng hộ ngân hàng trung ương độc lập nhằm ổn định giá cả."
+        }
+      ],
+      "collocations": ["policy consensus", "working consensus", "achieve consensus", "lack of consensus"],
+      "synonyms": ["accord", "concurrence", "unanimity"],
+      "antonyms": ["dissensus", "discord", "deadlock"],
+      "wordForms": ["consensual (adj)", "consensually (adv)"],
+      "usageNotes": "Avoid the redundant phrase 'general consensus' in formal academic prose."
+    },
+    {
+      "id": "u01-v17-deliberation",
+      "word": "deliberation",
+      "ipaUk": "/dɪˌlɪb.ərˈeɪ.ʃən/",
+      "ipaUs": "/dɪˌlɪb.əˈreɪ.ʃən/",
+      "pos": "noun",
+      "cefr": "C1",
+      "meaningVi": "sự thảo luận kỹ lưỡng, cân nhắc tập thể",
+      "definitionEn": "Careful, reasoned discussion and weighing of evidence prior to collective decision-making.",
+      "grammaticalUsage": "Uncountable for the process; countable plural ('deliberations') for formal committee or cabinet sessions.",
+      "grammaticalPatterns": [
+        "public/legislative/committee deliberation",
+        "deliberations of the council",
+        "deliberative democracy"
+      ],
+      "examples": [
+        {
+          "en": "Committee deliberations revealed sharp disagreements over enforcement timelines.",
+          "vi": "Các phiên thảo luận của ủy ban bộc lộ bất đồng sâu sắc về lộ trình thực thi."
+        },
+        {
+          "en": "Citizens' assemblies are designed to foster informed deliberation rather than slogans.",
+          "vi": "Các hội đồng công dân được thiết kế để thúc đẩy thảo luận có cơ sở thay vì khẩu hiệu."
+        }
+      ],
+      "collocations": ["closed-door deliberations", "deliberative process", "reasoned deliberation"],
+      "synonyms": ["consultation", "consideration", "debate"],
+      "antonyms": ["haste", "impulsiveness"],
+      "wordForms": ["deliberate (v/adj)", "deliberately (adv)", "deliberative (adj)"],
+      "usageNotes": "Notice the stress shift: verb/adjective 'deliberate' (/dɪˈlɪb.ər.ət/) vs. noun 'deliberation'."
+    },
+    {
+      "id": "u01-v18-govern",
+      "word": "govern",
+      "ipaUk": "/ˈɡʌv.ən/",
+      "ipaUs": "/ˈɡʌv.ɚn/",
+      "pos": "verb",
+      "cefr": "B2",
+      "meaningVi": "cai quản, điều hành, chi phối",
+      "definitionEn": "To conduct the public policy and administration of a state, or to regulate behavior through rules.",
+      "grammaticalUsage": "Transitive and intransitive verb. Transitive takes a polity, institution, or rule domain; intransitive describes ruling in general.",
+      "grammaticalPatterns": [
+        "govern [a country/sector/conduct]",
+        "be governed by [statutes/norms/precedent]",
+        "govern effectively / democratically"
+      ],
+      "examples": [
+        {
+          "en": "Procurement contracts are governed by public tendering statutes.",
+          "vi": "Các hợp đồng mua sắm được chi phối bởi luật đấu thầu công."
+        },
+        {
+          "en": "Coalitions often struggle to govern cohesively when manifesto pledges conflict.",
+          "vi": "Các liên minh thường gặp khó khăn khi điều hành thống nhất nếu cam kết cương lĩnh mâu thuẫn nhau."
+        }
+      ],
+      "collocations": ["right to govern", "capacity to govern", "governed by law", "governing coalition"],
+      "synonyms": ["administer", "rule", "regulate"],
+      "antonyms": [],
+      "wordForms": ["governance (n)", "government (n)", "governing (adj)", "governable (adj)"],
+      "usageNotes": "Use passive 'be governed by' in legal and institutional analysis to denote binding rules."
+    },
+    {
+      "id": "u01-v19-ratify",
+      "word": "ratify",
+      "ipaUk": "/ˈræt.ɪ.faɪ/",
+      "ipaUs": "/ˈræt.ə.faɪ/",
+      "pos": "verb",
+      "cefr": "C1",
+      "meaningVi": "phê chuẩn, thông qua chính thức",
+      "definitionEn": "To formally confirm or give legal consent to a treaty, constitutional amendment, or agreement.",
+      "grammaticalUsage": "Strictly transitive verb; typically takes a legislature, head of state, or electorate as subject.",
+      "grammaticalPatterns": [
+        "ratify [a treaty/convention/amendment]",
+        "await parliamentary ratification",
+        "duly ratified"
+      ],
+      "examples": [
+        {
+          "en": "The legislature voted to ratify the bilateral framework after months of review.",
+          "vi": "Cơ quan lập pháp đã bỏ phiếu phê chuẩn khuôn khổ song phương sau nhiều tháng rà soát."
+        },
+        {
+          "en": "Signing a convention does not automatically bind a state until it is ratified.",
+          "vi": "Việc ký công ước không tự động ràng buộc một quốc gia cho đến khi được phê chuẩn."
+        }
+      ],
+      "collocations": ["ratify a treaty", "constitutional ratification", "ratification process"],
+      "synonyms": ["approve", "endorse", "validate"],
+      "antonyms": ["reject", "abrogate", "repudiate"],
+      "wordForms": ["ratification (n)", "ratifier (n)"],
+      "usageNotes": "In international law, distinguish 'sign' (initial agreement) from 'ratify' (domestic legal adoption)."
+    },
+    {
+      "id": "u01-v20-promulgate",
+      "word": "promulgate",
+      "ipaUk": "/ˈprɒm.əl.ɡeɪt/",
+      "ipaUs": "/ˈprɑː.məl.ɡeɪt/",
+      "pos": "verb",
+      "cefr": "C1",
+      "meaningVi": "ban hành, công bố chính thức (luật, nghị định)",
+      "definitionEn": "To put a law, decree, or official policy into effect by formal proclamation and publication.",
+      "grammaticalUsage": "Transitive verb; common in constitutional law, administrative studies, and official translations.",
+      "grammaticalPatterns": [
+        "promulgate [a law/decree/statute/code]",
+        "promulgate rules for [implementation]",
+        "newly promulgated"
+      ],
+      "examples": [
+        {
+          "en": "The ministry promulgated implementing decrees to clarify data-protection duties.",
+          "vi": "Bộ đã ban hành các nghị định hướng dẫn thi hành để làm rõ nghĩa vụ bảo vệ dữ liệu."
+        },
+        {
+          "en": "Once promulgated, the charter binds all subnational executive bodies.",
+          "vi": "Sau khi được ban hành, hiến chương ràng buộc mọi cơ quan hành pháp cấp dưới."
+        }
+      ],
+      "collocations": ["promulgate legislation", "promulgate decrees", "official promulgation"],
+      "synonyms": ["enact", "proclaim", "issue"],
+      "antonyms": ["repeal", "rescind", "annul"],
+      "wordForms": ["promulgation (n)"],
+      "usageNotes": "More formal and procedural than 'announce' or 'publish'."
+    },
+    {
+      "id": "u01-v21-institutionalize",
+      "word": "institutionalize",
+      "ipaUk": "/ˌɪn.stɪ.tʃuː.ʃən.əl.aɪz/",
+      "ipaUs": "/ˌɪn.stɪ.tuː.ʃən.əl.aɪz/",
+      "pos": "verb",
+      "cefr": "C1",
+      "meaningVi": "thể chế hóa",
+      "definitionEn": "To embed practices, norms, or consultative mechanisms into stable formal structures.",
+      "grammaticalUsage": "Transitive verb; frequently used in passive voice in comparative politics.",
+      "grammaticalPatterns": [
+        "institutionalize [norms/procedures/oversight]",
+        "become institutionalized",
+        "institutionalized corruption / dialogue"
+      ],
+      "examples": [
+        {
+          "en": "Civil society consultations should be institutionalized rather than treated as ad hoc gestures.",
+          "vi": "Tham vấn xã hội dân sự nên được thể chế hóa thay vì coi là động thái tình huống."
+        },
+        {
+          "en": "Merit-based recruitment helped institutionalize administrative competence.",
+          "vi": "Tuyển dụng dựa trên năng lực đã giúp thể chế hóa năng lực hành chính."
+        }
+      ],
+      "collocations": ["institutionalized practices", "institutionalization process", "formal mechanisms"],
+      "synonyms": ["codify", "embed", "formalize"],
+      "antonyms": ["deinstitutionalize"],
+      "wordForms": ["institutionalization (n)", "institution (n)", "institutional (adj)"],
+      "usageNotes": "UK spelling uses '-ise' (institutionalise); US uses '-ize'."
+    },
+    {
+      "id": "u01-v22-delegate",
+      "word": "delegate",
+      "ipaUk": "/ˈdel.ɪ.ɡeɪt/",
+      "ipaUs": "/ˈdel.ə.ɡeɪt/",
+      "pos": "verb",
+      "cefr": "B2",
+      "meaningVi": "phân quyền, ủy quyền",
+      "definitionEn": "To assign specific decision-making powers or tasks to another official, tier, or agency while retaining ultimate oversight.",
+      "grammaticalUsage": "Transitive verb (sometimes intransitive with 'to'); note noun pronunciation differs (/ˈdel.ɪ.ɡət/).",
+      "grammaticalPatterns": [
+        "delegate [authority/powers] to [agency/tier]",
+        "delegate responsibility for [service]",
+        "delegated legislation"
+      ],
+      "examples": [
+        {
+          "en": "The statute delegates licensing authority to provincial departments.",
+          "vi": "Đạo luật phân quyền cấp phép cho các sở cấp tỉnh."
+        },
+        {
+          "en": "Executives may delegate tasks, but they rarely escape political blame for failures.",
+          "vi": "Lãnh đạo hành pháp có thể ủy quyền công việc, nhưng hiếm khi tránh được trách nhiệm chính trị khi thất bại."
+        }
+      ],
+      "collocations": ["delegate authority", "delegated powers", "principal-agent delegation"],
+      "synonyms": ["devolve", "assign", "entrust"],
+      "antonyms": ["centralize", "concentrate"],
+      "wordForms": ["delegation (n)", "delegate (n)"],
+      "usageNotes": "In public administration, 'delegation' transfers tasks under supervision; 'devolution' shifts broader statutory autonomy."
+    },
+    {
+      "id": "u01-v23-scrutinize",
+      "word": "scrutinize",
+      "ipaUk": "/ˈskruː.tɪ.naɪz/",
+      "ipaUs": "/ˈskruː.tə.naɪz/",
+      "pos": "verb",
+      "cefr": "B2",
+      "meaningVi": "giám sát chặt chẽ, thẩm tra kỹ lưỡng",
+      "definitionEn": "To examine policies, budgets, or nominees critically and in thorough detail.",
+      "grammaticalUsage": "Transitive verb; common in legislative, journalistic, and judicial contexts.",
+      "grammaticalPatterns": [
+        "scrutinize [spending/drafts/nominees]",
+        "come under close/intense scrutiny",
+        "public/audit scrutiny"
+      ],
+      "examples": [
+        {
+          "en": "Audit offices scrutinize off-budget expenditures to detect fiscal risks.",
+          "vi": "Các cơ quan kiểm toán thẩm tra kỹ các khoản chi ngoài ngân sách để phát hiện rủi ro tài khóa."
+        },
+        {
+          "en": "Emergency decrees are often scrutinized more strictly once crises subside.",
+          "vi": "Các sắc lệnh khẩn cấp thường bị xem xét chặt chẽ hơn khi khủng hoảng lắng xuống."
+        }
+      ],
+      "collocations": ["intense scrutiny", "parliamentary scrutiny", "scrutinize records"],
+      "synonyms": ["audit", "examine", "vet"],
+      "antonyms": ["overlook", "rubber-stamp"],
+      "wordForms": ["scrutiny (n)", "scrutinizing (adj)"],
+      "usageNotes": "Noun 'scrutiny' is uncountable and pairs naturally with 'under' or 'subject to'."
+    },
+    {
+      "id": "u01-v24-consolidate",
+      "word": "consolidate",
+      "ipaUk": "/kənˈsɒl.ɪ.deɪt/",
+      "ipaUs": "/kənˈsɑː.lə.deɪt/",
+      "pos": "verb",
+      "cefr": "B2",
+      "meaningVi": "củng cố, hợp nhất",
+      "definitionEn": "To strengthen and stabilize institutions or power, or to merge smaller agencies into a unified structure.",
+      "grammaticalUsage": "Transitive and intransitive verb.",
+      "grammaticalPatterns": [
+        "consolidate [power/gains/democracy/ministries]",
+        "consolidate into [a single agency]",
+        "consolidated budget"
+      ],
+      "examples": [
+        {
+          "en": "The reform consolidated three overlapping inspectorates into one regulatory body.",
+          "vi": "Cuộc cải cách đã hợp nhất ba cơ quan thanh tra chồng chéo thành một cơ quan điều tiết."
+        },
+        {
+          "en": "Rule-of-law guarantees help consolidate institutional trust after transitions.",
+          "vi": "Các bảo đảm pháp quyền giúp củng cố niềm tin thiết chế sau chuyển đổi."
+        }
+      ],
+      "collocations": ["consolidate power", "democratic consolidation", "consolidate reforms"],
+      "synonyms": ["strengthen", "merge", "unify"],
+      "antonyms": ["fragment", "weaken", "disperse"],
+      "wordForms": ["consolidation (n)", "consolidated (adj)"],
+      "usageNotes": "In comparative politics, 'democratic consolidation' denotes durability of norms over multiple electoral cycles."
+    },
+    {
+      "id": "u01-v25-enforce",
+      "word": "enforce",
+      "ipaUk": "/ɪnˈfɔːs/",
+      "ipaUs": "/ɪnˈfɔːrs/",
+      "pos": "verb",
+      "cefr": "B2",
+      "meaningVi": "thực thi, cưỡng chế thi hành",
+      "definitionEn": "To compel observance of laws, rules, or court rulings through administrative or legal sanctions.",
+      "grammaticalUsage": "Transitive verb; takes laws, standards, or mandates as direct objects.",
+      "grammaticalPatterns": [
+        "enforce [laws/regulations/compliance]",
+        "selectively/rigorously enforced",
+        "law enforcement"
+      ],
+      "examples": [
+        {
+          "en": "A statute's real impact depends on whether agencies can enforce it impartially.",
+          "vi": "Tác động thực tế của đạo luật phụ thuộc vào việc các cơ quan có thể thực thi nó công bằng hay không."
+        },
+        {
+          "en": "Selective enforcement undermines both legal certainty and public trust.",
+          "vi": "Việc thực thi chọn lọc làm suy yếu cả tính chắc chắn pháp lý lẫn niềm tin công chúng."
+        }
+      ],
+      "collocations": ["strictly enforce", "enforcement capacity", "enforce compliance", "law enforcement"],
+      "synonyms": ["implement", "execute", "apply"],
+      "antonyms": ["waive", "neglect"],
+      "wordForms": ["enforcement (n)", "enforceable (adj)"],
+      "usageNotes": "Distinguish 'enact' (adopt a law) from 'enforce' (compel compliance with it)."
+    },
+    {
+      "id": "u01-v26-undermine",
+      "word": "undermine",
+      "ipaUk": "/ˌʌn.dəˈmaɪn/",
+      "ipaUs": "/ˌʌn.dɚˈmaɪn/",
+      "pos": "verb",
+      "cefr": "B2",
+      "meaningVi": "làm suy yếu, phá hoại từ bên trong",
+      "definitionEn": "To gradually weaken the authority, credibility, or effectiveness of an institution or policy.",
+      "grammaticalUsage": "Transitive verb; very frequent in academic argument essays.",
+      "grammaticalPatterns": [
+        "undermine [confidence/legitimacy/deterrence]",
+        "severely/systematically undermine",
+        "risk undermining [effort]"
+      ],
+      "examples": [
+        {
+          "en": "Opaque contracting can undermine public confidence in state-led modernization.",
+          "vi": "Đấu thầu thiếu minh bạch có thể làm suy yếu niềm tin công chúng vào hiện đại hóa do nhà nước dẫn dắt."
+        },
+        {
+          "en": "Frequent executive overrides undermine judicial independence.",
+          "vi": "Việc hành pháp can thiệp lấn át thường xuyên làm suy yếu tính độc lập tư pháp."
+        }
+      ],
+      "collocations": ["undermine trust", "undermine authority", "undermine stability"],
+      "synonyms": ["erode", "subvert", "weaken"],
+      "antonyms": ["bolster", "reinforce", "uphold"],
+      "wordForms": ["undermining (adj)"],
+      "usageNotes": "Use 'undermine' for gradual/structural weakening; 'subvert' implies more deliberate overthrow."
+    },
+    {
+      "id": "u01-v27-coopt",
+      "word": "co-opt",
+      "ipaUk": "/kəʊˈɒpt/",
+      "ipaUs": "/koʊˈɑːpt/",
+      "pos": "verb",
+      "cefr": "C1",
+      "meaningVi": "thu nạp, lôi kéo vào hệ thống",
+      "definitionEn": "To assimilate potential critics, elites, or rival groups into existing institutions to neutralize opposition.",
+      "grammaticalUsage": "Transitive verb (also spelled 'coopt').",
+      "grammaticalPatterns": [
+        "co-opt [elites/critics/associations]",
+        "be co-opted into [coalition/state]",
+        "co-optation strategy"
+      ],
+      "examples": [
+        {
+          "en": "Regimes sometimes co-opt business associations through consultative boards.",
+          "vi": "Các chế độ đôi khi thu nạp hiệp hội doanh nghiệp thông qua các hội đồng tham vấn."
+        },
+        {
+          "en": "Scholars debate whether advisory seats empower civic actors or co-opt them.",
+          "vi": "Các học giả tranh luận liệu ghế cố vấn trao quyền cho chủ thể dân sự hay thu nạp họ."
+        }
+      ],
+      "collocations": ["co-opt opposition", "elite co-optation", "co-opted institutions"],
+      "synonyms": ["absorb", "incorporate", "neutralize"],
+      "antonyms": ["alienate", "marginalize"],
+      "wordForms": ["co-optation (n)", "co-optive (adj)"],
+      "usageNotes": "Keep the analytical tone neutral when discussing political sociology literature."
+    },
+    {
+      "id": "u01-v28-deliberate",
+      "word": "deliberate",
+      "ipaUk": "/dɪˈlɪb.ər.ət/",
+      "ipaUs": "/dɪˈlɪb.ɚ.ət/",
+      "pos": "adjective",
+      "cefr": "B2",
+      "meaningVi": "có chủ đích, thận trọng, có cân nhắc",
+      "definitionEn": "Done consciously and intentionally, or characterized by careful, unhurried judgment.",
+      "grammaticalUsage": "Primarily attributive before nouns (for intent) and predicative in legal/formal contexts (for carefulness).",
+      "grammaticalPatterns": [
+        "a deliberate policy/choice/omission",
+        "deliberate effort to [reform]",
+        "deliberate speed"
+      ],
+      "examples": [
+        {
+          "en": "Incrementalism is often a deliberate strategy to manage adjustment costs.",
+          "vi": "Chủ nghĩa tiệm tiến thường là chiến lược có chủ đích nhằm kiểm soát chi phí điều chỉnh."
+        },
+        {
+          "en": "The commission adopted a deliberate pace during public consultations.",
+          "vi": "Ủy ban áp dụng nhịp độ thận trọng trong quá trình tham vấn công chúng."
+        }
+      ],
+      "collocations": ["deliberate policy", "deliberate ambiguity", "deliberate attempt"],
+      "synonyms": ["intentional", "calculated", "measured"],
+      "antonyms": ["inadvertent", "accidental", "hasty"],
+      "wordForms": ["deliberately (adv)", "deliberation (n)", "deliberate (v)"],
+      "usageNotes": "In diplomatic analysis, 'strategic/deliberate ambiguity' is a standard term."
+    },
+    {
+      "id": "u01-v29-accountable",
+      "word": "accountable",
+      "ipaUk": "/əˈkaʊn.tə.bəl/",
+      "ipaUs": "/əˈkaʊn.tə.bəl/",
+      "pos": "adjective",
+      "cefr": "B2",
+      "meaningVi": "có trách nhiệm giải trình, chịu trách nhiệm trước",
+      "definitionEn": "Required to justify actions and accept consequences before an oversight body or the electorate.",
+      "grammaticalUsage": "Predicative adjective (used after linking verbs) and pre-modifier in institutional phrases.",
+      "grammaticalPatterns": [
+        "accountable to [parliament/voters/board]",
+        "accountable for [outcomes/funds]",
+        "publically/democratically accountable"
+      ],
+      "examples": [
+        {
+          "en": "State-owned enterprises must remain financially accountable to taxpayers.",
+          "vi": "Doanh nghiệp nhà nước phải duy trì trách nhiệm giải trình tài chính trước người nộp thuế."
+        },
+        {
+          "en": "Unelected regulators still require clear statutory mandates to stay accountable.",
+          "vi": "Các cơ quan điều tiết không qua bầu cử vẫn cần thẩm quyền luật định rõ ràng để giữ trách nhiệm giải trình."
+        }
+      ],
+      "collocations": ["democratically accountable", "legally accountable", "hold someone accountable"],
+      "synonyms": ["answerable", "liable", "responsible"],
+      "antonyms": ["unaccountable", "exempt"],
+      "wordForms": ["accountability (n)", "unaccountable (adj)"],
+      "usageNotes": "Prefer 'accountable to X' over 'accountable with X'."
+    },
+    {
+      "id": "u01-v30-authoritarian",
+      "word": "authoritarian",
+      "ipaUk": "/ɔːˌθɒr.ɪˈteə.ri.ən/",
+      "ipaUs": "/əˌθɔːr.əˈter.i.ən/",
+      "pos": "adjective",
+      "cefr": "B2",
+      "meaningVi": "độc đoán, tập quyền chuyên chế",
+      "definitionEn": "Favoring concentrated executive authority and limited political pluralism or autonomous opposition.",
+      "grammaticalUsage": "Both attributive (before 'regime', 'tendencies') and predicative; also functions as a countable noun.",
+      "grammaticalPatterns": [
+        "authoritarian regime/rule/resilience",
+        "authoritarian tendencies / backsliding",
+        "semi-authoritarian"
+      ],
+      "examples": [
+        {
+          "en": "Comparative scholars note that authoritarian regimes vary widely in institutional capacity.",
+          "vi": "Các học giả so sánh lưu ý rằng các chế độ độc đoán có năng lực thiết chế rất khác nhau."
+        },
+        {
+          "en": "Economic performance alone cannot explain authoritarian durability.",
+          "vi": "Riêng hiệu quả kinh tế không thể giải thích độ bền vững của các chế độ độc đoán."
+        }
+      ],
+      "collocations": ["authoritarian governance", "authoritarianism (n)", "competitive authoritarianism"],
+      "synonyms": ["autocratic", "dictatorial", "centralized"],
+      "antonyms": ["democratic", "participatory", "libertarian"],
+      "wordForms": ["authoritarianism (n)", "authoritarian (n)"],
+      "usageNotes": "Distinct from 'authoritative', which means trustworthy or officially decisive."
+    },
+    {
+      "id": "u01-v31-legislative",
+      "word": "legislative",
+      "ipaUk": "/ˈledʒ.ɪ.slə.tɪv/",
+      "ipaUs": "/ˈledʒ.ə.slə.tɪv/",
+      "pos": "adjective",
+      "cefr": "B2",
+      "meaningVi": "thuộc lập pháp",
+      "definitionEn": "Relating to the branch of government empowered to draft, debate, amend, and enact statutes.",
+      "grammaticalUsage": "Predominantly attributive adjective before nouns such as 'branch', 'assembly', 'mandate', 'oversight'.",
+      "grammaticalPatterns": [
+        "legislative branch / body / assembly",
+        "legislative gridlock / scrutiny",
+        "exercise legislative power"
+      ],
+      "examples": [
+        {
+          "en": "Legislative committees hold hearings to assess draft bills before floor votes.",
+          "vi": "Các ủy ban lập pháp tổ chức điều trần để đánh giá dự luật trước khi biểu quyết toàn thể."
+        },
+        {
+          "en": "Executive decrees cannot permanently replace legislative authorization in constitutional systems.",
+          "vi": "Sắc lệnh hành pháp không thể thay thế vĩnh viễn thẩm quyền lập pháp trong các hệ thống hiến pháp."
+        }
+      ],
+      "collocations": ["legislative process", "legislative oversight", "legislative agenda"],
+      "synonyms": ["statutory", "parliamentary", "lawmaking"],
+      "antonyms": [],
+      "wordForms": ["legislate (v)", "legislation (n)", "legislature (n)", "legislator (n)"],
+      "usageNotes": "Use 'legislation' (uncountable) for enacted laws; 'legislature' (countable) for the institution."
+    },
+    {
+      "id": "u01-v32-statutory",
+      "word": "statutory",
+      "ipaUk": "/ˈstætʃ.ə.tər.i/",
+      "ipaUs": "/ˈstætʃ.ə.tɔːr.i/",
+      "pos": "adjective",
+      "cefr": "C1",
+      "meaningVi": "theo luật định, do đạo luật quy định",
+      "definitionEn": "Established, required, or authorized by formal legislation rather than custom or informal practice.",
+      "grammaticalUsage": "Attributive adjective; rarely used predicatively.",
+      "grammaticalPatterns": [
+        "statutory duty / authority / limit",
+        "statutory body / independence",
+        "on a statutory footing"
+      ],
+      "examples": [
+        {
+          "en": "The anti-corruption agency operates with statutory independence from ministry directives.",
+          "vi": "Cơ quan phòng, chống tham nhũng hoạt động với tính độc lập theo luật định trước chỉ đạo của bộ."
+        },
+        {
+          "en": "Statutory reporting deadlines compel agencies to publish annual audit summaries.",
+          "vi": "Các thời hạn báo cáo theo luật định buộc các cơ quan công bố tóm tắt kiểm toán hằng năm."
+        }
+      ],
+      "collocations": ["statutory mandate", "statutory framework", "statutory obligations"],
+      "synonyms": ["legislative", "legal", "mandated"],
+      "antonyms": ["discretionary", "customary", "extra-legal"],
+      "wordForms": ["statute (n)", "statutorily (adv)"],
+      "usageNotes": "Do not confuse 'statutory' (created by statute) with 'stationary' (not moving)."
+    },
+    {
+      "id": "u01-v33-partisan",
+      "word": "partisan",
+      "ipaUk": "/ˌpɑː.tɪˈzæn/",
+      "ipaUs": "/ˈpɑːr.tə.zən/",
+      "pos": "adjective",
+      "cefr": "C1",
+      "meaningVi": "mang tính đảng phái, thiên vị phe nhóm",
+      "definitionEn": "Strongly committed to a particular political party, faction, or ideological camp.",
+      "grammaticalUsage": "Attributive and predicative adjective; also countable noun for a supporter or guerrilla fighter.",
+      "grammaticalPatterns": [
+        "partisan polarization / loyalty / divide",
+        "cross-partisan / non-partisan",
+        "hyper-partisan rhetoric"
+      ],
+      "examples": [
+        {
+          "en": "Non-partisan civil service norms help preserve continuity across administrations.",
+          "vi": "Các chuẩn mực công vụ phi đảng phái giúp duy trì tính liên tục giữa các nhiệm kỳ chính quyền."
+        },
+        {
+          "en": "Partisan gridlock can delay essential fiscal appropriations.",
+          "vi": "Bế tắc đảng phái có thể trì hoãn các khoản phân bổ ngân sách thiết yếu."
+        }
+      ],
+      "collocations": ["bipartisan consensus", "non-partisan body", "partisan alignment"],
+      "synonyms": ["factional", "sectarian", "biased"],
+      "antonyms": ["bipartisan", "non-partisan", "impartial"],
+      "wordForms": ["partisanship (n)", "non-partisan (adj)", "bipartisan (adj)"],
+      "usageNotes": "In legislative studies, 'bipartisan' means two-party support; 'non-partisan' means free of party affiliation."
+    },
+    {
+      "id": "u01-v34-equitable",
+      "word": "equitable",
+      "ipaUk": "/ˈek.wɪ.tə.bəl/",
+      "ipaUs": "/ˈek.wɪ.tə.bəl/",
+      "pos": "adjective",
+      "cefr": "C1",
+      "meaningVi": "công bằng, thỏa đáng (về phân bổ/chính sách)",
+      "definitionEn": "Fair, impartial, and proportionate in the distribution of resources, burdens, or legal remedies.",
+      "grammaticalUsage": "Attributive and predicative adjective; common in public policy and welfare economics.",
+      "grammaticalPatterns": [
+        "equitable access / distribution / representation",
+        "socially/regionally equitable",
+        "equitable transition"
+      ],
+      "examples": [
+        {
+          "en": "Intergovernmental transfers aim to ensure more equitable public service delivery.",
+          "vi": "Chuyển giao liên chính phủ nhằm bảo đảm cung ứng dịch vụ công công bằng hơn."
+        },
+        {
+          "en": "Designing equitable climate policies requires compensating vulnerable households.",
+          "vi": "Thiết kế chính sách khí hậu công bằng đòi hỏi bồi hoàn cho các hộ gia đình dễ tổn thương."
+        }
+      ],
+      "collocations": ["equitable growth", "equitable outcome", "equitable allocation"],
+      "synonyms": ["fair", "just", "even-handed"],
+      "antonyms": ["inequitable", "unjust", "disproportionate"],
+      "wordForms": ["equity (n)", "equitably (adv)", "inequitable (adj)"],
+      "usageNotes": "Distinguish 'equitable' (fairness/justice in policy) from 'equal' (identical numeric quantity)."
+    },
+    {
+      "id": "u01-v35-resilient",
+      "word": "resilient",
+      "ipaUk": "/rɪˈzɪl.i.ənt/",
+      "ipaUs": "/rɪˈzɪl.i.ənt/",
+      "pos": "adjective",
+      "cefr": "B2",
+      "meaningVi": "có khả năng chống chịu, phục hồi trước biến động",
+      "definitionEn": "Able to absorb shocks, adapt to crises, and maintain core functions under stress.",
+      "grammaticalUsage": "Attributive and predicative adjective.",
+      "grammaticalPatterns": [
+        "resilient institutions / supply chains",
+        "institutional/fiscal resilience",
+        "resilient against [shocks]"
+      ],
+      "examples": [
+        {
+          "en": "Decentralized emergency protocols make local governance more resilient during disasters.",
+          "vi": "Các quy trình ứng phó khẩn cấp phân tán làm cho quản trị địa phương có sức chống chịu tốt hơn khi thiên tai xảy ra."
+        },
+        {
+          "en": "Transparent debt management strengthens macroeconomic resilience.",
+          "vi": "Quản lý nợ minh bạch củng cố khả năng chống chịu kinh tế vĩ mô."
+        }
+      ],
+      "collocations": ["institutional resilience", "democratic resilience", "build resilience"],
+      "synonyms": ["adaptable", "robust", "durable"],
+      "antonyms": ["fragile", "brittle", "vulnerable"],
+      "wordForms": ["resilience (n)", "resiliently (adv)"],
+      "usageNotes": "Pair with 'against' or 'to' when specifying shocks."
+    },
+    {
+      "id": "u01-v36-impartial",
+      "word": "impartial",
+      "ipaUk": "/ɪmˈpɑː.ʃəl/",
+      "ipaUs": "/ɪmˈpɑːr.ʃəl/",
+      "pos": "adjective",
+      "cefr": "B2",
+      "meaningVi": "vô tư, công tâm, không thiên vị",
+      "definitionEn": "Treating all parties, claims, or citizens according to objective standards without favoritism.",
+      "grammaticalUsage": "Attributive and predicative adjective; frequently paired with 'arbitration', 'judiciary', 'administration'.",
+      "grammaticalPatterns": [
+        "impartial adjudication / administration",
+        "impartial toward/towards [parties]",
+        "remain impartial"
+      ],
+      "examples": [
+        {
+          "en": "Electoral commissions depend on impartial rules to command cross-camp trust.",
+          "vi": "Các ủy ban bầu cử phụ thuộc vào quy tắc công tâm để tạo dựng niềm tin giữa các phe."
+        },
+        {
+          "en": "Civil servants are expected to offer impartial policy advice regardless of cabinet shifts.",
+          "vi": "Công chức được kỳ vọng đưa ra tham vấn chính sách vô tư bất kể thay đổi nội các."
+        }
+      ],
+      "collocations": ["impartial arbiter", "impartial justice", "strictly impartial"],
+      "synonyms": ["unbiased", "neutral", "disinterested"],
+      "antonyms": ["partial", "biased", "partisan"],
+      "wordForms": ["impartiality (n)", "impartially (adv)"],
+      "usageNotes": "Note that 'disinterested' in formal English means impartial, not uninterested."
+    },
+    {
+      "id": "u01-v37-arbitrarily",
+      "word": "arbitrarily",
+      "ipaUk": "/ˌɑː.bɪˈtrer.əl.i/",
+      "ipaUs": "/ˌɑːr.bəˈtrer.ə.li/",
+      "pos": "adverb",
+      "cefr": "C1",
+      "meaningVi": "một cách tùy tiện, võ đoán",
+      "definitionEn": "In a manner based on random whim or unchecked discretion rather than law, reason, or criteria.",
+      "grammaticalUsage": "Mid-position or post-verbal adverb modifying verbs (applied, enforced, dismissed) or adjectives.",
+      "grammaticalPatterns": [
+        "applied/enforced/exercised arbitrarily",
+        "arbitrarily exclude / revoke",
+        "free from arbitrary action"
+      ],
+      "examples": [
+        {
+          "en": "Administrative fines must not be imposed arbitrarily without prior notice.",
+          "vi": "Phạt vi phạm hành chính không được áp đặt tùy tiện nếu không có thông báo trước."
+        },
+        {
+          "en": "The review asked whether licensing thresholds had been shifted arbitrarily.",
+          "vi": "Đợt rà soát đặt câu hỏi liệu các ngưỡng cấp phép có bị thay đổi một cách tùy tiện hay không."
+        }
+      ],
+      "collocations": ["act arbitrarily", "arbitrary discretion", "rule of law"],
+      "synonyms": ["capriciously", "unpredictably", "summarily"],
+      "antonyms": ["systematically", "equitably", "consistently"],
+      "wordForms": ["arbitrary (adj)", "arbitrariness (n)"],
+      "usageNotes": "In legal/governance writing, 'arbitrary' signals absence of principled standards."
+    },
+    {
+      "id": "u01-v38-transparently",
+      "word": "transparently",
+      "ipaUk": "/trænˈspær.ənt.li/",
+      "ipaUs": "/trænˈsper.ənt.li/",
+      "pos": "adverb",
+      "cefr": "B2",
+      "meaningVi": "một cách minh bạch, công khai",
+      "definitionEn": "In a way that makes criteria, funding flows, and rationales clear and verifiable.",
+      "grammaticalUsage": "Adverb of manner, most often placed before the main verb or after the verb phrase.",
+      "grammaticalPatterns": [
+        "operate/report/disclose transparently",
+        "more transparently managed",
+        "transparently communicated"
+      ],
+      "examples": [
+        {
+          "en": "Public-private partnerships perform better when risk allocation is negotiated transparently.",
+          "vi": "Hợp tác công - tư vận hành hiệu quả hơn khi phân bổ rủi ro được đàm phán minh bạch."
+        },
+        {
+          "en": "Authorities should publish grant criteria transparently before calls open.",
+          "vi": "Cơ quan có thẩm quyền nên công bố tiêu chí tài trợ minh bạch trước khi mở hồ sơ."
+        }
+      ],
+      "collocations": ["manage transparently", "report transparently", "transparently accountable"],
+      "synonyms": ["openly", "candidly", "plainly"],
+      "antonyms": ["opaquely", "covertly"],
+      "wordForms": ["transparent (adj)", "transparency (n)"],
+      "usageNotes": "In academic English, prefer 'clearly and verifiably' when describing empirical methods."
+    },
+    {
+      "id": "u01-v39-systematically",
+      "word": "systematically",
+      "ipaUk": "/ˌsɪs.təˈmæt.ɪ.kli/",
+      "ipaUs": "/ˌsɪs.təˈmæt.ɪ.kli/",
+      "pos": "adverb",
+      "cefr": "B2",
+      "meaningVi": "một cách có hệ thống",
+      "definitionEn": "According to a planned, methodical, and consistent procedure across cases or time.",
+      "grammaticalUsage": "Adverb of manner; typically pre-modifies verbs ('evaluate', 'document', 'dismantle') or participles.",
+      "grammaticalPatterns": [
+        "systematically assess / compare / address",
+        "systematically excluded / underfunded",
+        "systemic vs. systematic"
+      ],
+      "examples": [
+        {
+          "en": "The study systematically compares statutory reforms across twelve unitary states.",
+          "vi": "Nghiên cứu so sánh có hệ thống các cải cách luật định ở mười hai quốc gia đơn nhất."
+        },
+        {
+          "en": "Policy evaluations should systematically track both intended and unintended effects.",
+          "vi": "Đánh giá chính sách cần theo dõi có hệ thống cả tác động dự kiến lẫn ngoài dự kiến."
+        }
+      ],
+      "collocations": ["systematically review", "systematically collected data", "methodical analysis"],
+      "synonyms": ["methodically", "orderly", "consistently"],
+      "antonyms": ["haphazardly", "sporadically"],
+      "wordForms": ["systematic (adj)", "systemic (adj)", "system (n)"],
+      "usageNotes": "Use 'systematic' for methodical procedures; use 'systemic' for issues affecting an entire system."
+    },
+    {
+      "id": "u01-v40-proportionately",
+      "word": "proportionately",
+      "ipaUk": "/prəˈpɔː.ʃən.ət.li/",
+      "ipaUs": "/prəˈpɔːr.ʃən.ət.li/",
+      "pos": "adverb",
+      "cefr": "C1",
+      "meaningVi": "một cách tương xứng, theo tỷ lệ phù hợp",
+      "definitionEn": "In proper correspondence to the scale, severity, or representational weight of another factor.",
+      "grammaticalUsage": "Adverb of manner; common in constitutional proportionality tests and fiscal policy.",
+      "grammaticalPatterns": [
+        "respond/allocate/sanction proportionately",
+        "proportionately represented",
+        "proportionate response"
+      ],
+      "examples": [
+        {
+          "en": "Administrative penalties should scale proportionately with the gravity of the violation.",
+          "vi": "Chế tài hành chính cần tăng tương xứng với mức độ nghiêm trọng của vi phạm."
+        },
+        {
+          "en": "Regional grants were distributed proportionately to population and infrastructure gaps.",
+          "vi": "Các khoản trợ cấp vùng được phân bổ tương xứng với dân số và khoảng cách hạ tầng."
+        }
+      ],
+      "collocations": ["proportionately distributed", "principle of proportionality", "proportionate measures"],
+      "synonyms": ["commensurately", "correspondingly", "equitably"],
+      "antonyms": ["disproportionately"],
+      "wordForms": ["proportionate (adj)", "proportional (adj)", "proportion (n)"],
+      "usageNotes": "In administrative law, 'proportionality' is a core test for evaluating restrictive measures."
+    }
+  ]
+}
