@@ -3,6 +3,7 @@
  * Application Foundation (Vanilla JS + LocalStorage + Supabase-ready Adapter)
  * Phase 2 Integration: Unit 01, Section A (Vocabulary) via VocabularyEngine
  * Step 3 Integration: Unit 01, Section B (Word Families) via WordFamilyEngine
+ * Step 4.5 Integration: Unit 01–15, Section C (Collocations) via CollocationEngine
  */
 
 (function () {
@@ -15,7 +16,9 @@
     LAST_UNIT: 'pem_last_unit_v1',
     VOCAB_PROGRESS: 'pem_vocab_progress_v1',
     WF_PROGRESS: 'pem_wf_progress_v1',
-    WF_QUIZ: 'pem_wf_quiz_v1'
+    WF_QUIZ: 'pem_wf_quiz_v1',
+    COLLOC_PROGRESS: 'pem_colloc_progress_v1',
+    COLLOC_QUIZ: 'pem_colloc_quiz_v1'
   };
 
   /**
@@ -63,6 +66,13 @@
         return {};
       }
     },
+    getCollocProgressMap() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEYS.COLLOC_PROGRESS)) || {};
+      } catch {
+        return {};
+      }
+    },
     resetAll() {
       localStorage.removeItem(STORAGE_KEYS.PROGRESS);
       localStorage.removeItem(STORAGE_KEYS.SAVED_VOCAB);
@@ -70,6 +80,8 @@
       localStorage.removeItem(STORAGE_KEYS.VOCAB_PROGRESS);
       localStorage.removeItem(STORAGE_KEYS.WF_PROGRESS);
       localStorage.removeItem(STORAGE_KEYS.WF_QUIZ);
+      localStorage.removeItem(STORAGE_KEYS.COLLOC_PROGRESS);
+      localStorage.removeItem(STORAGE_KEYS.COLLOC_QUIZ);
     }
   };
 
@@ -82,7 +94,8 @@
     progress: StorageAdapter.getProgress(),
     savedVocab: StorageAdapter.getSavedVocab(),
     unit01VocabSummary: null,
-    unit01WfSummary: null
+    unit01WfSummary: null,
+    collocAvailability: {} // { [unitId]: boolean }
   };
 
   const ROUTE_TITLES = {
@@ -100,6 +113,39 @@
     'settings': 'Settings'
   };
 
+  /* -------------------- Collocation Path & Availability Helpers -------------------- */
+
+  function getCollocationsDataUrl(unitId) {
+    const padded = String(Number(unitId) || 1).padStart(2, '0');
+    return `data/unit${padded}-collocations.json`;
+  }
+
+  function isCollocationsAvailable(unitId) {
+    const id = Number(unitId);
+    if (Object.prototype.hasOwnProperty.call(AppState.collocAvailability, id)) {
+      return AppState.collocAvailability[id];
+    }
+    // Unit 01 is confirmed available; other units are verified dynamically via HEAD/probe
+    return id === 1;
+  }
+
+  async function probeCollocationsAvailability(unitId) {
+    const id = Number(unitId);
+    if (Object.prototype.hasOwnProperty.call(AppState.collocAvailability, id)) {
+      return AppState.collocAvailability[id];
+    }
+    const url = getCollocationsDataUrl(id);
+    try {
+      const res = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+      const ok = res.ok;
+      AppState.collocAvailability[id] = ok;
+      return ok;
+    } catch {
+      AppState.collocAvailability[id] = id === 1;
+      return AppState.collocAvailability[id];
+    }
+  }
+
   /* -------------------- Initialization -------------------- */
 
   async function init() {
@@ -111,6 +157,7 @@
       const response = await fetch('data/units.json');
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       AppState.data = await response.json();
+      AppState.collocAvailability[1] = true;
       handleHashChange();
     } catch (error) {
       renderLoadError(error);
@@ -195,6 +242,10 @@
     const rawHash = window.location.hash.replace(/^#\/?/, '');
     const parts = rawHash.split('/').filter(Boolean);
 
+    // The main Collocations shortcut opens the first published unit.
+    if (parts[0] === 'collocations') {
+      parts.splice(0, parts.length, 'unit', '1', 'collocations');
+    }
     if (parts[0] === 'unit' && parts[1]) {
       const unitId = Number(parts[1]);
       const validUnit = AppState.data.units.find((u) => u.id === unitId);
@@ -260,6 +311,14 @@
     return sharedIds.size;
   }
 
+  function getSavedCount() {
+    // Saved collocations already have entries in the shared vocabulary list.
+    // Count unique records once, even when a term also occurs in Section A or B.
+    return Math.max(getSharedSavedIdsCount(),
+      AppState.unit01VocabSummary?.saved || 0,
+      AppState.unit01WfSummary?.savedForms || 0);
+  }
+
   function getOverallMetrics() {
     const units = AppState.data.units;
     const totalUnits = units.length;
@@ -280,14 +339,7 @@
       ? Math.round((completedSectionsCount / totalSections) * 100)
       : 0;
 
-    const unit01VocabSaved = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
-    const unit01WfSaved = AppState.unit01WfSummary ? AppState.unit01WfSummary.savedForms : 0;
-    const savedTermsCount = Math.max(
-      getSharedSavedIdsCount(),
-      AppState.savedVocab.length,
-      unit01VocabSaved,
-      unit01WfSaved
-    );
+    const savedTermsCount = getSavedCount();
 
     return {
       totalUnits,
@@ -338,14 +390,7 @@
   function updateSavedBadge() {
     const badge = document.getElementById('saved-count-badge');
     if (badge) {
-      const unit01VocabSaved = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
-      const unit01WfSaved = AppState.unit01WfSummary ? AppState.unit01WfSummary.savedForms : 0;
-      const count = Math.max(
-        getSharedSavedIdsCount(),
-        AppState.savedVocab.length,
-        unit01VocabSaved,
-        unit01WfSaved
-      );
+      const count = getSavedCount();
       badge.textContent = String(count);
     }
   }
@@ -391,12 +436,6 @@
         view.innerHTML = renderComingSoonModule(
           'Word Families',
           'Morphological derivations (noun, verb, adjective, adverb) for high-frequency political roots such as legislate, sovereign, ratify, hegemon, and bureaucratize.'
-        );
-        break;
-      case 'collocations':
-        view.innerHTML = renderComingSoonModule(
-          'Collocations',
-          'Corpus-informed verb + noun and adjective + noun combinations used in policy briefs, diplomatic communiqués, and peer-reviewed political journals.'
         );
         break;
       case 'structures':
@@ -617,6 +656,7 @@
 
     const isUnit01Vocab = unit.id === 1 && activeSection.id === 'vocabulary';
     const isUnit01Wf = unit.id === 1 && activeSection.id === 'word-families';
+    const isCollocActive = activeSection.id === 'collocations' && isCollocationsAvailable(unit.id);
 
     let badgeClass = 'badge-soon';
     let badgeText = 'Coming Soon';
@@ -626,6 +666,9 @@
     } else if (isUnit01Wf) {
       badgeClass = 'badge-gold';
       badgeText = 'Step 3 Active • Word Families';
+    } else if (isCollocActive) {
+      badgeClass = 'badge-gold';
+      badgeText = `Step 4 Active • Unit ${String(unit.id).padStart(2, '0')} Collocations`;
     } else if (activeSection.status === 'foundation') {
       badgeClass = 'badge-gold';
       badgeText = 'Foundation Active';
@@ -702,6 +745,10 @@
       return `<div id="unit-wf-engine-mount"></div>`;
     }
 
+    if (section.id === 'collocations' && isCollocationsAvailable(unit.id)) {
+      return `<div id="unit-colloc-engine-mount" data-unit-id="${unit.id}"></div>`;
+    }
+
     if (section.id === 'vocabulary' && unit.sampleTerm) {
       const term = unit.sampleTerm;
       const saved = isTermSaved(term.id);
@@ -750,6 +797,37 @@
         </p>
       </div>
     `;
+  }
+
+  function mountCollocationEngineIfReady(unitId) {
+    const mount = document.getElementById('unit-colloc-engine-mount');
+    if (!mount) return;
+    if (mount.dataset.engineMounted === 'true') return;
+    if (typeof window.CollocationEngine !== 'function') {
+      mount.innerHTML = '<p role="alert">Could not start Collocations. Check that js/collocation-engine.js is loaded before js/app.js, then reload the page.</p>';
+      return;
+    }
+
+    mount.dataset.engineMounted = 'true';
+    const showError = (error) => {
+      mount.innerHTML = '<p role="alert">Could not start Collocations. ' +
+        escapeHtml(error?.message || 'Please reload this page.') + '</p>';
+      delete mount.dataset.engineMounted;
+    };
+    try {
+      const collocEngine = new window.CollocationEngine({
+        container: mount,
+        unitId,
+        dataUrl: getCollocationsDataUrl(unitId),
+        onStateChange: () => {
+          AppState.savedVocab = StorageAdapter.getSavedVocab();
+          updateSavedBadge();
+        }
+      });
+      Promise.resolve(collocEngine.init()).catch(showError);
+    } catch (error) {
+      showError(error);
+    }
   }
 
   function bindUnitDetailEvents() {
@@ -807,6 +885,24 @@
         }
       });
       wfEngine.init();
+    }
+
+    if (AppState.activeSectionId === 'collocations') {
+      const unitId = AppState.activeUnitId;
+      if (isCollocationsAvailable(unitId)) {
+        mountCollocationEngineIfReady(unitId);
+      } else {
+        probeCollocationsAvailability(unitId).then((available) => {
+          if (
+            available &&
+            AppState.route === 'unit-detail' &&
+            AppState.activeUnitId === unitId &&
+            AppState.activeSectionId === 'collocations'
+          ) {
+            renderCurrentView();
+          }
+        });
+      }
     }
   }
 
@@ -876,6 +972,15 @@
     document.querySelectorAll('[data-remove-term]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const id = btn.getAttribute('data-remove-term');
+        const removed = AppState.savedVocab.find((item) => item.id === id);
+        if (removed?.source === 'collocations') {
+          const progress = StorageAdapter.getCollocProgressMap();
+          if (progress[id]) {
+            progress[id].saved = false;
+            progress[id].updatedAt = new Date().toISOString();
+            localStorage.setItem(STORAGE_KEYS.COLLOC_PROGRESS, JSON.stringify(progress));
+          }
+        }
         AppState.savedVocab = AppState.savedVocab.filter((item) => item.id !== id);
         StorageAdapter.saveSavedVocab(AppState.savedVocab);
         updateSavedBadge();
