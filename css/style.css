@@ -1241,3 +1241,106 @@ button {
   padding-top: 0.75rem;
   border-top: 1px solid var(--border-color);
 }
+
+
+/* Step 3: Word Families Engine Styles */
+.wf-metrics-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--bg-surface-muted);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  margin-bottom: 0.85rem;
+}
+
+.wf-mindmap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.wf-center-node {
+  text-align: center;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--navy-50);
+  border: 2px solid var(--gold-500);
+}
+
+.wf-center-node h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  margin: 0.35rem 0;
+}
+
+.wf-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.wf-branch {
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--navy-800);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem;
+  background-color: var(--bg-surface-muted);
+}
+
+.wf-branch.pos-noun { border-top-color: #0f2544; }
+.wf-branch.pos-verb { border-top-color: #b8892e; }
+.wf-branch.pos-adj  { border-top-color: #15803d; }
+.wf-branch.pos-adv  { border-top-color: #6d28d9; }
+
+.wf-branch h4 {
+  font-size: 0.84rem;
+  margin-bottom: 0.55rem;
+}
+
+.wf-node-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  font-size: 0.84rem;
+  margin-bottom: 0.35rem;
+}
+
+.wf-node-btn.active {
+  border-color: var(--gold-500);
+  background-color: var(--gold-100);
+}
+
+.wf-unavailable {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.wf-mark {
+  background-color: var(--gold-100);
+  color: var(--gold-600);
+  padding: 0 0.2rem;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.wf-quiz-box {
+  margin-top: 1.25rem;
+}
+
+.wf-quiz-item {
+  padding-bottom: 0.85rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.wf-correct { color: var(--success); font-weight: 600; font-size: 0.86rem; }
+.wf-wrong   { color: #dc2626; font-weight: 600; font-size: 0.86rem; }
