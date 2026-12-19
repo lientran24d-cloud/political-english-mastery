@@ -1,6 +1,7 @@
 /**
  * Political English Mastery – B2 to C1
  * Application Foundation (Vanilla JS + LocalStorage + Supabase-ready Adapter)
+ * Phase 2 Integration: Unit 01, Section A (Vocabulary) via VocabularyEngine
  */
 
 (function () {
@@ -65,7 +66,8 @@
     activeSectionId: 'vocabulary',
     unitSearchQuery: '',
     progress: StorageAdapter.getProgress(),
-    savedVocab: StorageAdapter.getSavedVocab()
+    savedVocab: StorageAdapter.getSavedVocab(),
+    unit01VocabSummary: null
   };
 
   const ROUTE_TITLES = {
@@ -250,13 +252,15 @@
       ? Math.round((completedSectionsCount / totalSections) * 100)
       : 0;
 
+    const unit01SavedCount = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
+
     return {
       totalUnits,
       totalSections,
       completedSectionsCount,
       completedUnitsCount,
       overallPercent,
-      savedTermsCount: AppState.savedVocab.length
+      savedTermsCount: Math.max(AppState.savedVocab.length, unit01SavedCount)
     };
   }
 
@@ -299,7 +303,8 @@
   function updateSavedBadge() {
     const badge = document.getElementById('saved-count-badge');
     if (badge) {
-      badge.textContent = String(AppState.savedVocab.length);
+      const unit01SavedCount = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
+      badge.textContent = String(Math.max(AppState.savedVocab.length, unit01SavedCount));
     }
   }
 
@@ -610,8 +615,10 @@
         <section class="section-content-panel">
           <div class="section-header-bar">
             <div>
-              <span class="badge ${activeSection.status === 'foundation' ? 'badge-gold' : 'badge-soon'}">
-                ${activeSection.status === 'foundation' ? 'Foundation Active' : 'Coming Soon'}
+              <span class="badge ${activeSection.status === 'foundation' || (unit.id === 1 && activeSection.id === 'vocabulary') ? 'badge-gold' : 'badge-soon'}">
+                ${unit.id === 1 && activeSection.id === 'vocabulary'
+                  ? 'Phase 2 Active • 40 Entries'
+                  : (activeSection.status === 'foundation' ? 'Foundation Active' : 'Coming Soon')}
               </span>
               <h2 class="section-heading" style="margin-top: 0.4rem;">
                 ${activeSection.code}. ${escapeHtml(activeSection.title)}
@@ -633,6 +640,10 @@
   }
 
   function renderSectionBody(unit, section) {
+    if (section.id === 'vocabulary' && unit.id === 1) {
+      return `<div id="unit-vocab-engine-mount"></div>`;
+    }
+
     if (section.id === 'vocabulary' && unit.sampleTerm) {
       const term = unit.sampleTerm;
       const saved = isTermSaved(term.id);
@@ -701,6 +712,25 @@
       const unit = AppState.data.units.find((u) => u.id === AppState.activeUnitId);
       if (unit) toggleSaveTerm(unit);
     });
+
+    const vocabMount = document.getElementById('unit-vocab-engine-mount');
+    if (
+      vocabMount &&
+      AppState.activeUnitId === 1 &&
+      AppState.activeSectionId === 'vocabulary' &&
+      typeof window.VocabularyEngine === 'function'
+    ) {
+      const engine = new window.VocabularyEngine({
+        container: vocabMount,
+        unitId: 1,
+        dataUrl: 'data/unit01-vocabulary.json',
+        onStateChange: (summary) => {
+          AppState.unit01VocabSummary = summary;
+          updateSavedBadge();
+        }
+      });
+      engine.init();
+    }
   }
 
   /* 4. Saved Vocabulary */
@@ -919,8 +949,10 @@
     document.getElementById('reset-local-data')?.addEventListener('click', () => {
       if (window.confirm('Reset all local progress and saved vocabulary? This action cannot be undone.')) {
         StorageAdapter.resetAll();
+        localStorage.removeItem('pem_vocab_progress_v1');
         AppState.progress = {};
         AppState.savedVocab = [];
+        AppState.unit01VocabSummary = null;
         updateSavedBadge();
         renderCurrentView();
       }
