@@ -1,0 +1,261 @@
+{
+  "curriculumMeta": {
+    "title": "Political English Mastery – B2 to C1",
+    "targetAudience": "Vietnamese adult learners, university lecturers, and political science researchers",
+    "cefrRange": "B2 – C1",
+    "version": "1.0.0-foundation"
+  },
+  "sectionSchema": [
+    { "code": "A", "id": "vocabulary", "title": "Vocabulary", "status": "foundation" },
+    { "code": "B", "id": "word-families", "title": "Word Families", "status": "coming_soon" },
+    { "code": "C", "id": "collocations", "title": "Collocations", "status": "coming_soon" },
+    { "code": "D", "id": "academic-structures", "title": "Academic Structures", "status": "coming_soon" },
+    { "code": "E", "id": "vocabulary-practice", "title": "Vocabulary Practice", "status": "coming_soon" },
+    { "code": "F", "id": "reading-comprehension", "title": "Reading Comprehension", "status": "coming_soon" },
+    { "code": "G", "id": "listening-practice", "title": "Listening Practice", "status": "coming_soon" },
+    { "code": "H", "id": "speaking-writing", "title": "Speaking and Writing", "status": "coming_soon" },
+    { "code": "I", "id": "unit-assessment", "title": "Unit Assessment", "status": "coming_soon" }
+  ],
+  "units": [
+    {
+      "id": 1,
+      "slug": "politics-and-governance",
+      "title": "Politics and Governance",
+      "titleVi": "Chính trị và Quản trị công",
+      "cefr": "B2",
+      "summary": "Core conceptual distinctions between politics, government, and multi-level governance in contemporary academic discourse.",
+      "sampleTerm": {
+        "id": "u1-legitimacy",
+        "term": "political legitimacy",
+        "pos": "noun phrase",
+        "ipa": "/pəˈlɪt.ɪ.kəl ləˈdʒɪt.ə.mə.si/",
+        "definition": "The popular and institutional acceptance of an authority's right to govern and exercise political power.",
+        "meaningVi": "Tính chính danh chính trị"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "political-systems",
+      "title": "Political Systems",
+      "titleVi": "Các Hệ thống Chính trị",
+      "cefr": "B2",
+      "summary": "Comparative classification of parliamentary, presidential, semi-presidential, and single-party political regimes.",
+      "sampleTerm": {
+        "id": "u2-bicameralism",
+        "term": "bicameralism",
+        "pos": "noun",
+        "ipa": "/ˌbaɪˈkæm.ər.əl.ɪ.zəm/",
+        "definition": "A legislative structure consisting of two separate chambers or assemblies.",
+        "meaningVi": "Chế độ lưỡng viện"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "political-ideologies",
+      "title": "Political Ideologies",
+      "titleVi": "Các Hệ tư tưởng Chính trị",
+      "cefr": "B2–C1",
+      "summary": "Analytical vocabulary for liberalism, conservatism, socialism, social democracy, nationalism, and political philosophy.",
+      "sampleTerm": {
+        "id": "u3-ideological-hegemony",
+        "term": "ideological hegemony",
+        "pos": "noun phrase",
+        "ipa": "/ˌaɪ.di.əˈlɒdʒ.ɪ.kəl hɪˈɡem.ə.ni/",
+        "definition": "The dominance of a particular worldview or set of cultural norms that shapes public consensus.",
+        "meaningVi": "Quyền bá chủ về hệ tư tưởng"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "state-and-political-power",
+      "title": "State and Political Power",
+      "titleVi": "Nhà nước và Quyền lực Chính trị",
+      "cefr": "B2–C1",
+      "summary": "Sovereignty, territoriality, state capacity, coercive authority, and Weberian definitions of the modern state.",
+      "sampleTerm": {
+        "id": "u4-sovereignty",
+        "term": "territorial sovereignty",
+        "pos": "noun phrase",
+        "ipa": "/ˌter.ɪˈtɔː.ri.əl ˈsɒv.rɪn.ti/",
+        "definition": "The exclusive supreme authority of a state over its defined geographic territory and domestic affairs.",
+        "meaningVi": "Chủ quyền lãnh thổ"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "political-institutions",
+      "title": "Political Institutions",
+      "titleVi": "Các Thiết chế Chính trị",
+      "cefr": "B2–C1",
+      "summary": "Formal and informal institutional frameworks, separation of powers, electoral commissions, and checks and balances.",
+      "sampleTerm": {
+        "id": "u5-institutional-autonomy",
+        "term": "institutional autonomy",
+        "pos": "noun phrase",
+        "ipa": "/ˌɪn.stɪˈtʃuː.ʃən.əl ɔːˈtɒn.ə.mi/",
+        "definition": "The capacity of a public body to operate and make decisions independently of external political interference.",
+        "meaningVi": "Tính tự chủ của thiết chế"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "constitution-and-rule-of-law",
+      "title": "Constitution and the Rule of Law",
+      "titleVi": "Hiến pháp và Nhà nước Pháp quyền",
+      "cefr": "C1",
+      "summary": "Constitutionalism, judicial review, due process, statutory interpretation, and fundamental rights protection.",
+      "sampleTerm": {
+        "id": "u6-judicial-review",
+        "term": "judicial review",
+        "pos": "noun phrase",
+        "ipa": "/dʒuːˈdɪʃ.əl rɪˈvjuː/",
+        "definition": "The constitutional power of courts to evaluate the validity of legislative and executive acts.",
+        "meaningVi": "Bảo hiến / Thẩm quyền xét xử tính hợp hiến"
+      }
+    },
+    {
+      "id": 7,
+      "slug": "public-policy",
+      "title": "Public Policy",
+      "titleVi": "Chính sách Công",
+      "cefr": "B2–C1",
+      "summary": "The policy cycle: agenda setting, policy formulation, stakeholder consultation, implementation, and impact evaluation.",
+      "sampleTerm": {
+        "id": "u7-policy-instrument",
+        "term": "policy instrument",
+        "pos": "noun phrase",
+        "ipa": "/ˈpɒl.ə.si ˈɪn.strə.mənt/",
+        "definition": "A regulatory, fiscal, or informational mechanism used by governments to achieve policy objectives.",
+        "meaningVi": "Công cụ chính sách"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "public-administration",
+      "title": "Public Administration",
+      "titleVi": "Hành chính Công",
+      "cefr": "B2–C1",
+      "summary": "Bureaucratic structures, civil service reform, administrative decentralization, and public service delivery.",
+      "sampleTerm": {
+        "id": "u8-decentralization",
+        "term": "administrative decentralization",
+        "pos": "noun phrase",
+        "ipa": "/ədˈmɪn.ɪ.strə.tɪv ˌdiː.sen.trə.laɪˈzeɪ.ʃən/",
+        "definition": "The transfer of administrative authority and public service responsibilities from central to local authorities.",
+        "meaningVi": "Phân cấp hành chính"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "political-leadership",
+      "title": "Political Leadership",
+      "titleVi": "Lãnh đạo Chính trị",
+      "cefr": "B2–C1",
+      "summary": "Executive decision-making, coalition building, political rhetoric, charismatic vs. institutional leadership.",
+      "sampleTerm": {
+        "id": "u9-coalition-building",
+        "term": "coalition building",
+        "pos": "noun phrase",
+        "ipa": "/ˌkəʊ.əˈlɪʃ.ən ˈbɪl.dɪŋ/",
+        "definition": "The process of forming strategic alliances among diverse political actors to achieve shared legislative goals.",
+        "meaningVi": "Xây dựng liên minh chính trị"
+      }
+    },
+    {
+      "id": 10,
+      "slug": "corruption-and-anti-corruption",
+      "title": "Corruption and Anti-corruption",
+      "titleVi": "Tham nhũng và Phòng, chống Tham nhũng",
+      "cefr": "C1",
+      "summary": "Institutional integrity, accountability mechanisms, transparency standards, patronage networks, and asset recovery.",
+      "sampleTerm": {
+        "id": "u10-accountability",
+        "term": "institutional accountability",
+        "pos": "noun phrase",
+        "ipa": "/ˌɪn.stɪˈtʃuː.ʃən.əl əˌkaʊn.təˈbɪl.ə.ti/",
+        "definition": "The obligation of public officials and agencies to justify their actions and face sanctions for misconduct.",
+        "meaningVi": "Trách nhiệm giải trình của thiết chế"
+      }
+    },
+    {
+      "id": 11,
+      "slug": "national-security",
+      "title": "National Security",
+      "titleVi": "An ninh Quốc gia",
+      "cefr": "C1",
+      "summary": "Traditional and non-traditional security threats, strategic deterrence, cybersecurity, and defense doctrine.",
+      "sampleTerm": {
+        "id": "u11-deterrence",
+        "term": "strategic deterrence",
+        "pos": "noun phrase",
+        "ipa": "/strəˈtiː.dʒɪk dɪˈter.əns/",
+        "definition": "A security strategy aimed at discouraging adversaries from taking hostile action through credible capability.",
+        "meaningVi": "Răn đe chiến lược"
+      }
+    },
+    {
+      "id": 12,
+      "slug": "international-relations",
+      "title": "International Relations",
+      "titleVi": "Quan hệ Quốc tế",
+      "cefr": "C1",
+      "summary": "Realism, liberalism, constructivism, balance of power, polarity, and structural dynamics of the international system.",
+      "sampleTerm": {
+        "id": "u12-multipolarity",
+        "term": "multipolarity",
+        "pos": "noun",
+        "ipa": "/ˌmʌl.ti.pəˈlær.ə.ti/",
+        "definition": "A distribution of global power in which more than two nation-states hold comparable geopolitical influence.",
+        "meaningVi": "Trật tự đa cực"
+      }
+    },
+    {
+      "id": 13,
+      "slug": "diplomacy-and-foreign-policy",
+      "title": "Diplomacy and Foreign Policy",
+      "titleVi": "Ngoại giao và Chính sách Đối ngoại",
+      "cefr": "C1",
+      "summary": "Bilateral and multilateral negotiations, diplomatic protocol, soft power, track-two diplomacy, and foreign policy analysis.",
+      "sampleTerm": {
+        "id": "u13-bilateral-rapprochement",
+        "term": "bilateral rapprochement",
+        "pos": "noun phrase",
+        "ipa": "/ˌbaɪˈlæt.ər.əl ˌræp.rɒʃˈmɒ̃/",
+        "definition": "The re-establishment of cordial diplomatic relations between two previously estranged states.",
+        "meaningVi": "Xích lại gần nhau / Cải thiện quan hệ song phương"
+      }
+    },
+    {
+      "id": 14,
+      "slug": "political-economy",
+      "title": "Political Economy",
+      "titleVi": "Kinh tế Chính trị",
+      "cefr": "C1",
+      "summary": "State-market relations, industrial policy, fiscal governance, trade regimes, and developmental state models.",
+      "sampleTerm": {
+        "id": "u14-developmental-state",
+        "term": "developmental state",
+        "pos": "noun phrase",
+        "ipa": "/dɪˌvel.əpˈmen.təl steɪt/",
+        "definition": "A state model characterized by strong macroeconomic planning and active state intervention to drive industrialization.",
+        "meaningVi": "Nhà nước kiến tạo phát triển"
+      }
+    },
+    {
+      "id": 15,
+      "slug": "globalization-and-global-governance",
+      "title": "Globalization and Global Governance",
+      "titleVi": "Toàn cầu hóa và Quản trị Toàn cầu",
+      "cefr": "C1",
+      "summary": "Transnational institutions, international regimes, multilateralism, global public goods, and regulatory harmonization.",
+      "sampleTerm": {
+        "id": "u15-multilateral-regime",
+        "term": "multilateral regime",
+        "pos": "noun phrase",
+        "ipa": "/ˌmʌl.tiˈlæt.ər.əl reɪˈʒiːm/",
+        "definition": "A set of implicit or explicit principles, norms, and rules around which international actors' expectations converge.",
+        "meaningVi": "Cơ chế / Thể chế đa phương"
+      }
+    }
+  ]
+}
