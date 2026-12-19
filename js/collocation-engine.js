@@ -50,6 +50,10 @@
 
   function highlightCollocation(sentence, phrase) {
     const safeSentence = escapeHtml(sentence);
+    // The data can mark an inflected phrase, e.g. **erodes public trust**.
+    if (/\*\*[^*]+\*\*/.test(safeSentence)) {
+      return safeSentence.replace(/\*\*([^*]+)\*\*/g, '<mark class="wf-mark">$1</mark>');
+    }
     if (!phrase) return safeSentence;
     const escapedPhrase = String(phrase)
       .trim()
@@ -179,13 +183,8 @@
 
     _initVoices() {
       if (!('speechSynthesis' in global)) return;
-      const loadVoices = () => {
-        this.voices = global.speechSynthesis.getVoices() || [];
-      };
-      loadVoices();
-      if (typeof global.speechSynthesis.addEventListener === 'function') {
-        global.speechSynthesis.addEventListener('voiceschanged', loadVoices);
-      }
+      // Refresh at playback, so visits to other sections leave no voice listeners.
+      this.voices = global.speechSynthesis.getVoices() || [];
     }
 
     _pickVoice(langCode) {
@@ -207,6 +206,7 @@
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = accent;
       utterance.rate = 0.94;
+      this._initVoices();
       const voice = this._pickVoice(accent);
       if (voice) utterance.voice = voice;
 
@@ -610,7 +610,7 @@
                             <p class="ex-en">${idx + 1}. ${highlightCollocation(ex.en, item.collocation)}</p>
                             ${this.showVietnamese && ex.vi ? `<p class="ex-vi">${escapeHtml(ex.vi)}</p>` : ''}
                           </div>
-                          <button class="btn btn-outline btn-sm" data-colloc-speak="${escapeHtml(ex.en)}" data-accent="en-GB">▶ Listen</button>
+                          <button class="btn btn-outline btn-sm" data-colloc-speak="${escapeHtml(String(ex.en ?? '').replace(/\*\*/g, ''))}" data-accent="en-GB">▶ Listen</button>
                         </div>
                       `).join('')}
                     </div>
