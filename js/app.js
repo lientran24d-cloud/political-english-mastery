@@ -2,6 +2,7 @@
  * Political English Mastery – B2 to C1
  * Application Foundation (Vanilla JS + LocalStorage + Supabase-ready Adapter)
  * Phase 2 Integration: Unit 01, Section A (Vocabulary) via VocabularyEngine
+ * Step 3 Integration: Unit 01, Section B (Word Families) via WordFamilyEngine
  */
 
 (function () {
@@ -11,7 +12,10 @@
     THEME: 'pem_theme_v1',
     PROGRESS: 'pem_unit_progress_v1', // { [unitId]: ['vocabulary', ...] }
     SAVED_VOCAB: 'pem_saved_vocab_v1', // Array of term objects
-    LAST_UNIT: 'pem_last_unit_v1'
+    LAST_UNIT: 'pem_last_unit_v1',
+    VOCAB_PROGRESS: 'pem_vocab_progress_v1',
+    WF_PROGRESS: 'pem_wf_progress_v1',
+    WF_QUIZ: 'pem_wf_quiz_v1'
   };
 
   /**
@@ -52,10 +56,20 @@
     setLastUnit(unitId) {
       localStorage.setItem(STORAGE_KEYS.LAST_UNIT, String(unitId));
     },
+    getSharedVocabMap() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEYS.VOCAB_PROGRESS)) || {};
+      } catch {
+        return {};
+      }
+    },
     resetAll() {
       localStorage.removeItem(STORAGE_KEYS.PROGRESS);
       localStorage.removeItem(STORAGE_KEYS.SAVED_VOCAB);
       localStorage.removeItem(STORAGE_KEYS.LAST_UNIT);
+      localStorage.removeItem(STORAGE_KEYS.VOCAB_PROGRESS);
+      localStorage.removeItem(STORAGE_KEYS.WF_PROGRESS);
+      localStorage.removeItem(STORAGE_KEYS.WF_QUIZ);
     }
   };
 
@@ -67,7 +81,8 @@
     unitSearchQuery: '',
     progress: StorageAdapter.getProgress(),
     savedVocab: StorageAdapter.getSavedVocab(),
-    unit01VocabSummary: null
+    unit01VocabSummary: null,
+    unit01WfSummary: null
   };
 
   const ROUTE_TITLES = {
@@ -232,6 +247,19 @@
     return Math.round((completed / totalSections) * 100);
   }
 
+  function getSharedSavedIdsCount() {
+    const sharedMap = StorageAdapter.getSharedVocabMap();
+    const sharedIds = new Set(
+      Object.entries(sharedMap)
+        .filter(([, st]) => st && st.saved)
+        .map(([id]) => id)
+    );
+    (AppState.savedVocab || []).forEach((item) => {
+      if (item && item.id) sharedIds.add(item.id);
+    });
+    return sharedIds.size;
+  }
+
   function getOverallMetrics() {
     const units = AppState.data.units;
     const totalUnits = units.length;
@@ -252,7 +280,14 @@
       ? Math.round((completedSectionsCount / totalSections) * 100)
       : 0;
 
-    const unit01SavedCount = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
+    const unit01VocabSaved = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
+    const unit01WfSaved = AppState.unit01WfSummary ? AppState.unit01WfSummary.savedForms : 0;
+    const savedTermsCount = Math.max(
+      getSharedSavedIdsCount(),
+      AppState.savedVocab.length,
+      unit01VocabSaved,
+      unit01WfSaved
+    );
 
     return {
       totalUnits,
@@ -260,7 +295,7 @@
       completedSectionsCount,
       completedUnitsCount,
       overallPercent,
-      savedTermsCount: Math.max(AppState.savedVocab.length, unit01SavedCount)
+      savedTermsCount
     };
   }
 
@@ -303,8 +338,15 @@
   function updateSavedBadge() {
     const badge = document.getElementById('saved-count-badge');
     if (badge) {
-      const unit01SavedCount = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
-      badge.textContent = String(Math.max(AppState.savedVocab.length, unit01SavedCount));
+      const unit01VocabSaved = AppState.unit01VocabSummary ? AppState.unit01VocabSummary.saved : 0;
+      const unit01WfSaved = AppState.unit01WfSummary ? AppState.unit01WfSummary.savedForms : 0;
+      const count = Math.max(
+        getSharedSavedIdsCount(),
+        AppState.savedVocab.length,
+        unit01VocabSaved,
+        unit01WfSaved
+      );
+      badge.textContent = String(count);
     }
   }
 
@@ -573,6 +615,22 @@
     const isSectionDone = completedList.includes(activeSection.id);
     const unitPct = getUnitCompletionPercent(unit.id);
 
+    const isUnit01Vocab = unit.id === 1 && activeSection.id === 'vocabulary';
+    const isUnit01Wf = unit.id === 1 && activeSection.id === 'word-families';
+
+    let badgeClass = 'badge-soon';
+    let badgeText = 'Coming Soon';
+    if (isUnit01Vocab) {
+      badgeClass = 'badge-gold';
+      badgeText = 'Phase 2 Active • 40 Entries';
+    } else if (isUnit01Wf) {
+      badgeClass = 'badge-gold';
+      badgeText = 'Step 3 Active • Word Families';
+    } else if (activeSection.status === 'foundation') {
+      badgeClass = 'badge-gold';
+      badgeText = 'Foundation Active';
+    }
+
     return `
       <div class="page-header">
         <div>
@@ -615,11 +673,7 @@
         <section class="section-content-panel">
           <div class="section-header-bar">
             <div>
-              <span class="badge ${activeSection.status === 'foundation' || (unit.id === 1 && activeSection.id === 'vocabulary') ? 'badge-gold' : 'badge-soon'}">
-                ${unit.id === 1 && activeSection.id === 'vocabulary'
-                  ? 'Phase 2 Active • 40 Entries'
-                  : (activeSection.status === 'foundation' ? 'Foundation Active' : 'Coming Soon')}
-              </span>
+              <span class="badge ${badgeClass}">${badgeText}</span>
               <h2 class="section-heading" style="margin-top: 0.4rem;">
                 ${activeSection.code}. ${escapeHtml(activeSection.title)}
               </h2>
@@ -642,6 +696,10 @@
   function renderSectionBody(unit, section) {
     if (section.id === 'vocabulary' && unit.id === 1) {
       return `<div id="unit-vocab-engine-mount"></div>`;
+    }
+
+    if (section.id === 'word-families' && unit.id === 1) {
+      return `<div id="unit-wf-engine-mount"></div>`;
     }
 
     if (section.id === 'vocabulary' && unit.sampleTerm) {
@@ -730,6 +788,25 @@
         }
       });
       engine.init();
+    }
+
+    const wfMount = document.getElementById('unit-wf-engine-mount');
+    if (
+      wfMount &&
+      AppState.activeUnitId === 1 &&
+      AppState.activeSectionId === 'word-families' &&
+      typeof window.WordFamilyEngine === 'function'
+    ) {
+      const wfEngine = new window.WordFamilyEngine({
+        container: wfMount,
+        unitId: 1,
+        dataUrl: 'data/unit01-word-families.json',
+        onStateChange: (metrics) => {
+          AppState.unit01WfSummary = metrics;
+          updateSavedBadge();
+        }
+      });
+      wfEngine.init();
     }
   }
 
@@ -949,10 +1026,10 @@
     document.getElementById('reset-local-data')?.addEventListener('click', () => {
       if (window.confirm('Reset all local progress and saved vocabulary? This action cannot be undone.')) {
         StorageAdapter.resetAll();
-        localStorage.removeItem('pem_vocab_progress_v1');
         AppState.progress = {};
         AppState.savedVocab = [];
         AppState.unit01VocabSummary = null;
+        AppState.unit01WfSummary = null;
         updateSavedBadge();
         renderCurrentView();
       }
